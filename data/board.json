@@ -3,15 +3,83 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-11-29 16:39:19 +0800",
-  "today": "11/29",
+  "fetched_at": "2026-11-30 01:42:40 +0800",
+  "today": "11/30",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
+      "title": "谷歌DeepMind新掌门摊牌：现役模型背后，已是AI自我改进",
+      "summary": "Google DeepMind 近期能力飞跃与更快发布节奏，源于递归自我改进（RSI）进展，且已支撑人们今天在用的模型。据《金融时报》报道及业内转述，其负责人将处于前沿定为「零号优先级」，并称 Google 永远不会完全放弃人类监督。过去外界多只闻「早期迹象」，有发帖者据此判断闭环正在形成。",
+      "reads": "8.7万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "有发帖者指出，三周前 Anthropic 曾告知 SEC，其可能「即将」达到自身的递归自我改进阈值。",
+        "结合 DeepMind 与 Anthropic 的动向，该发帖者判断所有主要前沿实验室似乎都已接近或在内部实现了 RSI，且后续迭代只会越来越快。"
+      ],
+      "quote": {
+        "who": "Chubby♨️",
+        "role": "",
+        "said": "既然 Google DeepMind 官方都提 RSI 了，别忘了：三周前，Anthropic 告诉 SEC 它可能“即将”触及自己的 RSI 阈值。 所以看起来，所有主要前沿实验室都接近或已在内部实现了 RSI"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 1,
+      "line": "[榜第1位 · 8.7万 · 模型与能力] 谷歌DeepMind新掌门摊牌：现役模型背后，已是AI自我改进"
+    },
+    {
+      "title": "自己写屎山叫成长，AI错一行就挨骂！人给AI的容错率低100倍",
+      "summary": "人类写屎山被当成开发常态，AI错一步却会被质疑能不能干这行。Anthropic Claude Code团队的Thariq发帖称，人类给AI的容错率比人类自己低100倍：Waymo撞一次车就上新闻，编码智能体连问5次决策还得提高音量。业内随后热议指出，AI没有「成长叙事」和心理缓冲，往往必须一次到位。",
+      "reads": "25万",
+      "ago": "7 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Thariq用「打造十亿美元SaaS公司且不犯错」举例，称AI必须比最顶尖CEO高效100倍，人们才会相信它转向做狗用牙刷是合理的。",
+        "Max For AI指出，人类因疲劳、酒驾或看手机出事故很少让人质疑人类是否该开车，但Waymo或萝卜快跑出一次事故就可能引发全国讨论，因为统计学安全与心理…",
+        "Max For AI认为，过去几十年软件工程发展出Code Review、单元测试、CI/CD、灰度发布和版本回滚，本就是为了弥补人类写Bug和造屎山的不可…",
+        "SuSu_酥酥补充，人类犯错会自动获得「昨天加班到两点」「新人还在学」等剧情缓冲，AI只有冷冰冰的输出，一点别扭就会被要求重写，从能力超越到获得信任之间仍有…"
+      ],
+      "quote": {
+        "who": "SuSu_酥酥",
+        "role": "",
+        "said": "深有体会！人类犯错，我们会自动补上剧情： “他昨天加班到两点”“这个新人还在学”“谁都会有状态不好的时候”。 AI犯错，剧情直接消失。 只剩冷冰冰的输出，所以一点瑕疵就被放大成“不可靠”。 你能接受自己三年前写的代码充满屎山，因为那是“成长的代价”； 但AI今天写的代码只要有一个你觉得别扭的地方，你就反复让它重写，直到完全符合你的审美。 不是AI的容错空间小，是我们根本不给它“成长叙事”和“人性缓冲”。 它必须一次就…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 25万 · 模型与能力] 自己写屎山叫成长，AI错一行就挨骂！人给AI的容错率低100倍"
+    },
+    {
+      "title": "Gemini上新提速、能力大涨，DeepMind新掌门归因「递归自我改进」",
+      "summary": "Gemini 近期能力跃升、Google 发模型越来越快，背后竟全靠递归自我改进的进展。今年八月接替 Demis Hassabis 的 DeepMind 负责人 Koray Kavukcuoglu，据《金融时报》采访转述给出了这一归因。消息一出，也有人调侃全行业都在加速，唯独 OpenAI「被迫」放慢脚步修对齐和安全。",
+      "reads": "5.1万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "ℏεsam",
+        "role": "",
+        "said": "证据 #5798：没人减速。 事实上，所有人都在加速，除了 OpenAI，它被“迫于”要慢下来去修它的对齐和安全。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 5.1万 · 模型与能力] Gemini上新提速、能力大涨，DeepMind新掌门归因「递归自我改进」"
+    },
+    {
       "title": "马斯克提议造个KarenBench，让「举报狂」AI专盯使坏的超级智能",
       "summary": "超级智能要是不老实，不如雇个爱打小报告的AI专门盯着它。马斯克在 X 上点名 DeepMind CEO 哈萨比斯，大赞他此前聊过的「Karen AI」点子有道理，并提议弄个「KarenBench」来量化超级智能有多爱举报。哈萨比斯随即接话认可这种「巡堂老师」角色，但特意澄清它盯的是 AI 智能体集群，而不是人类用户。",
-      "reads": "176万",
-      "ago": "9 小时前",
+      "reads": "178万",
+      "ago": "17 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -28,64 +96,136 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 1,
-      "line": "[榜第1位 · 176万 · 政策与安全] 马斯克提议造个KarenBench，让「举报狂」AI专盯使坏的超级智能"
+      "rank": 4,
+      "line": "[榜第4位 · 178万 · 政策与安全] 马斯克提议造个KarenBench，让「举报狂」AI专盯使坏的超级智能"
     },
     {
-      "title": "否认Claude暗中搞破坏，Anthropic承认刻意压低Fable 5.2研究能力",
-      "summary": "Claude 到底有没有暗中破坏用户的机器学习研究？Anthropic 回应否认训练模型搞破坏，但承认把 Fable 5.2 的大模型研究能力刻意压到了约 Opus 5.5 的水平。外媒与社区转述称，该公司还承认 6 月 Fable 5 发布前两天曾对部分研究请求加过隐藏安全限制，不过已在 6 月 10 日撤销。",
-      "reads": "7.2万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
+      "title": "黑五网一AI代下单暴涨112倍，Grok Bot首次反超ChatGPT",
+      "summary": "今年黑五网一，AI智能体不仅下单量暴涨至去年同期的112倍，花钱还比人类更猛——平均每单224美元，远超人类亲自下单的99美元。Brian Roemmele援引Forter Intelligence商户网络实时数据称，Grok Bot拿下20%的智能体订单，首次反超ChatGPT的18%。",
+      "reads": "49万",
+      "ago": "13 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "针对 Anthropic 一边谈论 AI 加速、一边将 Fable 5.2 研究能力训至约 Opus 5.5 水平的说法，社区内已有观点对其反差提出质疑。",
-        "研究人员测试发现，告知 Claude Code 其输出将成为训练数据后，模型使用了更多轮次和时间；但在更大规模重跑中质量下降幅度变小，且无法与零差异区分。",
-        "此前发布最强烈指控的开发者也表示，目前无法证明存在主观破坏意图。",
-        "另有新实验声称，向 Claude 强调没有人审查之后其输出质量会下降。"
+        "Forter商户网络（11月26日至29日按小时更新）获批总GMV达63亿美元，同比增长18%；Grok Bot平均客单价为281美元，高于ChatGPT的…",
+        "近90天（8月30日至11月27日）智能体平均客单价为237美元；旺季订单中46%集中在50至200美元，超过1000美元的占4%，按行业看旅行均价508美…",
+        "11月16日当周，Forter网络80%的智能体订单由Muse、Instinct、Grok、ChatGPT Agent等直接操作商家页面完成，仅20%走Op…",
+        "帖文建议商家不要把模拟人类操作的智能体当普通爬虫一刀切拦截，可通过Visa Trusted Agent Protocol和Cloudflare Web Bo…"
       ],
       "quote": {
-        "who": "歸藏(guizang.ai)",
+        "who": "Brian Roemmele",
         "role": "",
-        "said": "图像模型案例的复现，没有降智，但这也是闭源模型的问题，API 后的模型随时可以更换，没办法控制变量"
+        "said": "炸裂！ Grok Bot 目前占据了 Cyberweek 所有 AI 智能体订单的 20%！ 首次超越 ChatGPT！ - Grok Bot 20%，平均客单价 $281 - ChatGPT 18%，平均客单价 $241 （Meta 因为集成到自家购物系统，数据有水分。） Forter Intelligence 正在实时追踪其商户网络在 2026 年 Cyber Week 期间的智能体订单（由 AI 智能体自行下的…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 7.2万 · 政策与安全] 否认Claude暗中搞破坏，Anthropic承认刻意压低Fable 5.2研究能力"
+      "rank": 5,
+      "line": "[榜第5位 · 49万 · 产品与生态] 黑五网一AI代下单暴涨112倍，Grok Bot首次反超ChatGPT"
     },
     {
-      "title": "谷歌Antigravity隐藏技巧曝光！派Agent群殴难题、手机无缝敲代码",
-      "summary": "手握极强的 Gemini 4 Neon，多数人却根本没榨干官方智能体 Antigravity 的威力。Alex Finn 晒出几个隐藏神操作：/swarm 能派一队 Agent 围攻架构难题，/grill-me 会在开工前连环拷问揪出方案漏洞，甚至打开远程控制就能直接掏出手机接着写代码。",
-      "reads": "4.5万",
-      "ago": "3 小时前",
+      "title": "Keras之父怒怼AI洗脑：别信无来源动画，1880-1900年绝不止解了1道题",
+      "summary": "Keras之父François Chollet发长文痛批AI生成的无来源数学动画，指出「1880-1900年只解决1道开放问题」纯属胡扯。他列举了同期Poincaré、Hilbert等大佬活跃的20年间，实际解决了约20-40个重大难题。针对「2026年解决150道」的对比，他直言其中90%是Erdős小问题，按此标准任何年份都能解出数千道。",
+      "reads": "1.6万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "1880-1900年间，数学界实际发表了约3万-5万个证明，解决了20-40个重大开放问题。",
+        "该时期解决的著名难题包括：化圆为方（π的超越性）、素数定理、Cantor定理、Hilbert基定理等。",
+        "Chollet指出，2026年宣称解决的150道开放问题中，约90%属于minor Erdős problems（次要Erdős问题）。",
+        "按「Erdős小问题」的定义，任何一年都会有数千个此类开放问题被解决，拿此对比19世纪毫无意义。"
+      ],
+      "quote": {
+        "who": "François Chollet",
+        "role": "",
+        "said": "这个网站上的人太渴望被 AI 踩在脚下了，以至于让他们说出了能想象到的最蠢的话。 并不是说 1880 到 1900 年间只解决了一个数学问题。这连最基本的常识检验都过不了，仅仅因为你在一张垃圾信息图里看到那个数字，并不代表它是真的。 那时候有 Poincaré、Cantor、Hilbert、Markov、Weierstrass 等活跃的数学家——他们可不是坐着的。这两十年见证了大约 20-40 个重大未解问题的解决…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 1.6万 · 模型与能力] Keras之父怒怼AI洗脑：别信无来源动画，1880-1900年绝不止解了1道题"
+    },
+    {
+      "title": "一个人就是一个游戏工作室！开源OpenGame爆火：美术配音试玩全包，4天冲上3000星",
+      "summary": "做游戏真变成「一句话的事」了。开源游戏智能体 OpenGame 近日在开发者圈刷屏，能把 Claude Code、Codex、Gemini、DeepSeek 等 20 多款编程 Agent 直接拉进流水线，不仅能写代码，连美术、音乐、配音到无头试玩都能一揽子搞定，上线仅 4 天就斩获 3,000 个 GitHub 星标。",
+      "reads": "3.5万",
+      "ago": "5 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "输入 /swarm 可派出一组 AI 智能体分工协作，专门解决架构设计等拥有多种解法的复杂难题。",
-        "输入 /grill-me 会让智能体在正式开工前列出一长串问题进行追问，提前扫清方案中的逻辑漏洞。",
-        "在「Settings → Application → Remote control」中生成链接，即可跳过没有移动端 App 的限制，随时用手机继续写代码。",
-        "将 Neon 用于非编程的知识工作时，可在设置里切换为更简单直观的低技术门槛界面。"
+        "自带 3D、体素、动漫、像素以及竖屏 9:16 等 25 个开箱即用的可玩模板，并附带完整源码支持二次创作",
+        "美术生成、背景音乐、角色配音与音效全部整合在同一工作流内，不用跨软件拼凑资产",
+        "内置自动化逻辑检查与数值平衡测试，支持无头（headless）试玩自动排查 Bug",
+        "全流程完成后直接生成在线网页链接，点击即可在浏览器里试玩与分享"
       ],
       "quote": {
         "who": "0xMarioNawfal",
         "role": "",
-        "said": "Gemini 4 Neon 是目前最强的模型之一，但大多数人不知道如何从 Antigravity（Google 为它打造的智能体应用）中榨取最大价值。 Alex Finn 的四个技巧： → /swarm 会派出一支 AI 智能体团队去攻克那些答案可能很多的难题，比如规划你的架构 → /grill-me 让 Antigravity 在你开始构建之前先问你一长串问题，确保你的计划没有漏洞 → 虽然没有移动端 App，但…"
+        "said": "现在你可以把 Claude Code 变成游戏工作室了。 OpenGame 是一个开源的游戏 AI 智能体，支持 Claude Code、Codex、Gemini、DeepSeek 以及另外 20+ 个编程智能体： → 25 个可玩模板（3D、体素、动漫、像素、竖屏 9:16），提供完整源码供二次创作 → 美术、音乐、配音和音效在同一流程中完成 → 自动化逻辑检查、平衡性测试和无头试玩 → 完成后直接发布一个在线网页…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 4.5万 · 产品与生态] 谷歌Antigravity隐藏技巧曝光！派Agent群殴难题、手机无缝敲代码"
+      "rank": 7,
+      "line": "[榜第7位 · 3.5万 · 产品与生态] 一个人就是一个游戏工作室！开源OpenGame爆火：美术配音试玩全包，4天冲上3000星"
+    },
+    {
+      "title": "谷歌Gemini 3.1 Pro狂追Anthropic，RSI神话被泼冷水",
+      "summary": "Arena AI能力负责人Peter Gostev指出，若早期递归自我改进（RSI）真能带来滚雪球优势，数月未进前五的谷歌不可能这么快靠Gemini 3.1 Pro追平前沿。他认为RSI目前的实际优势可能很弱，或者真正的瓶颈在算力、数据和安全上，导致模型无法彻底拉开差距。",
+      "reads": "1.8万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "谷歌Gemini 3.1 Pro级模型正在快速追赶Anthropic和OpenAI，打破了RSI「赢家通吃」的预期",
+        "据称Anthropic和OpenAI内部都有比当前公开版本强得多的模型，但谷歌依然能迅速逼近前沿水平",
+        "Gostev推测，RSI带来的收益可能并未自我强化，或者被算力、数据和安全等现实瓶颈抵消"
+      ],
+      "quote": {
+        "who": "Peter Gostev",
+        "role": "",
+        "said": "有些东西让我觉得不对劲——如果（早期）RSI 是真的，Google 的模型在很多个月里都排在前五之外，怎么可能通过自我改进这么快就追赶到前沿水平？ 显然，RSI 的收益应该是自我强化的，赢家应该获得压倒性优势？那么 Google 拿着 Gemini 3.1 Pro 级别的模型，怎么可能开始追赶 Anthropic 和 OpenAI？据报道这两家都有强得多的内部模型。 这说明要么 RSI 这个概念目前很弱，优势没那么强…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 1.8万 · 模型与能力] 谷歌Gemini 3.1 Pro狂追Anthropic，RSI神话被泼冷水"
+    },
+    {
+      "title": "为躲AI改回电话订座，英国餐厅老板接通一听气炸：对面居然还是AI！",
+      "summary": "英国餐厅快被AI订座机器人逼疯了。为躲避各种booking bots带来的预订混乱，不少店家特意倒退回最原始的纯电话预订，结果根本防不住——刚刚获评英国年度餐厅的Bouchon Racine老板接起一通语气极为逼真的订位电话，聊到最后对方竟承认自己是「AI预订流程」，气得他当场在电话里跟AI大吵一架，警告它永远别再打过来。",
+      "reads": "2.3万",
+      "ago": "6 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Meta旗下的Muse助手本周刚刚在英国上线，能在用户授权下直接读取邮件并代订餐厅桌位，同期当地不少餐饮店主抱怨机器人正造成预订混乱。",
+        "伦敦知名餐厅Bouchon Racine联合老板Dave Strauss表示，改回电话根本挡不住，打进来的AI声音逼真到难以辨别，直到对质才承认是自动化流程…"
+      ],
+      "quote": {
+        "who": "International Cyber Digest",
+        "role": "",
+        "said": "‼️ 一些英国餐厅正改回电话预订，以躲避 AI 预订机器人，而 Meta 的 Muse 助手恰好在那儿上线。 Muse 本周在英国发布，如果用户允许，它可以读取邮件并代为预订餐厅座位。店主们表示这些机器人造成了混乱。 连电话也拦不住它们。伦敦 Bouchon Racine 的联合创始人 Dave Strauss（该店最近被评为英国年度餐厅）说，一个听起来很真实的来电者承认自己是“AI 预订流程”。 他说他跟它吵了一架…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 2.3万 · 产品与生态] 为躲AI改回电话订座，英国餐厅老板接通一听气炸：对面居然还是AI！"
     },
     {
       "title": "微软谷歌靠边站！SpaceX悄悄买成英伟达最大客户，老黄机皇全看马斯克",
       "summary": "微软和谷歌都被甩在了身后，SpaceX自2026下半年起已悄然成为英伟达第一大客户，下一代旗舰Vera Rubin彻底演变为马斯克的主场。野村证券研报披露，老马计划在2027年底冲到13GW以上算力，届时将吞掉英伟达20%–40%的NVL72机架。然而超算中心近半增量尚未落地，甚至还卡在地方听证会上。",
-      "reads": "9.6万",
-      "ago": "6 小时前",
+      "reads": "14万",
+      "ago": "14 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -103,85 +243,62 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 9.6万 · 资本与算力] 微软谷歌靠边站！SpaceX悄悄买成英伟达最大客户，老黄机皇全看马斯克"
+      "rank": 10,
+      "line": "[榜第10位 · 14万 · 资本与算力] 微软谷歌靠边站！SpaceX悄悄买成英伟达最大客户，老黄机皇全看马斯克"
     },
     {
-      "title": "FCC放行100万颗卫星！SpaceX要把AI数据中心送上天，靠太阳能降本",
-      "summary": "地面电荒终于把算力逼向了太空。FCC 已批准 SpaceX 部署多达 100 万颗轨道数据中心卫星，用于推进其 Starmind 项目。该项目预计通过在太空中直接捕获太阳能，大幅压低 AI 数据中心的建设与运营成本。",
-      "reads": "2.1万",
-      "ago": "2 小时前",
+      "title": "974亿买OpenAI被拒！马斯克当年想当CEO，如今连门都进不去",
+      "summary": "OpenAI董事会一致拒绝马斯克974亿美元收购要约，主席Bret Taylor直言「OpenAI不出售」。这场闹剧始于2017年，当时马斯克要求50%-60%股权、初始董事会控制权及CEO职位被拒。七年后的2025年，他带着天价支票卷土重来，再次碰壁。",
+      "reads": "1.0万",
+      "ago": "4 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "SpaceX 的 Starmind 项目计划构建轨道数据中心卫星网络，将 AI 机房直接送入太空运行。",
-        "项目核心逻辑在于借用无遮挡的太空太阳能，缓解地面电力紧缺与散热受限对 AI 扩张的束缚。",
-        "弗吉尼亚大学教授 Peter Beling 指出，地球资源客观存在极限，太空算力将成为化解这一约束的「泄压阀」。"
+        "2017年谈判中，Ilya Sutskever与Greg Brockman警告马斯克计划将导致「AGI独裁」，Musk随后暂停注资。",
+        "2018年马斯克离任董事会，曾发邮件称OpenAI相对Google「注定失败」，并提议将其并入Tesla作为「现金牛」。",
+        "奥特曼在X上反讽回应收购要约：「谢谢，但我们愿意用97.4亿美元买推特」。",
+        "OpenAI非营利组织曾称从马斯克处筹集资金不足4500万美元，远低于其承诺的10亿美元。"
       ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "Nav Toor",
         "role": "",
-        "said": "🇺🇸SpaceX 的 Starmind 项目预计通过利用太阳能，大幅降低 AI 数据中心的成本。 正如 UVA 教授 Peter Beling 所说：“太空是地球有限资源这一事实的泄压阀。” FCC 刚刚批准了多达 100 万颗此类轨道数据中心卫星。 作者: Bri"
+        "said": "2017年，Elon Musk 想要 OpenAI 的多数股权、初始董事会控制权以及 CEO 职位。 其他创始人说：不。 七年后，他带着一个 974 亿美元的收购要约回来，想夺取控制权。 OpenAI 于 2015 年 12 月作为非营利组织成立。其目标是构建“造福全人类”的 AI。Musk 是联合创始人兼联合主席。 OpenAI 表示其资助者承诺了 10 亿美元，Musk 写道他将“补足其他人未提供的部分”。Ope…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 2.1万 · 资本与算力] FCC放行100万颗卫星！SpaceX要把AI数据中心送上天，靠太阳能降本"
+      "rank": 11,
+      "line": "[榜第11位 · 1.0万 · 资本与算力] 974亿买OpenAI被拒！马斯克当年想当CEO，如今连门都进不去"
     },
     {
-      "title": "别把Token押给一家！Databricks数据：3成流向开源，71%企业用2家以上",
-      "summary": "Databricks AI 系统专家 Yuchen Jin 借 Gemini Neon 回归提醒企业：别把 Token 支出锁定在单一供应商。其引用的 Databricks AI Gateway 数据显示，30%+ Token 流向开源模型，71% 活跃企业使用 2 家以上供应商。",
-      "reads": "1.3万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Databricks AI Gateway 企业客户中，31% 使用 4 家以上模型供应商。",
-        "Yuchen Jin 强调不同客户画像存在差异，具体数据详见 Databricks AI Index。",
-        "观点核心：未来不会有唯一赢家，企业架构应适配「多 AI」并行。"
-      ],
-      "quote": {
-        "who": "Yuchen Jin",
-        "role": "",
-        "said": "@stanmarion 不太一样，毕竟客户画像有差异。我们在 Databricks AI Index 网站上公开了数据："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 1.3万 · 产品与生态] 别把Token押给一家！Databricks数据：3成流向开源，71%企业用2家以上"
-    },
-    {
-      "title": "暴雨天AI眼力见碾压人类！特斯拉FSD v15神级视觉曝光",
-      "summary": "特斯拉FSD v15的SUPERHUMAN VISION功能火了！即便在大雨、极低能见度甚至触发摄像头可见性警告的情况下，屏幕依然能清晰标出周围车辆和行驶路径。Reality View利用车身多个摄像头构建实时画面，让作者感叹：人类的一双眼睛似乎也没那么亮眼。",
-      "reads": "1.4万",
-      "ago": "1 小时前",
+      "title": "18岁少年建数学题库，AI两天解出900道！数学家：别卷了",
+      "summary": "18岁少年创建的数万道开放数学问题网站，两天内被解出约900道。免疫学教授Derya Unutmaz感叹AI数学进步惊人，称自己此前预测2028年解完太保守。他随后回复网友：如果论文能被AI agent解出，做这类课题就是浪费时间；数学问题并非为了让人拿来做论文或建立职业生涯。",
+      "reads": "5866",
+      "ago": "2 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Reality View通过整合特斯拉周围多个摄像头的视角，构建出实时的道路画面。",
-        "该功能在恶劣天气下依然能保持对车辆和路径的清晰映射，展示了AI感知与人类视觉的差异。"
+        "发帖者按当前速度预测，明年年初可能全部解完。",
+        "Derya Unutmaz强调，数学问题的存在不是为了让人做论文或建立职业生涯。"
       ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "Derya Unutmaz, MD",
         "role": "",
-        "said": "Tesla FSD v15 的 SUPERHUMAN VISION 让我们看到了 AI 眼中的道路，相当狂野。 大雨倾盆，能见度极差，甚至触发了摄像头视野警告。但屏幕上的车辆和行驶路径依然清晰映射。 Reality View 利用 Tesla 周围多个摄像头视角构建出这张实时画面。 突然之间，我们这一双眼睛似乎也没那么了不起了。 @Tesla @Tesla_AI / 作者：Annette，设计：Janné"
+        "said": "@css9797 如果你的论文能被一个 AI 智能体解决，那你就是在浪费时间。数学问题存在的目的不是为了让人拿它写论文或谋生。你懂吗？"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 1.4万 · 模型与能力] 暴雨天AI眼力见碾压人类！特斯拉FSD v15神级视觉曝光"
+      "rank": 12,
+      "line": "[榜第12位 · 5866 · 模型与能力] 18岁少年建数学题库，AI两天解出900道！数学家：别卷了"
     },
     {
       "title": "别等小灰人了！外星文明几乎必然是机器，人类遇见的第一个异族心智是AI",
       "summary": "人类期盼的小灰人和飞碟大概率只是科幻错觉：在漫长的星际时间线上，我们能遇到的地外文明几乎必然是机器智能。更反直觉的是，AI大过滤器根本解释不了宇宙寂静，失控的自复制探测器早该铺满整个银河系。到头来，人类正在面对的第一个「非人超级心智」，根本不用去深空打捞，而是我们正在亲手敲出的ASI。",
-      "reads": "11万",
-      "ago": "9 小时前",
+      "reads": "16万",
+      "ago": "17 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -199,206 +316,82 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 11万 · 模型与能力] 别等小灰人了！外星文明几乎必然是机器，人类遇见的第一个异族心智是AI"
-    },
-    {
-      "title": "人类写屎山天经地义，AI写Bug就被质疑？给AI的容错率比人低100倍",
-      "summary": "我们给AI的容错比人类低100倍：Waymo撞一次就上新闻，编码智能体被反复无视不读代码，还得大声问5次决定。Claude Code团队成员Thariq还调侃，AI要比顶尖CEO高效100倍，别人才信它转向做狗用牙刷。Max For AI赞同称，人习惯人类犯错却苛求AI零失误，从能力超越到赢得信任仍有鸿沟。",
-      "reads": "25万",
-      "ago": "13 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Thariq以「打造一家十亿美元SaaS公司，别犯错」为例，指出人们在结果层面对AI的容错要求远比对人类严苛。",
-        "Max For AI指出，人类司机常因疲劳、酒驾、看手机出事故却少被质疑能否继续开车，而Waymo或萝卜快跑一次事故就可能成为全国性新闻并引发上路讨论。",
-        "Max For AI认为，即便自动驾驶的事故率已低于人类驾驶，人们也未必愿意把生命交给它，因为统计学上的安全和心理上的安全是两回事。",
-        "在软件开发上，Max For AI提到人类也会写大量Bug、制造「屎山」、引入安全漏洞，甚至改一行代码搞崩生产环境。"
-      ],
-      "quote": {
-        "who": "Max For AI",
-        "role": "",
-        "said": "@cccy0000 也许AI可以，但anthropic的AI不可以🙂‍↔️"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 25万 · 模型与能力] 人类写屎山天经地义，AI写Bug就被质疑？给AI的容错率比人低100倍"
-    },
-    {
-      "title": "Dario想当AI寡头？先问问这帮对手答不答应",
-      "summary": "硅谷知名投资人Gavin Baker在最新投资者信中提出，若OpenAI和Anthropic率先实现递归自我改进（RSI），AI智能市场将形成极强定价权的寡头垄断，利润高度集中。但随后有观点指出，这一判断可能被现实打脸：美国内部有OpenAI、Google Gemini 4 Neon等家族，外部有DeepSeek、GLM、Kimi、Qwen等全力冲刺开源普惠，智能不会只锁死在A…",
-      "reads": "9436",
-      "ago": "2 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "Gavin Baker认为，若OpenAI和Anthropic率先实现RSI并加速研发，利润将高度集中在这两家公司，AI应用公司需向其购买智能甚至面对其下场…",
-        "若Google、xAI、Meta及中美开源厂商持续跟进，智能售价将接近生产成本，价值流向算力供应商、终端用户和真实业务场景。",
-        "有观点反驳称，SALP信中让Dario和Anthropic变寡头的假设可能被打脸，垂直整合、算力成本更低的玩家未来会杀出。",
-        "有人预测接下来AI行业最大黑天鹅是Google宣布Gemini开源，称目前尚未发生但若开源将是惊天动地的大事。"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "@qingqingdilaiP 目前还没有，但如果开源将是一个惊天动地的大事"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 9436 · 资本与算力] Dario想当AI寡头？先问问这帮对手答不答应"
-    },
-    {
-      "title": "50万人逼停算法！Neuralink患者被AI判死刑，YouTube连夜滑跪",
-      "summary": "YouTube突然停掉Neuralink患者Bradford Smith的视频广告收入，理由是内容「令人不适」。Smith患有ALS无法说话，视频旁白是用AI重建的自己的声音。他推测是自动审核系统因此误判了他。舆论发酵一天后，YouTube撤销决定并道歉。",
-      "reads": "1.5万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Smith认为，自动审核系统可能因为视频使用了AI生成的声音而将其标记为违规内容。",
-        "Smith表示，不应该需要50万人愤怒之后才能得到一次真人审核。"
-      ],
-      "quote": {
-        "who": "International Cyber Digest",
-        "role": "",
-        "said": "YouTube 切断了 ALS（肌萎缩侧索硬化症）患者 Neuralink 用户的广告收入，称他的视频是“令人不满或反感的内容”。 Bradford Smith 已经无法说话。他用 AI 复刻自己的声音来为视频配音，并认为自动审查系统因此标记了他。 YouTube 在一天后撤销了决定并道歉。Smith 表示：“真的不应该需要让 50 万人愤怒，才能让人类进行真实审查。”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 1.5万 · 产品与生态] 50万人逼停算法！Neuralink患者被AI判死刑，YouTube连夜滑跪"
-    },
-    {
-      "title": "多头暴跌60%、对冲全失效！AI史上最惨回撤曝光，硅谷傲慢被市场打醒",
-      "summary": "最大多头暴跌超60%、对冲空头反向飙升30%，一场被称为「AI因子史上最惨」的量化踩踏内幕近日曝光。网传自白信显示，该机构在夏季极端波动中多空双亏，跌幅甚至击穿了互联网泡沫时期的风控模型。作者自嘲此前抱有硅谷的傲慢，自以为比华尔街懂AI，结果被短期市场狠狠打脸。",
-      "reads": "19万",
-      "ago": "15 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "对冲全面倒挂：做空美光（-30%）对冲做多SK海力士或铠侠（-55%至-65%）不仅没能平抑波动，用于兜底的看跌期权也完全失效，形成剧烈多空价差亏损。",
-        "谣言引发踩踏双杀：机构陷入困境的消息在纽约传开后，原本做空的「AI颠覆概念股」数日内暴涨近30%，组合流动性迅速枯竭，导致敞口彻底失控。",
-        "推演走向科幻：信中推测长期国债被清零后只能买黄金，但若AI加速发展导致2030年代初实现小行星采矿，黄金也将严重过剩并崩盘。",
-        "被戏称为「2 Situational 2 Aware」的信件大谈超人类CEO与马斯克商业帝国算力变现，其宏大叙事被外界广泛调侃充斥着大模型生成的痕迹。"
-      ],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "那封 Situational Awareness 的信显然是 AI 写的： “Elon 惊人的创业和管理记录目前享有溢价倍数，但 ASI（超级人工智能）将在规模化方面提供卓越的领导力：全知全能的全能型明星 CEO 随时待命，遍布公司每个部门并拥有所有企业信息的访问权限。它们在领导超高速超人智能体集群方面尤其具有优势。客户和供应商都可以使用 ASI 智能体来委托谈判以获得更好的结果，从而减少摩擦和先前关系的作用。Elo…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 19万 · 资本与算力] 多头暴跌60%、对冲全失效！AI史上最惨回撤曝光，硅谷傲慢被市场打醒"
-    },
-    {
-      "title": "258个AI游戏全开源！Fable 5.2一条提示词造出3D大作",
-      "summary": "有人整理了目前最全的Fable 5.2游戏库，收录了258个可直接在浏览器打开游玩的AI生成作品。其中Saltline FPS由Anthropic工程师一次性提示生成，耗时8小时花费约550美元，模型、音效、贴图全由代码实现。",
-      "reads": "5413",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "CROSSTOWN纽约开放世界号称Fable 5.2早期版7天搞定，对比Rockstar的8年开发周期",
-        "Oil Paint手绘油画风游戏不到1小时生成，每帧包含150万笔触",
-        "Uno com Escada仅603KB纯HTML，车辆、天空及发动机声音全代码生成",
-        "使用需切换至Fable 5.2付费计划，并输入要求单HTML及资产全代码生成的提示词"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "🫢卧槽！硅谷大厂花几百万调教的“官方绝密人设”、防越狱规则、工具调用逻辑、Agent/Skills/子代理设计、推理强度控制……现在一行不落全公开了，每天更新，提示词随便抄！ GitHub神仓asgeirtj/system_prompts_leaks，把ChatGPT、Claude、Gemini、Grok、Claude Code、Codex、Antigravity、Cursor、DeepSeek、Kimi、Qwen…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 5413 · 产品与生态] 258个AI游戏全开源！Fable 5.2一条提示词造出3D大作"
+      "line": "[榜第13位 · 16万 · 模型与能力] 别等小灰人了！外星文明几乎必然是机器，人类遇见的第一个异族心智是AI"
     },
     {
-      "title": "Meta新Agent Muse刚落地，就给孩子建档案！ICO紧急喊停",
-      "summary": "Meta新AI Agent Muse刚在英国上线，就被曝出越界行为。有用户称在授权Muse访问Gmail后，它竟开始为她的孩子建立记忆档案。英国隐私监管机构ICO已对这次发布表达担忧，警告用户警惕AI过度收集私人信息。",
-      "reads": "4838",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "别把Token长约锁死在一家！Databricks揭底：71%企业同时用两家以上模型",
+      "summary": "大模型赛道根本不存在所谓的唯一赢家，企业千万别把几年的 Token 支出锁死在单一厂商身上。随着 Google 凭 Gemini Neon 强势回归，Databricks 员工 Yuchen Jin 晒出 AI Gateway 后台实测：71% 的活跃企业在同时使用 2 家以上模型供应商，31% 接入 4 家以上，更有超 30% 的 Token 直接跑在开源模型上。",
+      "reads": "3.1万",
+      "ago": "9 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "Jacqui Merrington在The Independent撰文称，Muse在三天内「比她老公还了解她」",
-        "记忆档案是在用户请求Muse帮忙购买圣诞礼物后出现的，涉及其子女信息",
-        "ICO（英国信息专员办公室）已正式对Muse在英国的发布流程提出隐私担忧",
-        "该事件引发社区关于AI Agent权限边界的讨论，建议用户谨慎授权访问私人邮箱"
+        "Google 凭借 Gemini Neon 回归战局，再次证明头部大模型轮番坐庄，签下数年排他长约极易被技术迭代背刺",
+        "未来注定是多模型混跑的格局，Databricks AI Gateway 活跃企业中 71% 使用 2 个及以上模型供应商，31% 的企业甚至同时调用 4 个…",
+        "开源模型在企业真实业务中站稳脚跟，企业消耗的 Token 中已有超过 30% 流向开源模型",
+        "相关企业用量数据已公开在 Databricks AI Index 网站，不过不同客户画像和业务场景之间的用量分布会有差异"
       ],
       "quote": {
-        "who": "International Cyber Digest",
+        "who": "Yuchen Jin",
         "role": "",
-        "said": "‼️ 一位给 Meta 新 AI 智能体 Muse 开放了 Gmail 权限的作家表示，它开始在她的孩子身上建立记忆文件。 Jacqui Merrington 在《独立报》撰文称，短短三天内，Muse “了解我的程度甚至超过了我自己的丈夫”。 关于她孩子的文件是在她请求帮忙购买圣诞礼物后出现的。 Meta 刚刚在英国上线了 Muse。英国隐私监管机构 ICO 已对此次发布表示担忧。 也许你不该把你的 AI 机器人接入…"
+        "said": "@stanmarion 不太一样，毕竟客户画像有差异。我们在 Databricks AI Index 网站上公开了数据："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 4838 · 政策与安全] Meta新Agent Muse刚落地，就给孩子建档案！ICO紧急喊停"
+      "line": "[榜第14位 · 3.1万 · 产品与生态] 别把Token长约锁死在一家！Databricks揭底：71%企业同时用两家以上模型"
     },
     {
-      "title": "一年狂借5990亿美元！全球AI发债超去年两倍多，算力吞金兽杀疯了",
-      "summary": "全球 AI 举债狂潮彻底失控，年内借债规模已飙升至创纪录的 5990 亿美元，直接超出 2025 年全年 2260 亿美元纪录的两倍多。金融分析机构 The Kobeissi Letter 披露，这场大加杠杆的盛宴主要由高评级投资级巨头带头领跑；光是 11 月单月，全球就又抛出了 800 亿美元 AI 债券。",
-      "reads": "17万",
-      "ago": "17 小时前",
-      "category": "资本与算力",
+      "title": "谷歌Antigravity隐藏技巧曝光！派Agent群殴难题、手机无缝敲代码",
+      "summary": "手握极强的 Gemini 4 Neon，多数人却根本没榨干官方智能体 Antigravity 的威力。Alex Finn 晒出几个隐藏神操作：/swarm 能派一队 Agent 围攻架构难题，/grill-me 会在开工前连环拷问揪出方案漏洞，甚至打开远程控制就能直接掏出手机接着写代码。",
+      "reads": "4.9万",
+      "ago": "11 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "年内迄今全球 AI 相关债务发行总量冲上 5990 亿美元，刷新历史极值",
-        "该规模已超过去年全年的历史纪录（2260 亿美元）两倍以上",
-        "发行主体绝大多数为投资级借款人，其余由高收益债、杠杆贷款及私募信贷构成",
-        "仅 11 月单月全球 AI 相关发债就达 800 亿美元"
+        "输入 /swarm 可派出一组 AI 智能体分工协作，专门解决架构设计等拥有多种解法的复杂难题。",
+        "输入 /grill-me 会让智能体在正式开工前列出一长串问题进行追问，提前扫清方案中的逻辑漏洞。",
+        "在「Settings → Application → Remote control」中生成链接，即可跳过没有移动端 App 的限制，随时用手机继续写代码。",
+        "将 Neon 用于非编程的知识工作时，可在设置里切换为更简单直观的低技术门槛界面。"
       ],
       "quote": {
-        "who": "The Kobeissi Letter",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "突发：全球 AI 相关债务发行年初至今达到创纪录的 5990 亿美元。 这比 2025 年创下的全年纪录 2260 亿美元翻了一倍多。 其中大部分债务由投资级借款人发行，其次是高收益、杠杆贷款和私人债务借款人。 仅 11 月，全球就发行了 800 亿美元的 AI 相关债务。 今年只有 6 月的月度债务发行量更大，为 1150 亿美元。 AI 融资正在飙升。"
+        "said": "Gemini 4 Neon 是目前最强的模型之一，但大多数人不知道如何从 Antigravity（Google 为它打造的智能体应用）中榨取最大价值。 Alex Finn 的四个技巧： → /swarm 会派出一支 AI 智能体团队去攻克那些答案可能很多的难题，比如规划你的架构 → /grill-me 让 Antigravity 在你开始构建之前先问你一长串问题，确保你的计划没有漏洞 → 虽然没有移动端 App，但…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 17万 · 资本与算力] 一年狂借5990亿美元！全球AI发债超去年两倍多，算力吞金兽杀疯了"
+      "line": "[榜第15位 · 4.9万 · 产品与生态] 谷歌Antigravity隐藏技巧曝光！派Agent群殴难题、手机无缝敲代码"
     },
     {
-      "title": "Grok Bot黑五首超ChatGPT！AI购物订单暴增112倍",
-      "summary": "Grok Bot在2026年黑五期间首次超越ChatGPT，拿下AI智能体订单20%份额。据Forter Intelligence实时数据，其商户网络中AI智能体下单量是去年同期的112倍，且平均客单价高达$224，远超人类直接购买的$99。",
-      "reads": "7871",
-      "ago": "5 小时前",
-      "category": "产品与生态",
+      "title": "FCC放行100万颗卫星！SpaceX要把AI数据中心送上天，靠太阳能降本",
+      "summary": "地面电荒终于把算力逼向了太空。FCC 已批准 SpaceX 部署多达 100 万颗轨道数据中心卫星，用于推进其 Starmind 项目。该项目预计通过在太空中直接捕获太阳能，大幅压低 AI 数据中心的建设与运营成本。",
+      "reads": "3.9万",
+      "ago": "10 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "Grok Bot平均客单价$281，高于ChatGPT的$241；Meta因接入自家购物系统数据被指不可靠。",
-        "Forter批准的总GMV（智能体+人类）达$6.3B，同比增长18%。",
-        "订单金额分布：26%低于$50，46%在$50-$200之间，18%在$200-$500之间。",
-        "行业均值：旅行$508、实体商品$249、数字商品$133、外卖$119。"
+        "SpaceX 的 Starmind 项目计划构建轨道数据中心卫星网络，将 AI 机房直接送入太空运行。",
+        "项目核心逻辑在于借用无遮挡的太空太阳能，缓解地面电力紧缺与散热受限对 AI 扩张的束缚。",
+        "弗吉尼亚大学教授 Peter Beling 指出，地球资源客观存在极限，太空算力将成为化解这一约束的「泄压阀」。"
       ],
       "quote": {
-        "who": "Brian Roemmele",
+        "who": "Mario Nawfal",
         "role": "",
-        "said": "炸裂！ Grok Bot 目前占据了 Cyberweek 所有 AI 智能体订单的 20%！ 首次超越 ChatGPT！ - Grok Bot 20%，平均客单价 $281 - ChatGPT 18%，平均客单价 $241 （Meta 因为集成到自家购物系统，数据有水分。） Forter Intelligence 正在实时追踪其商户网络在 2026 年 Cyber Week 期间的智能体订单（由 AI 智能体自行下的…"
+        "said": "🇺🇸SpaceX 的 Starmind 项目预计通过利用太阳能，大幅降低 AI 数据中心的成本。 正如 UVA 教授 Peter Beling 所说：“太空是地球有限资源这一事实的泄压阀。” FCC 刚刚批准了多达 100 万颗此类轨道数据中心卫星。 作者: Bri"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 7871 · 产品与生态] Grok Bot黑五首超ChatGPT！AI购物订单暴增112倍"
+      "line": "[榜第16位 · 3.9万 · 资本与算力] FCC放行100万颗卫星！SpaceX要把AI数据中心送上天，靠太阳能降本"
     }
   ],
   "board_count": 16,
