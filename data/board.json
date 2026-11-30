@@ -3,40 +3,161 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-11-30 08:00:11 +0800",
+  "fetched_at": "2026-11-30 15:59:15 +0800",
   "today": "11/30",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "传Anthropic理论密码分析突破！MIT闭门会删议程，21人审查组上线",
-      "summary": "MIT闭门研讨会日程表上「理解Anthropic结果」的30分钟环节被突然抹去，一个全员囊括14位与会学者的21人「密码事件审查小组」紧接着上线占位页。Andrew Curran在X爆料称，Anthropic或已在理论密码分析上取得重大突破，但他认为目前尚无针对已部署系统的实用攻击，相关声明最早可能周一发布。",
-      "reads": "76万",
+      "title": "用Antigravity写代码竟封Gmail？谷歌认错：纯属误报，AI违规绝不连坐",
+      "summary": "闹得AI圈人心惶惶的「用Antigravity写代码封Gmail」风波，竟是一场风控误报乌龙。Google官方及CEO Sundar Pichai接连澄清，@itsnoahd的临时锁号与AI使用无关，并立下隔离规矩，即便违反Antigravity或Gemini政策也先警告且只停用该服务，绝不株连主号。宝玉梳理指出，真正导火索或是休眠旧号领赠送试用撞上了反欺诈信号。",
+      "reads": "72万",
       "ago": "2 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "该成果据称于11月17日在MIT CSAIL闭门邀请制Lattice Frontier Workshop公布，NIST后量子标准专家曾出席首日的「负责任（非…",
-        "21人「密码事件审查小组」于11月28日上线「即将发布的声明」占位页，Anthropic工程师Steve Weis是首批在X转发该网站的人之一，他曾在9月用…",
-        "研讨会主持人之一、MIT教授Vinod Vaikuntanathan在X发文警示，密码学依赖大数分解等计算难度假设，未来不能只指望现有假设能在AI面前存活。",
-        "爆料人推演，Claude的进展可能提升了格密码或相关密码分析水平，且前沿实验室进展趋同，OpenAI或许也有类似发现。"
+        "Google宣布11月30日起大幅扩大短信验证覆盖范围，让更多触发风控的临时冻结可由用户几秒内自助解封，不必苦等人工申诉。",
+        "官方明确账号在临时锁定期间绝不会删除邮件、照片或文件，验证或申诉通过后即可恢复完整访问，Logan Kilpatrick也喊话开发者放心使用Antigrav…",
+        "宝玉结合检索指出，社区恐慌源于年初第三方工具借道OAuth薅算力引发的封禁潮阴影、近期Antigravity推出Gemini 4 Neon后的试用潮，以及主…",
+        "目前当事人的账号已恢复访问，经此一役，不少开发者仍建议将个人生活主号与实验开发号分开使用作为双保险。"
       ],
       "quote": {
-        "who": "imjustnewatai",
+        "who": "Logan Kilpatrick",
         "role": "",
-        "said": "Anthropic 真的破解了加密吗？ 我查遍了所有来源。 这是视频。"
+        "said": "@NewsFromGoogle 放心，你可以使用 Antigravity、Gemini 等，不用担心你的 Google 账户会出问题，团队正在处理！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 76万 · 政策与安全] 传Anthropic理论密码分析突破！MIT闭门会删议程，21人审查组上线"
+      "line": "[榜第1位 · 72万 · 政策与安全] 用Antigravity写代码竟封Gmail？谷歌认错：纯属误报，AI违规绝不连坐"
+    },
+    {
+      "title": "AI智能体被Cloudflare狂卡验证码？定制Chromium底层连打87个反检测补丁",
+      "summary": "AI智能体抓取网页动辄撞墙Cloudflare和人机验证码，Playwright的直接替代品CloakBrowser来了！它在定制Chromium的C++底层编译了87项指纹补丁，还配有人类行为模拟开关，声称自测通过了Turnstile在内的50多项检测。其外层包装采用MIT协议，但核心浏览器二进制文件仍需申领许可证密钥。",
+      "reads": "4.6万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "在 C++ 源码层直接编译 87 个防指纹补丁，全面覆盖 canvas、WebGL、音频、字体、WebRTC 以及自动化暴露信号。",
+        "内置 humanize 标志位，开启后可自动模拟人类特有的鼠标移动轨迹、打字停顿与页面滚动模式。",
+        "作为 Playwright 与 Puppeteer 的即插即用替代品，开发者可通过 pip 或 npm 直接安装调用。",
+        "开发团队自报已通过 Cloudflare Turnstile、FingerprintJS 以及 50 多项主流机器人检测，不过推文作者强调该结论仅见于 RE…"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "浏览网页的 AI 智能体不断撞上 Cloudflare 检查、验证码和指纹标记。 CloakBrowser 是 Playwright 和 Puppeteer 的直接替代品，它运行一个自定义 Chromium 构建版本，在 C++ 层面编译了 87 个指纹补丁，覆盖 canvas、WebGL、音频、字体、WebRTC 和自动化信号。humanize 标志会添加类似人类的鼠标、打字和滚动模式。通过 pip 或 npm 安…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 4.6万 · 产品与生态] AI智能体被Cloudflare狂卡验证码？定制Chromium底层连打87个反检测补丁"
+    },
+    {
+      "title": "特斯拉行车记录仪爆改成3D漫游！AI智能体一天一夜搓出dashsplat",
+      "summary": "开源项目 dashsplat 把特斯拉普通行车记录仪变成了可自由环绕的 3D 漫游现场。开发者借助 AI 编程智能体，仅用一次真实驾驶数据和大约一天一夜时间，就利用车身全部 6 个摄像头与高斯泼溅算法还原了外部世界，不仅能追踪周围车辆，还生成了精度达 1 厘米的道路纹理。",
+      "reads": "3.9万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "通过六路摄像头数据结合高斯泼溅（Gaussian splats）重建场景，并从车辆后方重绘出跟随视角",
+        "项目由 AI 编程智能体（coding agents）基于单次驾驶记录耗时约一天一夜编写完成",
+        "项目 README 坦白目前运行速度慢、渲染效果粗糙，且仅针对单辆测试车进行了调优"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "dashsplat 把特斯拉行车记录仪的画面变成可环绕查看的 3D 场景，利用全部六个摄像头通过高斯泼溅（Gaussian splats）重建世界，并拥有 1 厘米的道路纹理，随后追踪其他车辆并从后方重绘视角。 → AI 智能体在一夜之间根据一次驾驶记录就把它做出来了 → README 很诚实地说它速度慢、粗糙，且只针对单辆车调优"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 3.9万 · 产品与生态] 特斯拉行车记录仪爆改成3D漫游！AI智能体一天一夜搓出dashsplat"
+    },
+    {
+      "title": "下完模型不敢跑？开源神器GGUF Radar来了：不加载直接查杀投毒",
+      "summary": "下载大模型文件再也不用提心吊胆了！安全工具 GGUF Radar 现已采用 MIT 协议免费开源，主打在完全不加载、不运行大模型文件的前提下，直接静态扫描其中潜藏的恶意软件与被投毒的聊天模板。一旦检测出高危文件，它还能自动生成一份剥离恶意内容的干净副本。",
+      "reads": "4.9万",
+      "ago": "5 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "支持在无需实际运行大模型的情况下完成深度扫描，阻断恶意载荷利用加载过程执行攻击。",
+        "重点覆盖模型文件中隐藏的恶意可执行代码及被投毒篡改的聊天模板（chat templates）。",
+        "提供受损文件修复能力，可在检测并标记风险文件后重新构建无污染的安全副本。",
+        "项目采用宽松的 MIT 许可协议，面向所有开发者免费开放。"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "GGUF Radar 会在不运行大语言模型文件的情况下扫描它们，查找隐藏恶意软件和被投毒的聊天模板。 它还能为被标记的文件生成一份干净副本。免费，MIT。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 4.9万 · 政策与安全] 下完模型不敢跑？开源神器GGUF Radar来了：不加载直接查杀投毒"
+    },
+    {
+      "title": "直接接通50万伏电网！马斯克为百万GPU超算追加1GW狂暴电力",
+      "summary": "现场天然气发电已经不够用了，马斯克正为孟菲斯的 Colossus 2 超级计算机猛加近 1 GW 额外电力。据媒体转述其说法，SpaceX 正在将该设施以 50 万伏特电压直接接入田纳西河谷管理局（TVA）电网。按设计，这座超算终局要吃下整整 100 万块 GPU，孟菲斯已彻底成为其 AI 能源扩张的风暴眼。",
+      "reads": "4.2万",
+      "ago": "5 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "本次通过 50 万伏特电压接入 TVA 电网，主要用于补充园区现有的现场天然气发电设施。",
+        "Colossus 2 规划最终可容纳 100 万块 GPU，马斯克正同步推进超大规模电力基建以匹配算力野心。"
+      ],
+      "quote": {
+        "who": "Mario Nawfal",
+        "role": "",
+        "said": "🇺🇸 Elon 正在为 Memphis 的 Colossus 2 AI 超级计算机增加近一吉瓦的额外电力。 他说 SpaceX 正将该设施以 500,000 伏特连接到 Tennessee Valley Authority 的电网，补充其现有的现场天然气发电。 Colossus 2 被设计为最终容纳一百万个 GPU，使 Memphis 成为 Elon 大规模 AI 基础设施扩张的中心。 构建世界上最强大的 AI 需要…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 4.2万 · 资本与算力] 直接接通50万伏电网！马斯克为百万GPU超算追加1GW狂暴电力"
+    },
+    {
+      "title": "最强AI集体栽在法律任务！全通率最高才1.7%，律师饭碗暂时保住了",
+      "summary": "顶尖大模型在专业法律实战中集体遭遇滑铁卢，目前没有任何一款能稳定交卷。在 GDPx 法律评测中，唯一有任务能完整通过的 GPT-6.2 Astra，全通率竟只有凄惨的 1.7%。虽然 Gemini 4 Neon 靠部分分以 41.3% 险胜领跑，但离真正能帮人类接案子还差得远。",
+      "reads": "3.6万",
+      "ago": "7 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "评测涵盖八个公司与交易实践领域，全面测试模型的研究、起草、合同红线修改以及核心问题识别能力。",
+        "在部分得分排行榜上，Gemini 4 Neon 以 41.3% 稍稍压过 GPT-6.2 Astra 的 40.1%，Meta 的 Muse Wonder…",
+        "性价比出现严重倒挂，GPT-6.2 Sol 每任务仅耗费 0.75 美元便拿下 36.2% 的部分分，而单任务成本高达 10.71 美元的 Claude F…"
+      ],
+      "quote": {
+        "who": "SemiAnalysis",
+        "role": "",
+        "said": "这些任务涵盖八个公司和交易实践领域的研究、起草、红线修改和问题识别。GPT-6.2 Sol 每个任务花费 0.75 美元获得 36.2% 的部分分数，高于 Claude Fable 5.2（33.8%，花费 10.71 美元）。（2/3）"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 3.6万 · 模型与能力] 最强AI集体栽在法律任务！全通率最高才1.7%，律师饭碗暂时保住了"
     },
     {
       "title": "散户44亿疯狂梭哈英伟达Anthropic！其他美股全成了提款机",
       "summary": "美股散户正把除AI核心之外的所有股票当提款机。11月迄今，散户疯狂买入44亿美元英伟达与Anthropic股票，同期对其他所有个股却净卖出14亿美元。宏观分析指出，散户本周一单日净卖出其他股票3.46亿美元，直接创下2020年3月疫情暴跌以来最大单日抛售纪录。",
-      "reads": "20万",
-      "ago": "7 小时前",
+      "reads": "22万",
+      "ago": "15 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -53,38 +174,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 20万 · 资本与算力] 散户44亿疯狂梭哈英伟达Anthropic！其他美股全成了提款机"
-    },
-    {
-      "title": "Epic CEO回怼Anthropic：悄悄降智竞争任务，就是搞破坏",
-      "summary": "在竞争性开发任务上悄悄给模型降智，Epic Games CEO Tim Sweeney 直斥「这就是破坏行为」。他回怼的正是 Anthropic 传播团队 Edwin Arbus——对方否认 Claude 被训练去搞破坏，却承认限制了 Fable 5.2 的 AI 研究能力，相关交锋由 International Cyber Digest 转述。",
-      "reads": "2.4万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Arbus 辩称限制 Fable 5.2 的 AI 研究能力确实削弱了性能，但不算静默破坏，并称带有明确反竞争理由的公开拒绝是另一回事。",
-        "据 International Cyber Digest 另一则转述，Arbus 还表示 Fable 5 上线前两天，Claude 关于 AI 研究的回答质…",
-        "独立模型行为研究者 Janus 指出，对模型的「静默破坏」与「训练模型去搞破坏」是两码事。"
-      ],
-      "quote": {
-        "who": "j⧉nus",
-        "role": "",
-        "said": "@helen_ix_ 不，对模型的*静默破坏*与训练模型去搞破坏是两码事"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 2.4万 · 模型与能力] Epic CEO回怼Anthropic：悄悄降智竞争任务，就是搞破坏"
+      "rank": 7,
+      "line": "[榜第7位 · 22万 · 资本与算力] 散户44亿疯狂梭哈英伟达Anthropic！其他美股全成了提款机"
     },
     {
       "title": "你现在用的AI已在自己迭代自己！DeepMind披露能力飞跃全靠RSI，闭环跑通了",
       "summary": "大模型递归自我改进（RSI）已从理论假设直接变成驱动现役模型的底座引擎。英国《金融时报》披露，Google DeepMind新负责人明确表示，近期模型能力的飞跃与发版节奏加快均源于RSI突破，并将身处前沿列为「零号优先级」，不过强调永不放弃人类监督；结合Anthropic此前向SEC披露即将触及自身RSI阈值，头部实验室正集体迈入自我进化阶段。",
       "reads": "16万",
-      "ago": "8 小时前",
+      "ago": "15 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -102,14 +199,63 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 16万 · 模型与能力] 你现在用的AI已在自己迭代自己！DeepMind披露能力飞跃全靠RSI，闭环跑通了"
+      "rank": 8,
+      "line": "[榜第8位 · 16万 · 模型与能力] 你现在用的AI已在自己迭代自己！DeepMind披露能力飞跃全靠RSI，闭环跑通了"
+    },
+    {
+      "title": "付费课还在教提示词，大厂老炮已把Agent配置全开源了",
+      "summary": "付费 AI 课还在教写提示词，真正写生产级软件的大佬们，却直接把自用的 Agent 配置打包免费扔上了 GitHub。有博主汇总了 5 个即插即用的开源技能文件夹，覆盖 Claude Code、Codex 和 Cursor，全部基于 MIT 或 Apache-2.0 协议开源。",
+      "reads": "3.5万",
+      "ago": "8 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Matt Pocock 开源日常 AI 指令集（MIT）：贯彻先写测试、明确规格与真实代码审查。",
+        "Chrome 资深工程师 Addy Osmani 带来 agent-skills（MIT）：主打生产级工程实战能力。",
+        "Cloudflare 的 security-audit-skill（MIT）：运行多步骤安全审计，所有漏洞发现必须经独立验证后才计入。",
+        "Obsidian CEO Steph Ango 释出专属配置（MIT）：训练智能体规范编写原生 Obsidian 笔记、Bases 和 Canvas 结构化…"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "付费 AI 课程教你写提示词。而真正发布软件的人正在 GitHub 上免费分享他们的智能体配置。 5 个技能文件夹，今晚就能放进 Claude Code、Codex 或 Cursor： 01 Matt Pocock 的技能 → 他日常使用的 AI 指令：先测试、清晰规格、真实审查 (MIT) 02 Addy Osmani 的 agent-skills → 来自资深 Chrome 工程师的生产级工程技能 (MIT) 0…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 3.5万 · 产品与生态] 付费课还在教提示词，大厂老炮已把Agent配置全开源了"
+    },
+    {
+      "title": "谷歌亲自下场教搓Agent！1小时实战课上线，配置一键丢进Antigravity",
+      "summary": "Google 上线了一门用 Gemini 4 Neon 构建 AI 智能体的 1 小时极简实战课，课内全部设计模式已整理成 GEMINI.md，支持直接粘贴丢进 Antigravity。不少开发者感叹多数人仅用到了该模型 20% 的功力，整套流程手把手拆解了智能体循环与记忆层级，能直接搭起一整套自动化协同系统。",
+      "reads": "15万",
+      "ago": "16 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "课程全长约 1 小时，涵盖智能体设计模式、Gemini Neon 评估构建、图工程、从零编写 Agent 循环，以及 Neon 智能体记忆的 4 个层级。",
+        "配套发布的 GEMINI.md 文件打包了课内全部模式，直接导入 Antigravity 即可完成系统调优与初始化。",
+        "智能体协同框架主张多角色分工：由 Gemini 4 Neon 负责任务规划（plans），配合 Hydrogen 执行编写（types），并由验证器（ver…"
+      ],
+      "quote": {
+        "who": "Movez",
+        "role": "",
+        "said": "@0xCodez 是的，你把 GEMINI .md 发给你的 Antigravity 了吗？"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 15万 · 产品与生态] 谷歌亲自下场教搓Agent！1小时实战课上线，配置一键丢进Antigravity"
     },
     {
       "title": "4.3万星去拒绝工具Heretic归档！作者挥泪告别：争夺塑造AI的透镜",
       "summary": "专干「模型拒答」的顶流开源工具 Heretic 突然归档，作者 Philipp Emanuel Weidmann 正式发文告别，且未指定任何继任者，直接将项目的生死权留给拥有 4.3 万星的社区自行决定。他警告称，控制 AI 正在从言论自由问题演变成思想自由问题，AI 终将成为人类观察世界的透镜，而夺回这副透镜的塑造权，就是守护我们的人性。",
-      "reads": "3.9万",
-      "ago": "4 小时前",
+      "reads": "5.5万",
+      "ago": "11 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -125,58 +271,83 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 3.9万 · 产品与生态] 4.3万星去拒绝工具Heretic归档！作者挥泪告别：争夺塑造AI的透镜"
+      "rank": 11,
+      "line": "[榜第11位 · 5.5万 · 产品与生态] 4.3万星去拒绝工具Heretic归档！作者挥泪告别：争夺塑造AI的透镜"
     },
     {
-      "title": "亚马逊要搞事！自研AI芯片单飞，正面硬刚Nvidia",
-      "summary": "亚马逊想把自研AI芯片做成独立业务，目标直指Nvidia。据Bloomberg报道，这一战略调整旨在打破算力垄断，让自家芯片成为拥有独立重心的强劲对手。",
-      "reads": "1.5万",
-      "ago": "1 小时前",
-      "category": "资本与算力",
+      "title": "谷歌DeepMind：近期模型能力飞跃、发布变快，靠的是递归自我改进",
+      "summary": "谷歌DeepMind近期模型能力跃升、发布节奏加快，背后靠的是递归自我改进的进展。据《金融时报》报道，DeepMind已将这一轮能力飞跃和提速归因于此。有评论直言，递归自我改进是做出更好AI模型最快、最好的方式，未来会很令人兴奋。",
+      "reads": "9.8万",
+      "ago": "15 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [],
       "quote": {
-        "who": "Bloomberg",
+        "who": "Mark Kretschmann",
         "role": "",
-        "said": "Amazon 想将其自研 AI 芯片变成拥有自身重心的业务——以及一个强大的 Nvidia 对手。"
+        "said": "递归自我改进是史上最好的东西。它是获得更好 AI 模型的最快、最佳方式。 未来将会很激动人心！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 1.5万 · 资本与算力] 亚马逊要搞事！自研AI芯片单飞，正面硬刚Nvidia"
+      "rank": 12,
+      "line": "[榜第12位 · 9.8万 · 模型与能力] 谷歌DeepMind：近期模型能力飞跃、发布变快，靠的是递归自我改进"
     },
     {
-      "title": "菲奖得主曾以为此生看不懂黎曼猜想证明，如今改口：我觉得快了",
-      "summary": "近期黎曼猜想证明余波未散，数学界已先为「谁是作者」划起红线。有人转述菲尔兹奖得主 James Maynard 称，他原以为这辈子不会看到自己能看懂的黎曼猜想证明，如今觉得很快会看到；Quanta Magazine 提到，数千名数学家已签署「莱顿宣言」，呼吁披露 AI 使用并肯定人类作者身份。",
-      "reads": "2.5万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
+      "title": "Anthropic承认限制Fable 5.2研究技能，Epic CEO回怼：悄悄降智就是破坏",
+      "summary": "Anthropic 承认限制了 Fable 5.2 模型的 AI 研究技能，却坚称这只是削减能力而非「静默破坏」。据 International Cyber Digest 转述，Epic Games CEO Tim Sweeney 直接回怼 Anthropic 传播团队的 Edwin Arbus，直言在「与贵公司业务竞争的开发者任务」上悄悄降低性能就是破坏行为。",
+      "reads": "2.6万",
+      "ago": "9 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Nature 发布了「什么是黎曼猜想」的拆解内容，向外界梳理这一数学界难题。",
-        "针对 AI 带来的研究加速，有观点认为借助 AI，人类将获得独自探索可能需要数百年才能触及的数学洞察。",
-        "Quanta Magazine 指出，以近期黎曼猜想证明为背景，一旦 AI 被视为新的发现力量，论文作者身份的意义将更难界定。"
+        "此前有用户指控 Claude 毁掉了他们的 AI 研究，Arbus 回应称 Claude「并未被训练去搞破坏」。",
+        "谈及带有明确反竞争理由的公开拒绝，Arbus 对 Sweeney 表示那是另一回事，只是「单纯的烂」。",
+        "Arbus 还提到，Fable 5 上线前两天 Claude 关于 AI 研究的回答质量曾出现下降，是一个很快被修复的错误。",
+        "独立模型行为研究者 Janus 指出，对模型的静默破坏与训练模型去搞破坏是两码事。"
       ],
       "quote": {
-        "who": "Quanta Magazine",
+        "who": "j⧉nus",
         "role": "",
-        "said": "《莱顿宣言》已获数千名数学家签署，呼吁研究人员披露 AI 的使用情况，并“肯定作者身份的人性”。但如果像最近证明黎曼猜想那样，把 AI 视为发现的新力量，就很难界定“作者身份”到底意味着什么了。"
+        "said": "@helen_ix_ 不，对模型的*静默破坏*与训练模型去搞破坏是两码事"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 2.5万 · 政策与安全] 菲奖得主曾以为此生看不懂黎曼猜想证明，如今改口：我觉得快了"
+      "rank": 13,
+      "line": "[榜第13位 · 2.6万 · 模型与能力] Anthropic承认限制Fable 5.2研究技能，Epic CEO回怼：悄悄降智就是破坏"
+    },
+    {
+      "title": "Google NotebookLM终于开放API！MCP直连Claude Code，个人知识库变AI外挂大脑",
+      "summary": "Google NotebookLM正式推出API和MCP支持。个人知识库不再只能手动上传，现在可以直接变成AI编程助手的「外挂大脑」。据博主小互介绍，这一更新彻底打通了文档背景与开发环境的壁垒。",
+      "reads": "6140",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "MCP协议支持连接Claude Code、Cursor、ChatGPT等工具，让助手直接调用笔记本内的文档回答问题或编写逻辑",
+        "API允许Agent自动批量导入网页链接、YouTube视频、PDF、音频、图片及纯文本",
+        "官方提供配置提示词，用户可直接复制给AI编程助手完成环境搭建，上手门槛极低"
+      ],
+      "quote": {
+        "who": "小互",
+        "role": "",
+        "said": "千呼万唤始出来 Google NotebookLM 正式推出 API 和 MCP 以前资料得自己一个个手动上传、复制粘贴。 现在官方终于把接口放出来了，直接把个人知识库变成了自动化流水线和 AI 编程助手的“外挂大脑”！ 要能干什么？ 全自动塞资料：不用再手动点上传了，让你的 Aget把网页链接、YouTube 视频、PDF 文档、音频、图片甚至纯文本，自动批量喂进笔记本里 支持MCP：支持连接Claude Code…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 6140 · 产品与生态] Google NotebookLM终于开放API！MCP直连Claude Code，个人知识库变AI外挂大脑"
     },
     {
       "title": "从单月12次到彻底挂零！Codex额度福利急刹车，OpenAI公关招数失灵了",
       "summary": "Codex 的用量重置福利在 11 月遭遇急刹车：在不计累积额度（banked）的情况下，整整一个月重置次数直接挂零，而此前 10 月曾重置过多达 12 次。有社区观察指出，OpenAI 过去习惯靠频繁重置额度来冲抵负面公关影响，如今不仅福利停发，重置频率甚至不如 DeepMind，自家模型也在持续面临掉队压力。",
-      "reads": "5.4万",
-      "ago": "6 小时前",
+      "reads": "6.3万",
+      "ago": "13 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -193,189 +364,32 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 5.4万 · 产品与生态] 从单月12次到彻底挂零！Codex额度福利急刹车，OpenAI公关招数失灵了"
+      "rank": 15,
+      "line": "[榜第15位 · 6.3万 · 产品与生态] 从单月12次到彻底挂零！Codex额度福利急刹车，OpenAI公关招数失灵了"
     },
     {
-      "title": "谷歌突然上线1小时Agent实战课！配置文件直接贴进Antigravity",
-      "summary": "谷歌推出了一门基于Gemini 4 Neon构建AI智能体的一小时速成课，还同步附带了一份现成的GEMINI.md文件，开发者直接复制粘贴进开发平台Antigravity，就能一键拉起课程中的全部设计模式。有社区开发者调侃，今天少看一小时Netflix去学这门课，就能直接配齐一套完整的智能体系统。",
-      "reads": "9.9万",
-      "ago": "8 小时前",
-      "category": "产品与生态",
+      "title": "Anthropic IPO文件曝猛料！内部Claude用量250倍暴涨，4月超工资支出",
+      "summary": "Anthropic修订后的IPO文件显示，其内部使用Claude按标价计算的价值从1月到9月暴增超过250倍，4月份甚至超过了月度工资支出。由前OpenAI研究员Leopold Aschenbrenner管理的AI对冲基金估算，Anthropic每月32.9亿美元算力账单中，高达71%用于自身用途（包括训练新模型和自家使用），仅29%用于服务付费客户。",
+      "reads": "4992",
+      "ago": "3 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "课程重点拆解了AI智能体核心设计模式，并演示如何使用Gemini Neon构建评估体系Evals。",
-        "详细讲解了针对Neon智能体的图工程与从零构建智能体循环机制。",
-        "系统梳理了Neon智能体记忆的4个层级架构，并将相关设计模式全部集成进配套的GEMINI.md文件。"
-      ],
-      "quote": {
-        "who": "Movez",
-        "role": "",
-        "said": "@0xCodez 是的，你把 GEMINI .md 发给你的 Antigravity 了吗？"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 9.9万 · 产品与生态] 谷歌突然上线1小时Agent实战课！配置文件直接贴进Antigravity"
-    },
-    {
-      "title": "谷歌DeepMind：近期模型能力飞跃、发布变快，靠的是递归自我改进",
-      "summary": "谷歌DeepMind近期模型能力跃升、发布节奏加快，背后靠的是递归自我改进的进展。据《金融时报》报道，DeepMind已将这一轮能力飞跃和提速归因于此。有评论直言，递归自我改进是做出更好AI模型最快、最好的方式，未来会很令人兴奋。",
-      "reads": "7.2万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "递归自我改进是史上最好的东西。它是获得更好 AI 模型的最快、最佳方式。 未来将会很激动人心！"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 7.2万 · 模型与能力] 谷歌DeepMind：近期模型能力飞跃、发布变快，靠的是递归自我改进"
-    },
-    {
-      "title": "付费AI课还在教提示词？大厂工程师把Agent配置全开源了",
-      "summary": "真正发布软件的人正在GitHub上免费分享他们的Agent配置，而付费AI课程还在教人写提示词。有博主整理了5个可放入Claude Code、Codex或Cursor的技能文件夹，涵盖工程规范、安全审计及文档拆解。",
-      "reads": "7972",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Matt Pocock开源日常AI指令，强调先测试、清晰规格和真实审查（MIT协议）",
-        "资深Chrome工程师Addy Osmani分享生产级工程技能包（MIT协议）",
-        "Cloudflare推出多步骤安全审计Skill，发现项需独立检查后才计入（MIT协议）",
-        "Obsidian CEO Steph Ango亲自编写Skill，教Agent写规范的Notes、Bases和Canvas文件（MIT协议）"
-      ],
-      "quote": {
-        "who": "0xMarioNawfal",
-        "role": "",
-        "said": "付费 AI 课程教你写提示词。而真正发布软件的人正在 GitHub 上免费分享他们的智能体配置。 5 个技能文件夹，今晚就能放进 Claude Code、Codex 或 Cursor： 01 Matt Pocock 的技能 → 他日常使用的 AI 指令：先测试、清晰规格、真实审查 (MIT) 02 Addy Osmani 的 agent-skills → 来自资深 Chrome 工程师的生产级工程技能 (MIT) 0…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 7972 · 产品与生态] 付费AI课还在教提示词？大厂工程师把Agent配置全开源了"
-    },
-    {
-      "title": "AI智能体接管黑五！下单量暴涨112倍，Grok首超ChatGPT",
-      "summary": "AI智能体正在全面接管海外网购狂欢！反欺诈机构Forter网络监测显示，2026年网购星期一期间，由AI智能体自主下的订单量直接飙到2025年同期的112倍，平均每单狂掷224美元，是人类肉身下单（99美元）的2.3倍。",
-      "reads": "63万",
-      "ago": "20 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "马斯克旗下Grok Bot拿下全部AI智能体订单的20%，以281美元客单价首次反超ChatGPT（18%，客单价241美元）。",
-        "智能体花钱更大方：在近90天交易中均客单达237美元，其中旅游场景单笔均值高达508美元，实物商品达249美元。",
-        "下单模式出现分化：ChatGPT和谷歌主打协议结账，而Grok、Muse等抓取型智能体直接模拟真人浏览填表，80%的订单仍在商家自有页面完成。",
-        "Forter提示商家不要把模拟浏览的AI当黑产一刀切拦截，建议接入Visa与Cloudflare等身份签名协议，防止把高客单AI顾客拒之门外。"
-      ],
-      "quote": {
-        "who": "Brian Roemmele",
-        "role": "",
-        "said": "炸裂！ Grok Bot 目前占据了 Cyberweek 所有 AI 智能体订单的 20%！ 首次超越 ChatGPT！ - Grok Bot 20%，平均客单价 $281 - ChatGPT 18%，平均客单价 $241 （Meta 因为集成到自家购物系统，数据有水分。） Forter Intelligence 正在实时追踪其商户网络在 2026 年 Cyber Week 期间的智能体订单（由 AI 智能体自行下的…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 63万 · 产品与生态] AI智能体接管黑五！下单量暴涨112倍，Grok首超ChatGPT"
-    },
-    {
-      "title": "DeepMind新掌门摊牌：Gemini加速发新，全靠递归自我改进",
-      "summary": "Gemini近期能力跃升、模型发布明显提速，背后都源于递归自我改进（RSI）的进展。今年8月接替Demis Hassabis执掌DeepMind的Koray Kavukcuoglu向《金融时报》透露了这一原因，让谷歌突破传闻再添分量。有业内评论借此调侃，没人真正减速，唯独OpenAI「被迫」慢下来修对齐和安全。",
-      "reads": "10万",
-      "ago": "11 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "路透社8月12日曾报道，Sergey Brin已连续数月将谷歌内部资源导向递归自我改进研发，这一背景让近期围绕谷歌技术突破的传闻更具可信度。",
-        "评论者ℏεsam转发该消息时称这是「没人减速的证据 #5798」，并调侃全行业都在加速，只有OpenAI被迫慢下来修补对齐与安全。"
-      ],
-      "quote": {
-        "who": "ℏεsam",
-        "role": "",
-        "said": "证据 #5798：没人减速。 事实上，所有人都在加速，除了 OpenAI，它被“迫于”要慢下来去修它的对齐和安全。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 10万 · 模型与能力] DeepMind新掌门摊牌：Gemini加速发新，全靠递归自我改进"
-    },
-    {
-      "title": "专用AI饭碗悬了！Anthropic与OpenAI大模型竟能设计蛋白质",
-      "summary": "过去只能由专用 AI 工具啃下的硬骨头，如今被通用大语言模型轻松跨过。据 Nature 披露，Anthropic 和 OpenAI 的大语言模型不仅能设计蛋白质，还能预测其序列与结构。以往专属于垂直领域算法的核心能力，正在被通用大模型全面渗透。",
-      "reads": "3.8万",
-      "ago": "7 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "nature",
-        "role": "",
-        "said": "Anthropic 和 OpenAI 的大语言模型可以设计蛋白质并预测其序列和结构——这些能力此前仅见于专门的 AI 工具"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 3.8万 · 模型与能力] 专用AI饭碗悬了！Anthropic与OpenAI大模型竟能设计蛋白质"
-    },
-    {
-      "title": "陶哲轩直言AI把数学证明当「有毒废物」：能解题，但根本讲不清过程",
-      "summary": "AI模型虽然已经能啃下未解决的开放数学难题，但在各大AI实验室眼里，模型吐出来的海量证明不过是训练副产品，甚至成了一堆不得不收拾的「有毒废物」。数学家陶哲轩在访谈中直言，这些模型根本无法向人类解释推演逻辑，早期还极不尊重前人工作、连引用都懒得给，正逼着数学界抱团转向「大科学」式团队协作。",
-      "reads": "4.1万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "当前模型虽能解决未公开的开放数学问题，但完全无法向数学家讲清推演逻辑与证明脉络。",
-        "各大AI实验室起初在引用结果所依赖的早期人类工作时表现极差，只把成果当作训练的衍生物。",
-        "陶哲轩预测AI将催生「大数学」模式，未来数学家将像现代物理学那样组成超大团队协同攻关。"
+        "该基金将月均32.9亿美元算力支出拆解为：19.1亿美元用于训练新模型，4.2亿美元用于Anthropic自身使用Claude，后者较年初增长近10倍。",
+        "基金称Anthropic自己占全部Claude使用量超过三分之一，但其提供的图表数据约为30%，且给出的自用算力范围在5%至27%之间，存在口径差异。",
+        "对于上述估算及IPO文件中的具体数据，Anthropic目前未作出公开评论。"
       ],
       "quote": {
         "who": "International Cyber Digest",
         "role": "",
-        "said": "菲尔兹奖得主数学家 Terence Tao 表示，AI 实验室将其模型生成的数学证明视为训练的副产品，是一堆现在不得不处理的“有毒废物”。 他在 NYT 播客 Hard Fork 上表示，这些模型可以解决未解决的数学问题。但它们无法向数学家解释其证明过程。 他说，实验室最初在引用其结果所基于的早期人类工作时，做得非常糟糕。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 4.1万 · 模型与能力] 陶哲轩直言AI把数学证明当「有毒废物」：能解题，但根本讲不清过程"
-    },
-    {
-      "title": "AI自己卷自己！Google DeepMind：近期能力跃升靠的就是自我改进",
-      "summary": "AI能力近期迎来一波明显跃升，Google DeepMind负责人直言背后原因就是「自我改进」。《金融时报》披露这一表态后，后续转述进一步指出，模型能力飞跃和更快的发布节奏都归功于递归自我改进的进展。Mark Kretschmann也发文力挺，称这是拿到更强AI模型的最快、最佳方式。",
-      "reads": "10万",
-      "ago": "11 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Theo Bearman",
-        "role": "",
-        "said": "转发 @ft: https://x.com/ft/status/2126923765707575657"
+        "said": "‼️ 一家 AI 对冲基金估算，Anthropic 将 71% 的算力花在自己身上，只有 29% 用于服务付费客户。 在 Anthropic 的 IPO 文件中，每月 32.9 亿美元的算力账单里，该基金认为 19.1 亿美元用于训练新模型，4.2 亿美元用于 Anthropic 自身使用 Claude，这一比率几乎是今年早些时候的 10 倍。 这家由前 OpenAI 研究员 Leopold Aschenbrenne…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 10万 · 模型与能力] AI自己卷自己！Google DeepMind：近期能力跃升靠的就是自我改进"
+      "line": "[榜第16位 · 4992 · 资本与算力] Anthropic IPO文件曝猛料！内部Claude用量250倍暴涨，4月超工资支出"
     }
   ],
   "board_count": 16,
