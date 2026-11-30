@@ -3,393 +3,376 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-11-30 15:59:15 +0800",
-  "today": "11/30",
+  "fetched_at": "2026-12-01 05:17:10 +0800",
+  "today": "12/01",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "用Antigravity写代码竟封Gmail？谷歌认错：纯属误报，AI违规绝不连坐",
-      "summary": "闹得AI圈人心惶惶的「用Antigravity写代码封Gmail」风波，竟是一场风控误报乌龙。Google官方及CEO Sundar Pichai接连澄清，@itsnoahd的临时锁号与AI使用无关，并立下隔离规矩，即便违反Antigravity或Gemini政策也先警告且只停用该服务，绝不株连主号。宝玉梳理指出，真正导火索或是休眠旧号领赠送试用撞上了反欺诈信号。",
-      "reads": "72万",
-      "ago": "2 小时前",
+      "title": "Anthropic刚喊控速，奥特曼同日跟进：得给超级智能设限了",
+      "summary": "人类必须掌控未来，超级智能的智力水平得设上限！OpenAI官方与Sam Altman同日发声，称九月曾暂停最强模型的训练与评估来做安全工作，并为此付出「真正的竞争代价」。不过这番「减速」宣言刚发，就有社区声音反讽前沿已是谷歌和Anthropic的战场，调侃其先追上Gemini 4 Neon和Opus 5.5再谈设限。",
+      "reads": "47万",
+      "ago": "55 分钟前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "Google宣布11月30日起大幅扩大短信验证覆盖范围，让更多触发风控的临时冻结可由用户几秒内自助解封，不必苦等人工申诉。",
-        "官方明确账号在临时锁定期间绝不会删除邮件、照片或文件，验证或申诉通过后即可恢复完整访问，Logan Kilpatrick也喊话开发者放心使用Antigrav…",
-        "宝玉结合检索指出，社区恐慌源于年初第三方工具借道OAuth薅算力引发的封禁潮阴影、近期Antigravity推出Gemini 4 Neon后的试用潮，以及主…",
-        "目前当事人的账号已恢复访问，经此一役，不少开发者仍建议将个人生活主号与实验开发号分开使用作为双保险。"
+        "OpenAI提出「AI应扩展人类潜力而非削弱能动性」，称这既是继续研发更聪明AI的理由，也是给超级智能设限的理由，并据此提出两项原则。",
+        "Sam Altman指出，超级智能的智力上限可随安全措施信心增强和人类能力提升而提高；短期制约围绕可监控性与对齐性，但社会很快必须决定能接受AI比人类聪明多…",
+        "Sam Altman坦言这并非自己通常会感到兴奋的立场，表示「我爱技术，爱技术加速，但我更爱人类」，同时强调目前只是高层级的想法，细节至关重要。",
+        "OpenAI表示越来越多重大安全决策是在不知其他实验室是否执行同等标准的情况下做出的，呼吁建立共享标准；有行业观察指出，Dario同日也发布了《We Mus…"
       ],
       "quote": {
-        "who": "Logan Kilpatrick",
+        "who": "Andrew Curran",
         "role": "",
-        "said": "@NewsFromGoogle 放心，你可以使用 Antigravity、Gemini 等，不用担心你的 Google 账户会出问题，团队正在处理！"
+        "said": "Sam Altman:"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 72万 · 政策与安全] 用Antigravity写代码竟封Gmail？谷歌认错：纯属误报，AI违规绝不连坐"
+      "line": "[榜第1位 · 47万 · 政策与安全] Anthropic刚喊控速，奥特曼同日跟进：得给超级智能设限了"
     },
     {
-      "title": "AI智能体被Cloudflare狂卡验证码？定制Chromium底层连打87个反检测补丁",
-      "summary": "AI智能体抓取网页动辄撞墙Cloudflare和人机验证码，Playwright的直接替代品CloakBrowser来了！它在定制Chromium的C++底层编译了87项指纹补丁，还配有人类行为模拟开关，声称自测通过了Turnstile在内的50多项检测。其外层包装采用MIT协议，但核心浏览器二进制文件仍需申领许可证密钥。",
-      "reads": "4.6万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
+      "title": "5天5篇数学预印本把证明让给Astra，上传者直接声明不居功",
+      "summary": "ChatGPT 四周年这周，5 天内 5 篇数学预印本在摘要末尾把证明归功于 GPT 6.2 Astra、ChatGPT-6 Astra 或 ChatGPT Astra，更有上传者声明不居功，但均未经同行评审。同日，Sam Altman 感慨 AI 已走出当年「跌跌撞撞的预览版」，对下个四年却顾虑更多，称必须设限让人保持控制。",
+      "reads": "12万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "在 C++ 源码层直接编译 87 个防指纹补丁，全面覆盖 canvas、WebGL、音频、字体、WebRTC 以及自动化暴露信号。",
-        "内置 humanize 标志位，开启后可自动模拟人类特有的鼠标移动轨迹、打字停顿与页面滚动模式。",
-        "作为 Playwright 与 Puppeteer 的即插即用替代品，开发者可通过 pip 或 npm 直接安装调用。",
-        "开发团队自报已通过 Cloudflare Turnstile、FingerprintJS 以及 50 多项主流机器人检测，不过推文作者强调该结论仅见于 RE…"
+        "还有第六篇预印本在摘要中注明「主要论证是 AI 生成的」，与前述五篇一样均只挂在预印本上，尚未经同行评审。",
+        "有社区用户盘点这四年变化，称 AI 已从手写代码走向编写几乎 100% 代码，从在高中数学上挣扎走到解决 2 个千禧年难题、提出 VP ≠ VNP 证明，并…",
+        "也有业内声音感叹如今 AI 把数学家搞得鸡犬不宁，并猜测「黎曼猜想的破解只是一个开始」，下一个被盯上的领域可能是密码学。",
+        "TestingCatalog 在回复 Sam Altman 时称 ChatGPT 带来了一生中最难忘的「测试」体验，并顺势追问「GPT-7 什么时候出」。"
       ],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "imjustnewatai",
         "role": "",
-        "said": "浏览网页的 AI 智能体不断撞上 Cloudflare 检查、验证码和指纹标记。 CloakBrowser 是 Playwright 和 Puppeteer 的直接替代品，它运行一个自定义 Chromium 构建版本，在 C++ 层面编译了 87 个指纹补丁，覆盖 canvas、WebGL、音频、字体、WebRTC 和自动化信号。humanize 标志会添加类似人类的鼠标、打字和滚动模式。通过 pip 或 npm 安…"
+        "said": "ChatGPT 发布那天，Sam 写道，总有一天你会拥有一个能“自动去替你发现新知识”的东西。 这周它出现在了数学摘要的最后一行，五天五篇论文： “该证明由 GPT 6.2 Astra 完成。” “该证明由 OpenAI 的 ChatGPT-6 Astra 找到。” “本结果使用 ChatGPT Astra 获得。” 一位上传者声称对数学思想不居功。 第六篇论文写道：“主要论证是 AI 生成的。” 目前均未经同行评审…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 4.6万 · 产品与生态] AI智能体被Cloudflare狂卡验证码？定制Chromium底层连打87个反检测补丁"
+      "line": "[榜第2位 · 12万 · 模型与能力] 5天5篇数学预印本把证明让给Astra，上传者直接声明不居功"
     },
     {
-      "title": "特斯拉行车记录仪爆改成3D漫游！AI智能体一天一夜搓出dashsplat",
-      "summary": "开源项目 dashsplat 把特斯拉普通行车记录仪变成了可自由环绕的 3D 漫游现场。开发者借助 AI 编程智能体，仅用一次真实驾驶数据和大约一天一夜时间，就利用车身全部 6 个摄像头与高斯泼溅算法还原了外部世界，不仅能追踪周围车辆，还生成了精度达 1 厘米的道路纹理。",
-      "reads": "3.9万",
-      "ago": "4 小时前",
+      "title": "谷歌在OpenRouter总花费登顶，2026年首次反超Anthropic",
+      "summary": "11月29日，OpenRouter用户在谷歌模型上的花费，2026年以来首次超过Anthropic，谷歌同时成为该平台总花费最高厂商。OpenRouter官推晒出数据的同时，顺手附上Gemini 4 Neon试用入口。不过TestingCatalog猜测，这波用量多半只是大家在「测试」。",
+      "reads": "13万",
+      "ago": "2 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "通过六路摄像头数据结合高斯泼溅（Gaussian splats）重建场景，并从车辆后方重绘出跟随视角",
-        "项目由 AI 编程智能体（coding agents）基于单次驾驶记录耗时约一天一夜编写完成",
-        "项目 README 坦白目前运行速度慢、渲染效果粗糙，且仅针对单辆测试车进行了调优"
+        "Arena AI能力负责人Peter Gostev表示不理解为何有人通过OpenRouter使用Anthropic或OpenAI模型，他认为OpenRout…",
+        "TestingCatalog将该数据视为Gemini 4 Neon走对方向的信号。",
+        "AshutoshShrivastava评价Gemini 4 Neon称，这是「一旦开始用就停不下来的模型」。"
       ],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "AshutoshShrivastava",
         "role": "",
-        "said": "dashsplat 把特斯拉行车记录仪的画面变成可环绕查看的 3D 场景，利用全部六个摄像头通过高斯泼溅（Gaussian splats）重建世界，并拥有 1 厘米的道路纹理，随后追踪其他车辆并从后方重绘视角。 → AI 智能体在一夜之间根据一次驾驶记录就把它做出来了 → README 很诚实地说它速度慢、粗糙，且只针对单辆车调优"
+        "said": "Gemini 4 Neon 就是那种模型，一旦你开始使用，就再也停不下来了。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 3.9万 · 产品与生态] 特斯拉行车记录仪爆改成3D漫游！AI智能体一天一夜搓出dashsplat"
+      "line": "[榜第3位 · 13万 · 产品与生态] 谷歌在OpenRouter总花费登顶，2026年首次反超Anthropic"
     },
     {
-      "title": "下完模型不敢跑？开源神器GGUF Radar来了：不加载直接查杀投毒",
-      "summary": "下载大模型文件再也不用提心吊胆了！安全工具 GGUF Radar 现已采用 MIT 协议免费开源，主打在完全不加载、不运行大模型文件的前提下，直接静态扫描其中潜藏的恶意软件与被投毒的聊天模板。一旦检测出高危文件，它还能自动生成一份剥离恶意内容的干净副本。",
-      "reads": "4.9万",
-      "ago": "5 小时前",
+      "title": "谷歌划清封号红线：就算AI违规，也绝不连坐Gmail和相册",
+      "summary": "一场让开发者担心「用Antigravity会连累十年Gmail」的封号风波，查清后竟是乌龙：当事人只是重启了长期闲置的小号并立即兑换赠送试用，撞上了反欺诈风控。谷歌官方和CEO Sundar Pichai随后公开认错，承诺即使违反AI政策也只会先警告再单独禁用对应服务，绝不株连Gmail、相册和网盘，并从明天起扩大短信自助解封范围。",
+      "reads": "413万",
+      "ago": "12 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "支持在无需实际运行大模型的情况下完成深度扫描，阻断恶意载荷利用加载过程执行攻击。",
-        "重点覆盖模型文件中隐藏的恶意可执行代码及被投毒篡改的聊天模板（chat templates）。",
-        "提供受损文件修复能力，可在检测并标记风险文件后重新构建无污染的安全副本。",
-        "项目采用宽松的 MIT 许可协议，面向所有开发者免费开放。"
+        "谷歌官方明确，账号被临时锁定期间不会删除用户的邮件、照片或文件，验证或申诉通过后即可恢复全部访问权限。",
+        "Gemini与AI Studio产品负责人Logan Kilpatrick也出面安抚开发者，称可放心正常使用Antigravity和Gemini。",
+        "虽然源头个案已解封，但TestingCatalog指出仍有不少用户报告在Antigravity活动后被封号，且申诉流程未能按预期运作；Theo也直言这仍需要…",
+        "宝玉和小互梳理指出，年初「第三方套壳封禁潮」叠加近期Gemini 4 Neon等新模型试用潮，放大了开发者对谷歌主账号「单点故障」的恐惧。"
       ],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "🚨 AI News | TestingCatalog",
         "role": "",
-        "said": "GGUF Radar 会在不运行大语言模型文件的情况下扫描它们，查找隐藏恶意软件和被投毒的聊天模板。 它还能为被标记的文件生成一份干净副本。免费，MIT。"
+        "said": "Google 回应了近期关于 Google 账号被封的担忧，推测原因是使用了 Antigravity。 > Google 确认近期的报告与自动标记有关，并非针对 Antigravity 的使用行为。 > 如果违反 Antigravity 和 Gemini 的政策，Google 会先警告用户；若必须限制，只会限制特定服务，不会影响整个 Google 账号。 > Google 还在审查其标记系统以减少误报，并计划扩展短信…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 4,
-      "line": "[榜第4位 · 4.9万 · 政策与安全] 下完模型不敢跑？开源神器GGUF Radar来了：不加载直接查杀投毒"
+      "line": "[榜第4位 · 413万 · 政策与安全] 谷歌划清封号红线：就算AI违规，也绝不连坐Gmail和相册"
     },
     {
-      "title": "直接接通50万伏电网！马斯克为百万GPU超算追加1GW狂暴电力",
-      "summary": "现场天然气发电已经不够用了，马斯克正为孟菲斯的 Colossus 2 超级计算机猛加近 1 GW 额外电力。据媒体转述其说法，SpaceX 正在将该设施以 50 万伏特电压直接接入田纳西河谷管理局（TVA）电网。按设计，这座超算终局要吃下整整 100 万块 GPU，孟菲斯已彻底成为其 AI 能源扩张的风暴眼。",
-      "reads": "4.2万",
-      "ago": "5 小时前",
-      "category": "资本与算力",
+      "title": "Anthropic被曝攻破抗量子加密！下代AI训练紧急推迟6周",
+      "summary": "旨在抵御量子攻击的下一代加密防线，被曝遭 AI 率先撕开了口子。Anthropic 即将宣布找到破解抗量子高级加密技术的方法，据卫报披露，这一技术突破已直接撼动银行、政府和云厂商现行的安全根基；出于对失控风险的担忧，Anthropic 已将下一个 AI 模型的训练至少推迟 6 周。",
+      "reads": "8.4万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "本次通过 50 万伏特电压接入 TVA 电网，主要用于补充园区现有的现场天然气发电设施。",
-        "Colossus 2 规划最终可容纳 100 万块 GPU，马斯克正同步推进超大规模电力基建以匹配算力野心。"
+        "该突破直接威胁银行系统、政府机构、云服务商及通讯平台目前广泛部署的高级加密防护。",
+        "因技术潜在破坏力引发严重安全担忧，Anthropic 内部已决定将下一代 AI 模型的训练计划至少冻结 6 周。"
       ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "The Kobeissi Letter",
         "role": "",
-        "said": "🇺🇸 Elon 正在为 Memphis 的 Colossus 2 AI 超级计算机增加近一吉瓦的额外电力。 他说 SpaceX 正将该设施以 500,000 伏特连接到 Tennessee Valley Authority 的电网，补充其现有的现场天然气发电。 Colossus 2 被设计为最终容纳一百万个 GPU，使 Memphis 成为 Elon 大规模 AI 基础设施扩张的中心。 构建世界上最强大的 AI 需要…"
+        "said": "突发：据 The Guardian 报道，Anthropic 即将宣布其发现了一种方法来“破解”旨在抵御量子计算机攻击的高级加密技术。 这一突破威胁着银行、政府、云提供商和消息平台广泛使用的加密标准。 由于安全和安保方面的担忧，Anthropic 已将其下一个 AI 模型的训练推迟了至少 6 周。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 5,
-      "line": "[榜第5位 · 4.2万 · 资本与算力] 直接接通50万伏电网！马斯克为百万GPU超算追加1GW狂暴电力"
+      "line": "[榜第5位 · 8.4万 · 政策与安全] Anthropic被曝攻破抗量子加密！下代AI训练紧急推迟6周"
     },
     {
-      "title": "最强AI集体栽在法律任务！全通率最高才1.7%，律师饭碗暂时保住了",
-      "summary": "顶尖大模型在专业法律实战中集体遭遇滑铁卢，目前没有任何一款能稳定交卷。在 GDPx 法律评测中，唯一有任务能完整通过的 GPT-6.2 Astra，全通率竟只有凄惨的 1.7%。虽然 Gemini 4 Neon 靠部分分以 41.3% 险胜领跑，但离真正能帮人类接案子还差得远。",
-      "reads": "3.6万",
-      "ago": "7 小时前",
-      "category": "模型与能力",
+      "title": "Chrome刚换上的抗量子新锁，被曝可能要被Claude捅穿了",
+      "summary": "整个互联网刚换上的抗量子新加密，可能还没装稳就出了漏洞。两位人士先后贴出的标题哈希经本地重算比对，匹配一篇准多项式格量子算法论文；Nadim Kobeissi 转述称，这一结果似乎完全靠提示 Claude 发现。据路透社援引三位知情人士消息，Anthropic 计划随时就此发布后量子加密安全声明。",
+      "reads": "21万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "评测涵盖八个公司与交易实践领域，全面测试模型的研究、起草、合同红线修改以及核心问题识别能力。",
-        "在部分得分排行榜上，Gemini 4 Neon 以 41.3% 稍稍压过 GPT-6.2 Astra 的 40.1%，Meta 的 Muse Wonder…",
-        "性价比出现严重倒挂，GPT-6.2 Sol 每任务仅耗费 0.75 美元便拿下 36.2% 的部分分，而单任务成本高达 10.71 美元的 Claude F…"
+        "社区人士重算 Nadim Kobeissi 与 Charles Hoskinson 公布的哈希（包括本地计算 SHA3-256 逐位比对）后，认为均指向标题…",
+        "现有通用格算法均为指数级复杂度，而「准多项式时间」介于多项式与指数之间，属于理论量级跃迁；且该算法需在量子计算机上运行，New Scientist 记者 J…",
+        "Chrome、Signal 和 iMessage 目前均已部署号称抗量子的新加密，其数学根基正是格密码；若针对格的更快量子算法成立，这把新锁可能还没完全装好…",
+        "路透社援引三位知情人士称，此前数日已有传闻指 Anthropic 在支撑现代网络安全的众多加密算法之一中发现重大漏洞；Nadim Kobeissi 原话则称…"
       ],
       "quote": {
-        "who": "SemiAnalysis",
+        "who": "Phoenix Yin",
         "role": "",
-        "said": "这些任务涵盖八个公司和交易实践领域的研究、起草、红线修改和问题识别。GPT-6.2 Sol 每个任务花费 0.75 美元获得 36.2% 的部分分数，高于 Claude Fable 5.2（33.8%，花费 10.71 美元）。（2/3）"
+        "said": "@blueformiss 没事！ 只需要知道一件事：AI可以创造影响人类的伟大知识，而人类从未设想到这些——就够了！领域不重要，影响认知范式最重要！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 6,
-      "line": "[榜第6位 · 3.6万 · 模型与能力] 最强AI集体栽在法律任务！全通率最高才1.7%，律师饭碗暂时保住了"
+      "line": "[榜第6位 · 21万 · 政策与安全] Chrome刚换上的抗量子新锁，被曝可能要被Claude捅穿了"
     },
     {
-      "title": "散户44亿疯狂梭哈英伟达Anthropic！其他美股全成了提款机",
-      "summary": "美股散户正把除AI核心之外的所有股票当提款机。11月迄今，散户疯狂买入44亿美元英伟达与Anthropic股票，同期对其他所有个股却净卖出14亿美元。宏观分析指出，散户本周一单日净卖出其他股票3.46亿美元，直接创下2020年3月疫情暴跌以来最大单日抛售纪录。",
-      "reads": "22万",
-      "ago": "15 小时前",
-      "category": "资本与算力",
+      "title": "顶不住老黄风波批评声！英伟达传考虑清洗董事会，股价应声拉升",
+      "summary": "英伟达现任董事会可能要被集体换血了。在因处理黄仁勋离职风波遭到各方猛烈批评后，被曝公司正考虑撤换现任董事会成员以作应对。据 Semafor 透露，这番调整正是为了平息外界对董事会此前处置方式的声讨；资本市场对此迅速给出好评，消息传出后英伟达股价应声走高。",
+      "reads": "21万",
+      "ago": "4 小时前",
+      "category": "组织与人事",
       "source": "新智元",
-      "bullets": [
-        "截至周二结束的17个交易日中，散户在多达13个交易日里都在净卖出除英伟达和Anthropic之外的股票。",
-        "周一散户仅买入全美500只最活跃个股中的31%，创下2020年美股熔断暴跌以来的最低广度。",
-        "散户买入最活跃前500只美股的比例已连续37个交易日低于50%，而2025年三季度这一比例曾高达70%左右。"
-      ],
+      "bullets": [],
       "quote": {
         "who": "The Kobeissi Letter",
         "role": "",
-        "said": "突发：11 月以来，散户投资者累计买入价值 +44 亿美元的 Nvidia、$NVDA 和 Anthropic、$ANT 股票。 同期，他们卖出了其他所有单只股票合计 -14 亿美元。 剔除 Nvidia 和 Anthropic，散户在截至周二的 17 个交易日中有 13 天都在卖出股票。 仅周一一天，散户就卖出了其他股票 -3.46 亿美元，创 2020 年 3 月以来最大单日抛售。 同一天，散户仅买入了美国交易量…"
+        "said": "突发：据 Semafor 报道，Nvidia（$NVDA）正在考虑更换现任董事会成员，以应对 Jensen Huang 相关事件。 据报道，此举是对董事会处理 Jensen Huang 事件方式所引批评的“回应”。 受此消息影响，Nvidia 股价走高。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 7,
-      "line": "[榜第7位 · 22万 · 资本与算力] 散户44亿疯狂梭哈英伟达Anthropic！其他美股全成了提款机"
+      "line": "[榜第7位 · 21万 · 组织与人事] 顶不住老黄风波批评声！英伟达传考虑清洗董事会，股价应声拉升"
     },
     {
-      "title": "你现在用的AI已在自己迭代自己！DeepMind披露能力飞跃全靠RSI，闭环跑通了",
-      "summary": "大模型递归自我改进（RSI）已从理论假设直接变成驱动现役模型的底座引擎。英国《金融时报》披露，Google DeepMind新负责人明确表示，近期模型能力的飞跃与发版节奏加快均源于RSI突破，并将身处前沿列为「零号优先级」，不过强调永不放弃人类监督；结合Anthropic此前向SEC披露即将触及自身RSI阈值，头部实验室正集体迈入自我进化阶段。",
-      "reads": "16万",
-      "ago": "15 小时前",
-      "category": "模型与能力",
+      "title": "超越互联网泡沫！美国企业投资占GDP飙至15%，全靠AI数据中心硬砸",
+      "summary": "美国企业正把前所未有的真金白银砸向算力底座。2026年第三季度，美国私人非住宅固定投资占GDP比重单季跳升0.5个百分点至15.0%，打破2000年互联网泡沫前夕14.7%的峰值，创下历史第三高。据The Kobeissi Letter统计，这场激增几乎全由数据中心、服务器采购及AI研发软硬件开支驱动。",
+      "reads": "7.9万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "Google DeepMind新负责人向FT证实，近期模型能力的跨越式提升与发布节奏加快，关键驱动力正来自递归自我改进（RSI）的最新进展",
-        "DeepMind将立足技术最前沿定性为「零号优先级（priority zero）」，同时重申Google绝不会完全放弃人类监督机制",
-        "行业此前多在探讨RSI的「早期迹象」，此次系官方首次确认大众日常使用的现役模型背后已有RSI介入支撑",
-        "Anthropic在三周前递交SEC的文件中同样表态可能「即将（imminently）」触及自身RSI阈值，表明主流前沿机构已极度接近或在内部跑通自我改进循…"
+        "当前15.0%的占比仅次于1981年第四季度（15.4%）和1982年第一季度（15.3%），为近44年来的最高水平",
+        "自2021年第四季度以来，该项固定投资占GDP比重已累计飙升2.2个百分点",
+        "本轮资本开支的核心增量集中在数据中心建设、计算机与服务器硬件投资，以及AI相关的软件、研发与其他知识产权资产"
       ],
       "quote": {
-        "who": "Chubby♨️",
+        "who": "The Kobeissi Letter",
         "role": "",
-        "said": "既然 Google DeepMind 官方都提 RSI 了，别忘了：三周前，Anthropic 告诉 SEC 它可能“即将”触及自己的 RSI 阈值。 所以看起来，所有主要前沿实验室都接近或已在内部实现了 RSI"
+        "said": "AI 热潮正在重塑美国的经济活动： 2026 年第三季度，美国私人非住宅固定投资占 GDP 的比重上升了 0.5 个百分点，达到 15.0%，创下历史第三高纪录。 这一比例仅低于 1981 年第四季度和 1982 年第一季度，当时分别达到了 15.4% 和 15.3%。 自 2021 年第四季度以来，该数字已上升了 2.2 个百分点。 相比之下，在 2001 年衰退前夕的 2000 年第三季度峰值为 14.7%。 这…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 8,
-      "line": "[榜第8位 · 16万 · 模型与能力] 你现在用的AI已在自己迭代自己！DeepMind披露能力飞跃全靠RSI，闭环跑通了"
+      "line": "[榜第8位 · 7.9万 · 资本与算力] 超越互联网泡沫！美国企业投资占GDP飙至15%，全靠AI数据中心硬砸"
     },
     {
-      "title": "付费课还在教提示词，大厂老炮已把Agent配置全开源了",
-      "summary": "付费 AI 课还在教写提示词，真正写生产级软件的大佬们，却直接把自用的 Agent 配置打包免费扔上了 GitHub。有博主汇总了 5 个即插即用的开源技能文件夹，覆盖 Claude Code、Codex 和 Cursor，全部基于 MIT 或 Apache-2.0 协议开源。",
-      "reads": "3.5万",
-      "ago": "8 小时前",
-      "category": "产品与生态",
+      "title": "股价冲破百元大关！Anthropic大涨超10%，较发行价已拉升22%",
+      "summary": "Anthropic（$ANT）股价猛涨超10%，一举突破每股101美元整数关口。据金融分析机构The Kobeissi Letter监测，目前该股较IPO发行价已累计上涨22%，公开市场买盘情绪依旧高涨。",
+      "reads": "11万",
+      "ago": "3 小时前",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "Matt Pocock 开源日常 AI 指令集（MIT）：贯彻先写测试、明确规格与真实代码审查。",
-        "Chrome 资深工程师 Addy Osmani 带来 agent-skills（MIT）：主打生产级工程实战能力。",
-        "Cloudflare 的 security-audit-skill（MIT）：运行多步骤安全审计，所有漏洞发现必须经独立验证后才计入。",
-        "Obsidian CEO Steph Ango 释出专属配置（MIT）：训练智能体规范编写原生 Obsidian 笔记、Bases 和 Canvas 结构化…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "The Kobeissi Letter",
         "role": "",
-        "said": "付费 AI 课程教你写提示词。而真正发布软件的人正在 GitHub 上免费分享他们的智能体配置。 5 个技能文件夹，今晚就能放进 Claude Code、Codex 或 Cursor： 01 Matt Pocock 的技能 → 他日常使用的 AI 指令：先测试、清晰规格、真实审查 (MIT) 02 Addy Osmani 的 agent-skills → 来自资深 Chrome 工程师的生产级工程技能 (MIT) 0…"
+        "said": "突发：Anthropic 股票 $ANT 大涨超 10%，股价突破每股 101 美元。 目前股价较 IPO 发行价已上涨 22%。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 9,
-      "line": "[榜第9位 · 3.5万 · 产品与生态] 付费课还在教提示词，大厂老炮已把Agent配置全开源了"
+      "line": "[榜第9位 · 11万 · 资本与算力] 股价冲破百元大关！Anthropic大涨超10%，较发行价已拉升22%"
     },
     {
-      "title": "谷歌亲自下场教搓Agent！1小时实战课上线，配置一键丢进Antigravity",
-      "summary": "Google 上线了一门用 Gemini 4 Neon 构建 AI 智能体的 1 小时极简实战课，课内全部设计模式已整理成 GEMINI.md，支持直接粘贴丢进 Antigravity。不少开发者感叹多数人仅用到了该模型 20% 的功力，整套流程手把手拆解了智能体循环与记忆层级，能直接搭起一整套自动化协同系统。",
-      "reads": "15万",
-      "ago": "16 小时前",
-      "category": "产品与生态",
+      "title": "后量子加密要变天？传Anthropic挖出主流算法重大漏洞，官方声明在路上",
+      "summary": "全球广泛使用的加密算法，可能真被Anthropic找出致命破绽了。据路透社披露，Anthropic正准备就后量子加密的安全性发布专门公告；此前数日业内一直猜测其在主流加密算法中发现了重大漏洞。如果最终坐实，整个网络安全界恐怕都得连夜爬起来打补丁。",
+      "reads": "12万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "课程全长约 1 小时，涵盖智能体设计模式、Gemini Neon 评估构建、图工程、从零编写 Agent 循环，以及 Neon 智能体记忆的 4 个层级。",
-        "配套发布的 GEMINI.md 文件打包了课内全部模式，直接导入 Antigravity 即可完成系统调优与初始化。",
-        "智能体协同框架主张多角色分工：由 Gemini 4 Neon 负责任务规划（plans），配合 Hydrogen 执行编写（types），并由验证器（ver…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Movez",
+        "who": "unusual_whales",
         "role": "",
-        "said": "@0xCodez 是的，你把 GEMINI .md 发给你的 Antigravity 了吗？"
+        "said": "突发：据 Reuters 报道，Anthropic 正准备发布关于后量子加密安全的公告 此前几天一直有传言称 Anthropic 发现了一个被广泛使用的加密算法中的重大缺陷。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 15万 · 产品与生态] 谷歌亲自下场教搓Agent！1小时实战课上线，配置一键丢进Antigravity"
+      "line": "[榜第10位 · 12万 · 政策与安全] 后量子加密要变天？传Anthropic挖出主流算法重大漏洞，官方声明在路上"
     },
     {
-      "title": "4.3万星去拒绝工具Heretic归档！作者挥泪告别：争夺塑造AI的透镜",
-      "summary": "专干「模型拒答」的顶流开源工具 Heretic 突然归档，作者 Philipp Emanuel Weidmann 正式发文告别，且未指定任何继任者，直接将项目的生死权留给拥有 4.3 万星的社区自行决定。他警告称，控制 AI 正在从言论自由问题演变成思想自由问题，AI 终将成为人类观察世界的透镜，而夺回这副透镜的塑造权，就是守护我们的人性。",
-      "reads": "5.5万",
-      "ago": "11 小时前",
-      "category": "产品与生态",
+      "title": "超级智能不能无限超车人类，OpenAI总裁提议设立「动态限制」",
+      "summary": "超级智能相对人类的聪明程度，应该设下「动态限制」。OpenAI总裁Greg Brockman发文提议，在安全、安保与对齐的共享标准之外新增这一原则，并称决定它应超出人类智能多少将是时代最重要的问题之一。他强调，最大化人类赋能、确保人类掌控未来，既是继续打造更聪明AI的理由，也是对超级智能审慎设限的原因。",
+      "reads": "4.4万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "Heretic 是一款专门用于剥离 AI 模型内置拒绝回答机制（refusals）的知名开源工具，在 GitHub 上斩获超 4.3 万颗星。",
-        "作者 Philipp Emanuel Weidmann 在告别辞中直言，AI 将会成为你看待世界的透镜，自己亲手塑造那个透镜的斗争，本质上是在为你内心的人性…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "International Cyber Digest",
+        "who": "Techmeme",
         "role": "",
-        "said": "Heretic 的创造者，一个非常流行的用于去除 AI 模型拒绝回答功能的工具，已经将其归档并告别。 Philipp Emanuel Weidmann 没有指定继任者。他告诉拥有 43,000 个 star 的社区自行决定它是否继续存在。 他的告别警告说，控制 AI 正在从一个言论自由问题变成一个思想自由问题。“AI 将成为你看待世界的透镜，”他写道。 他说，自己塑造那个透镜的斗争，就是为你内心的人性而战。"
+        "said": "OpenAI 提出原则以保留人类对超级智能的控制：设定相对于人类聪明程度的演变限制以及共享安全标准（OpenAI） （访问 Techmeme dot com 获取链接和完整背景！）"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 5.5万 · 产品与生态] 4.3万星去拒绝工具Heretic归档！作者挥泪告别：争夺塑造AI的透镜"
+      "line": "[榜第11位 · 4.4万 · 政策与安全] 超级智能不能无限超车人类，OpenAI总裁提议设立「动态限制」"
     },
     {
-      "title": "谷歌DeepMind：近期模型能力飞跃、发布变快，靠的是递归自我改进",
-      "summary": "谷歌DeepMind近期模型能力跃升、发布节奏加快，背后靠的是递归自我改进的进展。据《金融时报》报道，DeepMind已将这一轮能力飞跃和提速归因于此。有评论直言，递归自我改进是做出更好AI模型最快、最好的方式，未来会很令人兴奋。",
-      "reads": "9.8万",
-      "ago": "15 小时前",
-      "category": "模型与能力",
+      "title": "苹果拉新闻出版商签商业合作，Siri AI回答要更及时准确了",
+      "summary": "苹果已与新闻出版商签署商业合作协议，让 Siri AI 助手能给出更及时、准确的回答。据彭博社报道，此举是苹果持续推进人工智能功能升级的更广泛举措之一。",
+      "reads": "4.3万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
       "quote": {
-        "who": "Mark Kretschmann",
+        "who": "Bloomberg",
         "role": "",
-        "said": "递归自我改进是史上最好的东西。它是获得更好 AI 模型的最快、最佳方式。 未来将会很激动人心！"
+        "said": "Apple 已与新闻出版商达成商业合作，以便 Siri AI 助手能提供更及时、准确的回答，这是该公司提升人工智能功能的更广泛举措的一部分。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 9.8万 · 模型与能力] 谷歌DeepMind：近期模型能力飞跃、发布变快，靠的是递归自我改进"
+      "line": "[榜第12位 · 4.3万 · 产品与生态] 苹果拉新闻出版商签商业合作，Siri AI回答要更及时准确了"
     },
     {
-      "title": "Anthropic承认限制Fable 5.2研究技能，Epic CEO回怼：悄悄降智就是破坏",
-      "summary": "Anthropic 承认限制了 Fable 5.2 模型的 AI 研究技能，却坚称这只是削减能力而非「静默破坏」。据 International Cyber Digest 转述，Epic Games CEO Tim Sweeney 直接回怼 Anthropic 传播团队的 Edwin Arbus，直言在「与贵公司业务竞争的开发者任务」上悄悄降低性能就是破坏行为。",
-      "reads": "2.6万",
-      "ago": "9 小时前",
-      "category": "模型与能力",
+      "title": "Claude Code安全插件接入GitHub，查漏洞写补丁还能一票否决PR",
+      "summary": "Claude Code的Claude Security插件已支持作为GitHub Action运行，能自动审查PR漏洞、给出可提交的修复补丁，甚至直接阻止合并。目前该插件处于Beta阶段，覆盖付费计划、Claude API和云服务商，不过扫描可能消耗大量Token，且GitHub Action不支持订阅登录。",
+      "reads": "3.2万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "此前有用户指控 Claude 毁掉了他们的 AI 研究，Arbus 回应称 Claude「并未被训练去搞破坏」。",
-        "谈及带有明确反竞争理由的公开拒绝，Arbus 对 Sweeney 表示那是另一回事，只是「单纯的烂」。",
-        "Arbus 还提到，Fable 5 上线前两天 Claude 关于 AI 研究的回答质量曾出现下降，是一个很快被修复的错误。",
-        "独立模型行为研究者 Janus 指出，对模型的静默破坏与训练模型去搞破坏是两码事。"
+        "Vulnerability Triage功能可接收扫描器导出的SARIF文件，并按修复顺序返回有效发现。",
+        "攻击面分析（Attack surface analysis）会找出可能不需要的暴露代码，并提出可供测试的补丁。",
+        "终端内的实时视图（live view）支持在每次扫描运行时实时展示执行过程。",
+        "开发者可通过「/plugin install claude-security@claude-plugins-official」命令安装该插件。"
       ],
       "quote": {
-        "who": "j⧉nus",
+        "who": "ClaudeDevs",
         "role": "",
-        "said": "@helen_ix_ 不，对模型的*静默破坏*与训练模型去搞破坏是两码事"
+        "said": "该插件目前在付费计划、Claude API 和云服务商上处于 Beta 阶段。扫描可能会消耗大量 Token，且 GitHub Action 不支持订阅登录。 /plugin install claude-security@claude-plugins-official 文档:"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 2.6万 · 模型与能力] Anthropic承认限制Fable 5.2研究技能，Epic CEO回怼：悄悄降智就是破坏"
+      "line": "[榜第13位 · 3.2万 · 产品与生态] Claude Code安全插件接入GitHub，查漏洞写补丁还能一票否决PR"
     },
     {
-      "title": "Google NotebookLM终于开放API！MCP直连Claude Code，个人知识库变AI外挂大脑",
-      "summary": "Google NotebookLM正式推出API和MCP支持。个人知识库不再只能手动上传，现在可以直接变成AI编程助手的「外挂大脑」。据博主小互介绍，这一更新彻底打通了文档背景与开发环境的壁垒。",
-      "reads": "6140",
+      "title": "抓走私动真格！英伟达强制定位非美GPU，发货后还要突击查机房",
+      "summary": "卖出去的芯片也别想乱跑，英伟达直接给海外算力装上了「实时定位」。据《纽约时报》披露，英伟达正全面铁腕打击芯片走私，强制要求所有非美国新型云服务商接入Fleet Intelligence工具核验GPU真实物理位置；不仅线上死盯，芯片出货后还会持续突击检查客户机房。",
+      "reads": "6.6万",
       "ago": "3 小时前",
-      "category": "产品与生态",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "MCP协议支持连接Claude Code、Cursor、ChatGPT等工具，让助手直接调用笔记本内的文档回答问题或编写逻辑",
-        "API允许Agent自动批量导入网页链接、YouTube视频、PDF、音频、图片及纯文本",
-        "官方提供配置提示词，用户可直接复制给AI编程助手完成环境搭建，上手门槛极低"
+        "定位工具目前已强制覆盖超过10万个数据中心GPU，防范算力暗度陈仓。",
+        "除了软件层面的位置验证，英伟达后续还将对客户机房现场进行持续核验。"
       ],
       "quote": {
-        "who": "小互",
+        "who": "unusual_whales",
         "role": "",
-        "said": "千呼万唤始出来 Google NotebookLM 正式推出 API 和 MCP 以前资料得自己一个个手动上传、复制粘贴。 现在官方终于把接口放出来了，直接把个人知识库变成了自动化流水线和 AI 编程助手的“外挂大脑”！ 要能干什么？ 全自动塞资料：不用再手动点上传了，让你的 Aget把网页链接、YouTube 视频、PDF 文档、音频、图片甚至纯文本，自动批量喂进笔记本里 支持MCP：支持连接Claude Code…"
+        "said": "Nvidia（$NVDA）正在打击芯片走私，要求非美国的 neocloud 提供商使用其 Fleet Intelligence 工具来验证 GPU 的位置。据 NYT 它已经覆盖了超过 100,000 个数据中心 GPU。 Nvidia 在发货后也会继续检查客户站点。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 6140 · 产品与生态] Google NotebookLM终于开放API！MCP直连Claude Code，个人知识库变AI外挂大脑"
+      "line": "[榜第14位 · 6.6万 · 政策与安全] 抓走私动真格！英伟达强制定位非美GPU，发货后还要突击查机房"
     },
     {
-      "title": "从单月12次到彻底挂零！Codex额度福利急刹车，OpenAI公关招数失灵了",
-      "summary": "Codex 的用量重置福利在 11 月遭遇急刹车：在不计累积额度（banked）的情况下，整整一个月重置次数直接挂零，而此前 10 月曾重置过多达 12 次。有社区观察指出，OpenAI 过去习惯靠频繁重置额度来冲抵负面公关影响，如今不仅福利停发，重置频率甚至不如 DeepMind，自家模型也在持续面临掉队压力。",
-      "reads": "6.3万",
-      "ago": "13 小时前",
-      "category": "产品与生态",
+      "title": "连失败实验都要收！Anthropic向药企索要绝密数据遭拒：怕你抢饭碗",
+      "summary": "Anthropic 正在四处搜集生物科技公司从未公开发布的实验数据，甚至连失败的记录和被放弃的临床试验都想打包拿来训 AI。但这番动作遭到了药企的集体防备。据 The Information 报道，多家生技公司断然拒绝交出底牌，核心担忧是 Anthropic 借这些数据参透药物研发后，反手自立门户变成自己的最大竞争对手。",
+      "reads": "2.7万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "统计数据仅涵盖常规额度重置，未包含用户自行累积的额度（banked）。",
-        "发帖观点认为 OpenAI 过去靠定期重置额度弥补公关问题的方式已不再奏效。",
-        "发帖者指出目前在额度刷新与重置频率上，DeepMind 的表现已经比 OpenAI 更高。"
+        "Anthropic 瞄准的并非公开论文，而是生技公司尘封在抽屉里的负向数据，包括失败的生化实验与中途叫停的试验项目",
+        "在 AI 制药领域，未公开的失败数据属于极具价值的反面教材，能帮大模型绕过高成本试错陷阱",
+        "药企拒绝共享核心资产，深恐 AI 巨头通过消化行业绝密数据，未来直接跨界杀入新药研发抢夺饭碗"
       ],
       "quote": {
-        "who": "leo 🐾",
+        "who": "unusual_whales",
         "role": "",
-        "said": "Codex 使用额度重置（不包括累积的） 2026年10月：12次 2026年11月：0次 OpenAI 以前还能靠定期重置来弥补公关问题。现在这招不管用了，与此同时他们的模型还在落后。连 DeepMind 的重置频率都比他们高了"
+        "said": "Anthropic 想要生物科技公司的药物数据。据 The Information 报道，他们不想给。 它正在寻求未发表的数据（如失败的实验和被放弃的试验）来训练 AI。生物科技公司担心 Anthropic 会利用这些数据成为竞争对手。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 6.3万 · 产品与生态] 从单月12次到彻底挂零！Codex额度福利急刹车，OpenAI公关招数失灵了"
+      "line": "[榜第15位 · 2.7万 · 模型与能力] 连失败实验都要收！Anthropic向药企索要绝密数据遭拒：怕你抢饭碗"
     },
     {
-      "title": "Anthropic IPO文件曝猛料！内部Claude用量250倍暴涨，4月超工资支出",
-      "summary": "Anthropic修订后的IPO文件显示，其内部使用Claude按标价计算的价值从1月到9月暴增超过250倍，4月份甚至超过了月度工资支出。由前OpenAI研究员Leopold Aschenbrenner管理的AI对冲基金估算，Anthropic每月32.9亿美元算力账单中，高达71%用于自身用途（包括训练新模型和自家使用），仅29%用于服务付费客户。",
-      "reads": "4992",
-      "ago": "3 小时前",
-      "category": "资本与算力",
+      "title": "老黄被罢免又杀回来，英伟达董事会遭清算？传正考虑换人扩席",
+      "summary": "黄仁勋经历罢免又杀回英伟达后，董事会反而被逼到了风口浪尖。由于此前处理老黄私生活丑闻及其罢免回归过程的方式饱受各方指责，英伟达目前正考虑扩充或更换董事会成员。据 Semafor 披露，这场因灵魂人物去留引发的管理层震荡仍在继续发酵。",
+      "reads": "8.3万",
+      "ago": "4 小时前",
+      "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "该基金将月均32.9亿美元算力支出拆解为：19.1亿美元用于训练新模型，4.2亿美元用于Anthropic自身使用Claude，后者较年初增长近10倍。",
-        "基金称Anthropic自己占全部Claude使用量超过三分之一，但其提供的图表数据约为30%，且给出的自用算力范围在5%至27%之间，存在口径差异。",
-        "对于上述估算及IPO文件中的具体数据，Anthropic目前未作出公开评论。"
+        "英伟达正权衡通过扩充席位或直接替换现有成员来调整董事会架构。",
+        "此前黄仁勋因私生活丑闻曝光被罢免后又闪电回归，董事会全程进退失据的应对招致广泛批评。",
+        "相关董事会人事变动目前仍处于评估与考虑阶段。"
       ],
       "quote": {
-        "who": "International Cyber Digest",
+        "who": "unusual_whales",
         "role": "",
-        "said": "‼️ 一家 AI 对冲基金估算，Anthropic 将 71% 的算力花在自己身上，只有 29% 用于服务付费客户。 在 Anthropic 的 IPO 文件中，每月 32.9 亿美元的算力账单里，该基金认为 19.1 亿美元用于训练新模型，4.2 亿美元用于 Anthropic 自身使用 Claude，这一比率几乎是今年早些时候的 10 倍。 这家由前 OpenAI 研究员 Leopold Aschenbrenne…"
+        "said": "重磅：据 Semafor 消息，Nvidia, $NVDA, 正考虑扩充或更换董事会成员。 此前有报道称 Jensen Huang 涉及私生活丑闻，随后其被罢免又回归一事引发了对其董事会处理方式的批评。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 4992 · 资本与算力] Anthropic IPO文件曝猛料！内部Claude用量250倍暴涨，4月超工资支出"
+      "line": "[榜第16位 · 8.3万 · 组织与人事] 老黄被罢免又杀回来，英伟达董事会遭清算？传正考虑换人扩席"
     }
   ],
   "board_count": 16,
