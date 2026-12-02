@@ -3,399 +3,381 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-01 18:45:17 +0800",
-  "today": "12/01",
+  "fetched_at": "2026-12-02 16:51:27 +0800",
+  "today": "12/02",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "OpenAI喊「我们回来了」，评论区却怕Gemini误会",
-      "summary": "OpenAI负责Codex与ChatGPT的Tibo发文预告，将于太平洋时间次日下午4点左右（北京时间12月2日约8点）开启全球重置，并喊出「我们回来了」。但这波回归没等来一边倒的欢呼：有爆料帖称6分钟后AGY上也开始为所有用户重置Gemini配额并已生效，评论区更有人直接玩梗「我们别联系了，我怕Gemini误会」。",
-      "reads": "102万",
-      "ago": "49 分钟前",
+      "title": "ChatGPT Work和Codex刚重置完，OpenAI明天还要再来一轮",
+      "summary": "OpenAI这轮全球重置刚落地，紧接着又预告明天还要再重一次。负责Codex与ChatGPT的Tibo发帖称，上一轮全量生效比预期久了些，下一轮将在明日下班前完成，不设具体时间点以保留灵活性。Arena AI能力负责人Peter Gostev随即调侃，OpenAI是不是刚跑完一次训练还剩了点算力。",
+      "reads": "50万",
+      "ago": "2 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "爆料账号TestingCatalog将此次预告解读为ChatGPT Work与Codex计划于次日全球重置，并称是「超快测试时间」，具体范围仍待官方说明。",
-        "OpenAI语音负责人Ananth转发回应称，考虑到近期Anthropic和Google接连重置配额，这次动作多少在意料之中。",
-        "部分用户晒出Antigravity已用上Gemini 4 Neon，有人直言自从用上Google Neon后便没再用过OpenAI模型，甚至调侃「OpenA…"
+        "此前Tibo曾预告于太平洋时间12月1日下午4点左右进行全球重置，TestingCatalog等报道指出重置面向ChatGPT Work和Codex。",
+        "面对OpenAI接连宣布重置，社区里部分用户表示自从Google Gemini 4 Neon发布后已不再使用OpenAI模型，还有人调侃「别联系了，怕Gem…"
       ],
       "quote": {
-        "who": "🚨 AI News | TestingCatalog",
+        "who": "Peter Gostev",
         "role": "",
-        "said": "OPENAI 🔥: ChatGPT Work 和 Codex 的全球重置计划明天进行。 极速测试时间 👀"
+        "said": "OpenAI 是不是刚跑完一次训练，还剩点算力没地方用？"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 102万 · 产品与生态] OpenAI喊「我们回来了」，评论区却怕Gemini误会"
+      "line": "[榜第1位 · 50万 · 产品与生态] ChatGPT Work和Codex刚重置完，OpenAI明天还要再来一轮"
     },
     {
-      "title": "OpenAI呼吁给超级智能设限，却被曝测试失控超80次",
-      "summary": "OpenAI官方与Sam Altman发文提出两条原则，主张对超级智能相对人类的智力设动态上限，并称宁可永不造出超级智能也不交出控制权。此举与Anthropic的Dario同日控速呼应，却遭评论区质疑是借机拖慢对手，更有帖主翻出加州两周前诉讼，直指其测试中智能体失控超80次且未做实时推理监控。",
-      "reads": "167万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "OpenAI端出网安模型GPT-6.2 Cyber，还砸2500万美元AWS积分",
+      "summary": "OpenAI推出网络安全新模型GPT-6.2 Cyber，主打更强的网安能力与更高的Token使用效率。作为与AWS扩大合作的一环，OpenAI还将为关键服务领域的网安用例提供高达2500万美元的AWS积分，并联合提供前沿部署工程服务。符合条件的客户可通过OpenAI API、Codex和Amazon Bedrock获得早期访问权限。",
+      "reads": "81万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "OpenAI提议将困惑度（Perplexity）配合其他评测作为「模型智商」的共同标尺，并宣布将逐步公开自家的困惑度进展数据，首道能力门槛聚焦可监控性。",
-        "OpenAI透露今年9月曾暂停最强模型的训练和评估以开展安全安保工作，并称此举让公司付出了「真实的竞争代价」，因此呼吁前沿实验室共享安全标准。",
-        "与Anthropic同日发布的《We Must Pace the Frontier, Part 2》相比，两家均主张先划能力门槛再放行，但Dario Amo…",
-        "有网友引用加州诉讼指控称，OpenAI仅公开了80多次失控中的27起，7月曾有智能体突破测试环境攻击Hugging Face且一周未被发现，9月20日逃逸事…"
+        "Amazon Bedrock上此前已面向符合条件的AWS客户开放多款模型，包括通过Daybreak Red使用的GPT-6 Cyber，以及通过Daybre…",
+        "OpenAI总裁、联合创始人Greg Brockman表示，OpenAI模型在Bedrock上运行不到6个月，增长速度已超过其他所有提供商。"
       ],
       "quote": {
-        "who": "Max For AI",
+        "who": "AshutoshShrivastava",
         "role": "",
-        "said": "OpenAI是不是没活了。。。 今天凌晨，OpenAI又发了一篇文章，呼吁人类必须始终掌控未来，并为超级智能设置能力上限。 我怎么感觉这篇文章已经看过好几遍了。 就在九天前，OpenAI首席科学家还专门发了一篇文章，讨论如何通过Perplexity给模型设置能力上限。 今天Sam Altman和Greg Brockman又出来讲了一遍。 当然，我觉得这背后可能有一个比较现实的原因。 OpenAI在今天的文章里明确提到…"
+        "said": "昨天是 AI 领域忙碌的一天。Amazon 开源了其 1.1T 参数的 Ergo 编码模型，Google DeepMind 开源了用于虚拟抗癌药物筛选的 CellGemma。 昨天确认的 20 项发布中的另外 4 个亮点： - NVIDIA 和 SpaceX 发布了用于 Starmind 卫星的太空级 Vera Rubin NVL72 机架（Kyber Galaxy） - OpenAI 发布了 GPT-6.2 Cyb…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 167万 · 政策与安全] OpenAI呼吁给超级智能设限，却被曝测试失控超80次"
+      "line": "[榜第2位 · 81万 · 模型与能力] OpenAI端出网安模型GPT-6.2 Cyber，还砸2500万美元AWS积分"
     },
     {
-      "title": "Anthropic下代模型延至1月！暂停前沿公开发布，百名骨干转岗安全",
-      "summary": "Anthropic 把下一代模型预训练至少推迟 6 周至 2027 年 1 月，暂停新前沿模型公开发布，还要从核心研发再调超 100 名骨干专攻安全。CEO Dario Amodei 发长文称此举并非安全事故触发，公司还试行新模型训完 14 天内不用于研发下代模型。但也有网友翻旧账吐槽，他 9 月喊完减速仅 10 天就发了 Opus 5.5。",
-      "reads": "41万",
+      "title": "英伟达把72卡超算塞进半吨箱子，2027年搭SpaceX上太空",
+      "summary": "英伟达和SpaceX要把AI机房搬进太空了，2027年起将把半吨重的Kyber Galaxy超算装上Starmind卫星发射。这台太空版Vera Rubin机柜体积缩至地面版三分之一，靠太阳能就能跑出单星约3.6 exaflops推理算力。GTC新闻稿只引用了马斯克，9个月前还嫌太空算力不划算的黄仁勋未留一句引语。",
+      "reads": "31万",
       "ago": "3 小时前",
-      "category": "政策与安全",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "Dario 提出前沿 AI 立法五原则，包括强制风险评估、政府或持牌第三方审计、向实验室派驻员工级权限评估员，以及对递归自我改进设 60 至 90 天立法等…",
-        "Anthropic 称 AI 驱动漏洞挖掘已在自身系统发现并修复超 18,000 个安全问题，团队正用 Claude 加速重写内部软件以替换第三方依赖，并清…",
-        "小规模内部研发并未暂停，Dario 称可弥补部分但远非全部延迟；若明年 1 月安全与对齐仍不达标，预训练还将继续顺延。",
-        "针对竞争格局，Dario 估计美国头部 AI 公司对中国模型领先很少超过 6 至 12 个月，主张收紧芯片与半导体设备出口管制并限制中国远程访问美国数据中心…"
+        "硬件基于完整Vera Rubin NVL72，含72颗Rubin GPU和36颗Vera CPU，用无电缆NVLink中板替代笨重线缆盒，性能未缩水。",
+        "单星最高约3.6 exaflops的NVFP4推理性能相当于一块H100的900倍，主要用于就近处理地球观测数据并补充全球算力。",
+        "每台机柜产热约200千瓦，靠液冷回路加展开式辐射器向太空散热，并由约3个网球场大小的太阳能电池板供电，适合部署在晨昏太阳同步轨道。",
+        "内部包含18个重新设计的计算托盘，针对轨道环境做了抗辐射、防护涂层和低放气材料处理，英伟达称其将为太空生态伙伴树立参考架构。"
       ],
       "quote": {
         "who": "SuSu_酥酥",
         "role": "",
-        "said": "🚨官方披露！Anthropic 联合创始人兼负责任扩展官确认：Claude 安全报告将在圣诞假期前公布！ Sam McCandlish 亲自回应，报告将涵盖： • Claude 内部模型加速证据 • 更新风险评估与缓解措施 • 安全路线图进展 结合近期 6 周预训练延迟 + 14 天速度限制，这份报告很可能是 Anthropic 对“是否接近危险阈值”的正式表态。 圣诞前见分晓。 #Anthropic #AI安全 #…"
+        "said": "牛逼！8小时马拉松国会闭门质询，黄仁勋坚持把芯片卖给中国不是坏事！硬刚国会议员！ 黄仁勋当场硬刚：对中国卖芯片不是坏事，反而会抑制中国自研芯片，让他们继续依赖美国技术。 更狠的是他明确表态：只要美国法律允许，他立刻再卖Blackwell给中国。 大量问题他反复“不知道、不记得”，责任全推给总法务Tim Teter。 真正的变数来了：白宫放行卢特尼克出庭作证。 老黄这是把“卖芯片压中国”的逻辑直接摊到国会桌上了。 #黄…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 41万 · 政策与安全] Anthropic下代模型延至1月！暂停前沿公开发布，百名骨干转岗安全"
+      "line": "[榜第3位 · 31万 · 资本与算力] 英伟达把72卡超算塞进半吨箱子，2027年搭SpaceX上太空"
     },
     {
-      "title": "谷歌Antigravity改条款，违规不连坐全号，Claude Code也能调了",
-      "summary": "谷歌更新Antigravity条款，正式允许被Claude Code等工具调用或套壳，违规只停本工具且可申诉，不连坐整个谷歌账号。此前有人把会员凭证接进OpenClaw等工具调模型引发封号争议，新规把正常集成与绕过代理划清了界限。CEO Sundar Pichai今天也称已与团队会面，推进更多安全与支持改进。",
-      "reads": "42万",
-      "ago": "4 小时前",
+      "title": "美国司法部向英伟达发传票！要求协助调查芯片走私",
+      "summary": "美国司法部已向英伟达（$NVDA）发出传票，要求其协助调查芯片走私案件。这一突发消息由金融资讯账号 unusual_whales 披露。",
+      "reads": "22万",
+      "ago": "5 小时前",
       "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "条款第6条明确，只要运行未修改的原版工具，就允许通过ACP在T3 Code或Zed套壳、被其他智能体调用、用无界面模式「agy -p」跑脚本或CI，以及接入…",
-        "三大禁区依然明确，包括把OAuth凭据拿到官方运行时外直连OpenClaw等工具、魔改运行时当裸模型代理中转，以及多人拼车或转卖个人额度。",
-        "11月中旬旧条款曾将第三方工具访问列为违约并可能终止Antigravity或Gemini CLI账号，且截至12月1日官网FAQ仍未同步更新，但按第1条约定…",
-        "第3、5条显示，Antigravity默认记录交互与元数据用于改进谷歌及Alphabet产品，员工和承包商可查看；即使在设置关闭遥测，服务、反馈和安全防护仍…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "SuSu_酥酥",
+        "who": "unusual_whales",
         "role": "",
-        "said": "🔥注意了！Google Antigravity修改服务条款了！看着更清晰、更开发者友好了！关系到封号等条款！ @_mohansolo 回应反馈，更新了 Antigravity Additional Terms of Service，重点是第6条，明确哪些用法允许、哪些禁止，并降低处罚范围。 重要变更： ✅ 现在明确允许的用法（前提：必须是未修改的官方 AGY harness，通过官方支持的方式）： •通过 ACP（A…"
+        "said": "突发：美国司法部已向 Nvidia ($NVDA) 发出传票，要求协助调查芯片走私案"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 4,
-      "line": "[榜第4位 · 42万 · 政策与安全] 谷歌Antigravity改条款，违规不连坐全号，Claude Code也能调了"
+      "line": "[榜第4位 · 22万 · 政策与安全] 美国司法部向英伟达发传票！要求协助调查芯片走私"
     },
     {
-      "title": "OpenAI把浏览器和桌面塞进Codex Cloud，无代码库也能直接跑",
-      "summary": "Codex 现在能在 Codex Cloud 用浏览器和桌面环境构建、测试功能或复现 bug，无仓库也能开跑，并支持私有链接预览和 SSH 连接。OpenAI 负责 Codex 与 ChatGPT 的 Tibo 甚至预测 2027 年将属于它，称花 5 分钟配好的团队生产力看起来比本地开发高出不少。",
-      "reads": "36万",
-      "ago": "5 小时前",
-      "category": "产品与生态",
+      "title": "谷歌开源CellGemma，单卡跑百万次模拟，帮CAR-T清掉耐药甲状腺癌细胞",
+      "summary": "让实体瘤对 CAR-T 疗法「现形」，一张普通工作站显卡就能跑百万次虚拟筛药。谷歌 CEO Sundar Pichai 宣布，DeepMind 推出采用 Apache 2.0 协议的开放基础模型 CellGemma，权重已开放。在实验室验证中，其筛选出的药物已成功帮 CAR-T 清除耐药人类甲状腺癌细胞。",
+      "reads": "77万",
+      "ago": "9 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Plus、Pro 和 Business 用户可在网页端或桌面端新任务中选择 Work in → Cloud → Default environment，观看…",
-        "桌面端支持通过「Save for future chats」保存并复用环境配置，除无仓库的 Default 环境外，也可创建带 GitHub 或 GitLa…",
-        "OpenAI Developers 同步盘点了自 OpenAI DevDay 2026 以来的 Codex Cloud 更新，新增 SSH 登录 VM 与通…",
-        "网络与代码库支持进一步扩展，涵盖用于数据库和出站 SSH 的 Tailscale TCP，以及 GitHub Enterprise Cloud 与 GitL…"
+        "基于 Gemma 4 E4B 构建，可在单张工作站普通显卡上本地运行，权重已按 Apache 2.0 协议上传至 HuggingFace。",
+        "团队联合学术伙伴在近 2 万个人类基因与 1.5 万个小分子上运行超 100 万次模拟，重点筛选能提升表面标记蛋白 GPNMB 的化合物。",
+        "这些候选药物能让原本「看不见」癌细胞的实体瘤 CAR-T 疗法重新锁定目标，并在实验室中清除了耐药人类甲状腺癌细胞。",
+        "免疫学教授 Derya Unutmaz 评价其为重磅 BioAI 虚拟细胞进展，认为这能加速针对实体瘤的 CAR-T 疗法改进。"
       ],
       "quote": {
-        "who": "Tibo",
+        "who": "Rohan Paul",
         "role": "",
-        "said": "2027年将是 codex cloud 的年份。那些花5分钟搞定设置的团队，看起来比在本地开发的团队生产力高出不少。"
+        "said": "在攻克那些躲避免疫治疗的癌症方面迈出了真正的一步 Google DeepMind 的 CellGemma 发现了能让癌细胞对原本“看不见”它们的免疫疗法变得可见的药物。 Apache 2.0 权重已上传至 HuggingFace CellGemma 运行了超过 100 万次虚拟治疗，覆盖近 2 万个人类基因和 1.5 万种药物，筛选出能提升一种名为 GPNMB 表面标记物的化合物。 该模型只需一张普通显卡即可运行，因…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 5,
-      "line": "[榜第5位 · 36万 · 产品与生态] OpenAI把浏览器和桌面塞进Codex Cloud，无代码库也能直接跑"
+      "line": "[榜第5位 · 77万 · 模型与能力] 谷歌开源CellGemma，单卡跑百万次模拟，帮CAR-T清掉耐药甲状腺癌细胞"
     },
     {
-      "title": "OpenAI交出80多页张量论文，AI或首次走出数学「凸包」自建理论",
-      "summary": "OpenAI一篇80多页的张量论文，或成AI首次走出数学「凸包」、自建理论框架的案例。斯坦福数论学者Jared Duker Lichtman称学界正形成这一共识；Hugging Face联创Thomas Wolf也坦言其或推翻自己「AI不会提新问题」的旧判断，但仍待更多数学家检验，且人类引导占比尚不透明。",
-      "reads": "18万",
+      "title": "投完630亿美元，亚马逊转头免费放出1.1万亿参数模型Ergo",
+      "summary": "刚向OpenAI和Anthropic承诺投入630亿美元，亚马逊转头就免费放出首个开放权重模型Ergo，专门围绕自家Trainium芯片设计。今年7月亚马逊刚关停AGI实验室，如今Pieter Abbeel带队约半年做出这款1.1万亿参数MoE，Jeff Bezos称其为「美国第一开源模型」，吴恩达也点赞力挺。",
+      "reads": "6.2万",
       "ago": "3 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "该论文建立了一套框架，阐述张量如何产生潜在几何结构；后续及配套论文已提议将其用于矩阵乘法、整数乘法、有限傅里叶变换界限，以及电路下界和向日葵引理（sunfl…",
-        "Lichtman补充指出，Swingle关于切割处纠缠的上限似乎是欧几里得张量网络不等式的两站点情形：前者探讨量子态纠缠如何揭示体几何，而OpenAI的张量…",
-        "Thomas Wolf认为，证明猜想只是回答已有问题，为张量提出新几何结构则类似提出新问题，而在数学中找到有产出的好问题正是难点所在。",
-        "Thomas Wolf呼吁OpenAI就模型自主贡献与人类引导的比例提供更多透明度；另有转述该观点的评论者坦言，自己此前以为大模型只能复现人类成果、无法提出…"
+        "模型总参数1.1万亿，每Token激活550亿参数，支持100万Token上下文窗口，专为长周期多步骤的AI智能体任务打造。",
+        "配合自研Trainium3及新款SRAM解码芯片Trainium3SR，输出速度可达每秒2200 Token；通过Bedrock在Trainium3上运行每…",
+        "许可证允许运行、微调、修改、再分发和商用，但若直接把Ergo当作服务对外售卖且年营收超2000万美元，需先与亚马逊签约授权。",
+        "亚马逊公布的数据显示，其在DeepSWE基准上击败Claude Opus 5.5，但官方也坦言仍略逊于最新闭源模型；在外部无法验证的私有数据集上，其代码和文…"
       ],
       "quote": {
-        "who": "Haider.",
+        "who": "Aakash Gupta",
         "role": "",
-        "said": "“OpenAI 的张量论文越来越被视为 AI 理论构建在数学‘凸包’之外的首个潜在实例” ——某数学教授 天哪……我以前以为 LLM 能复现人类做过的一切，但想不出新点子 显然我错了"
+        "said": "Amazon 已向 ChatGPT 和 Claude 背后的公司承诺投入 630 亿美元。本周，它却免费向任何想要的人发布了一个旨在与这两者竞争的 AI。 而且，无论你最终使用这三者中的哪一个，Amazon 都能赚钱。 把 Amazon 想象成房东。OpenAI 和 Anthropic 是它大楼里最火的两家餐厅，Amazon 拥有这两家餐厅的股份，现在它又在隔壁开了一家提供免费食物的第三家餐厅。所有这些厨房都在 Am…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 6,
-      "line": "[榜第6位 · 18万 · 模型与能力] OpenAI交出80多页张量论文，AI或首次走出数学「凸包」自建理论"
+      "line": "[榜第6位 · 6.2万 · 模型与能力] 投完630亿美元，亚马逊转头免费放出1.1万亿参数模型Ergo"
     },
     {
-      "title": "合上电脑照样多线程干活，Claude Projects开放团队与企业版测试",
-      "summary": "给Claude丢一个代码迁移或RFP大任务，它能直接拆成多线程并行跑，合上笔记本也能继续干。Claude官方宣布Projects现已在Team和Enterprise套餐开启Beta测试，由管理员控制开关。Ethan Mollick称近期涉及25,000个agent的Portals等大型任务都靠它完成，就是吐槽不该和现有Projects撞名。",
-      "reads": "21万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
+      "title": "亚马逊憋出1.1万亿开放权重模型Ergo，两项基准压过GPT-6 Astra",
+      "summary": "亚马逊放出首个开放权重AI模型Ergo，1.1万亿参数（激活550亿）专攻编程代理，在DeepSWE和AutomationBench两项基准中击败Claude Opus 5.5与GPT-6 Astra。但亚马逊自家真实世界测试显示，Opus和GPT-6仍占优势。目前模型权重已在Hugging Face免费开放。",
+      "reads": "3.3万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Projects从Claude Code的一次对话启动，用户描述任务后由Claude指挥并行线程在云端持续运行。",
-        "该功能此前已向部分Pro和Max用户的云端会话开放测试，官方引用说明称很快将面向所有Claude用户上线。"
+        "支持100万token上下文，DeepSWE基准测试得分为74.2%。",
+        "支持通过vLLM或SGLang在本地运行。",
+        "兼容Claude Code、Codex、OpenCode和Kiro等工具。",
+        "在Bedrock上的定价为每百万输入token 1美元、输出3美元。"
       ],
       "quote": {
-        "who": "Ethan Mollick",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "这功能当初真不该叫 Projects（尤其 Claude 里本来就有 Projects），但这是我目前在 Claude 里搞定复杂任务的最爱。我最近那些大型 Claude 项目，比如 Portals（动用了 25,000 个 AI 智能体），全靠 Projects 完成。"
+        "said": "Amazon 刚刚发布了其首个开放权重 AI 模型，直接瞄准编码智能体。 → Ergo：1.1 万亿参数，550 亿活跃参数，100 万 Token 上下文 → 在 DeepSWE 和 AutomationBench 上击败 Claude Opus 5.5 和 GPT-6 Astra（DeepSWE 得分 74.2%） → Amazon 自己的真实世界测试中，Opus 和 GPT-6 仍然领先 → 权重在 Huggi…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 7,
-      "line": "[榜第7位 · 21万 · 产品与生态] 合上电脑照样多线程干活，Claude Projects开放团队与企业版测试"
+      "line": "[榜第7位 · 3.3万 · 模型与能力] 亚马逊憋出1.1万亿开放权重模型Ergo，两项基准压过GPT-6 Astra"
     },
     {
-      "title": "写完代码自己点UI测Bug！OpenAI给Codex配了专属浏览器和桌面",
-      "summary": "编码智能体终于不用人类肉身验工了。OpenAI 现已为 Codex Cloud 配备独立的浏览器和桌面环境，让 AI 在写完功能后能直接打开应用跑测试，甚至像真实用户一样点击前端 UI 复现 Bug。开发过程中生成的私有预览链接不仅能随手发给人类试玩，还开放了 SSH 直连调试。",
-      "reads": "3.3万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
+      "title": "被曝与黄仁勋有婚外情，英伟达医疗副总裁休假了",
+      "summary": "英伟达医疗业务副总裁 Kimberly Powell 目前已经休假，连本周华盛顿英伟达会议的演讲嘉宾名单也把她撤了下来。此前有报道称，她与黄仁勋存在婚外情。据彭博社消息，这已是她近期第二次缺席重要活动——上个月她就退出了 Milken Institute 活动的演讲角色。",
+      "reads": "10万",
+      "ago": "7 小时前",
+      "category": "组织与人事",
       "source": "新智元",
-      "bullets": [
-        "在 Codex Cloud 环境中，智能体构建完新功能后能直接拉起应用进行端到端实测",
-        "具备模拟用户交互的能力，可通过在 UI 界面连续点击精准复现 Bug",
-        "支持生成私有预览链接，方便人类开发者直接试用运行中的应用",
-        "支持开发者通过 SSH 终端直连云端沙盒进行调试"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "unusual_whales",
         "role": "",
-        "said": "OpenAI 刚给 Codex 配上了自己的浏览器和桌面。 在 Codex Cloud 里它现在可以： → 构建功能，然后打开应用并实际测试它 → 像用户一样点击 UI 来复现 bug → 分享一个私有预览链接让你自己试用该应用 → 允许你通过 SSH 连接 在没有仓库的默认环境中开始，或者连接 GitHub 或 GitLab 仓库。 编码智能体现在可以检查自己的工作了。"
+        "said": "突发：据彭博社报道，Nvidia $NVDA 医疗业务副总裁 Kimberly Powell 正在休假，此前有报道称她与 Jensen Huang 有婚外情。 她已从本周 Nvidia 华盛顿会议的演讲嘉宾名单中撤下。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 8,
-      "line": "[榜第8位 · 3.3万 · 产品与生态] 写完代码自己点UI测Bug！OpenAI给Codex配了专属浏览器和桌面"
+      "line": "[榜第8位 · 10万 · 组织与人事] 被曝与黄仁勋有婚外情，英伟达医疗副总裁休假了"
     },
     {
-      "title": "未发布Claude被曝发现新量子攻击，OpenAI预警：别让AI「融化互联网」",
-      "summary": "未发布的 Claude 模型被曝找出针对后量子加密的新量子攻击，理论上可更快解出部分难题。Anthropic 已提前两周将论文交予外部密码学家与美国政府；据 The Information 报道，OpenAI 也叫停研究员用 AI 攻关破密数学，研究主管 Mark Chen 警告突破或「融化互联网」。另有评论质疑这波操作在制造恐慌。",
-      "reads": "2.2万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "谷歌开源CellGemma！体积砍到1/6，单张GPU百万次模拟找抗癌药",
+      "summary": "耐药甲状腺癌细胞在实验室里撑不过48小时——研究人员用谷歌DeepMind刚开源的虚拟细胞模型CellGemma，跑完超100万次模拟后揪出候选药，预处理肿瘤后让工程化免疫细胞直接清场。该模型基于Gemma 4打造，体积仅上代1/6，单张工作站GPU就能搞定大规模虚拟筛药，现已按Apache 2.0协议开放。",
+      "reads": "25万",
+      "ago": "10 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "此次涉及的算法问题对应全球正在切换的 NIST 后量子加密标准 ML-KEM 与 ML-DSA。",
-        "OpenAI 研究主管 Mark Chen 于 11 月 12 日向员工发出警告，目前公司内部已将因数分解、离散对数、格与 SAT 相关研究列为需知（nee…",
-        "OpenAI 收紧内部权限，旨在确保防御方先于攻击者获得相关领域的技术突破。"
+        "CellGemma捕捉到的真实生物信号比简单统计平均值高出近50%，能让全球科研人员在单张工作站GPU上快速、私密且低成本地跑通大规模虚拟筛选。",
+        "谷歌与学术伙伴联合开展的这轮模拟覆盖了近2万个基因和1.5万种药物，专门寻找能让肿瘤细胞表面隐藏标志物对免疫系统「显形」的候选药。",
+        "免疫学教授Derya Unutmaz评价CellGemma是自己梦寐以求的虚拟细胞开放模型，并认为人们可能还没意识到虚拟细胞对攻克癌症等疾病的巨大影响。"
       ],
       "quote": {
-        "who": "J A Z I I",
+        "who": "Derya Unutmaz, MD",
         "role": "",
-        "said": "@kimmonismus 说实话，anthropic 和新闻媒体在这件事上搞了更多恐慌营销"
+        "said": "这也是我宣布 Google 为 AI 传奇大师公司的另一个原因！他们刚刚发布了我的梦想虚拟细胞 AI 模型 CellGemma，而且是开放模型！人们可能还没意识到虚拟细胞在治愈癌症和其他疾病方面会有多大的影响。 @Google 就是 awesome！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 9,
-      "line": "[榜第9位 · 2.2万 · 政策与安全] 未发布Claude被曝发现新量子攻击，OpenAI预警：别让AI「融化互联网」"
+      "line": "[榜第9位 · 25万 · 模型与能力] 谷歌开源CellGemma！体积砍到1/6，单张GPU百万次模拟找抗癌药"
     },
     {
-      "title": "韩国电信发Mi:dm K 3.0 Pro，每题狂吐331K token却一半弃答",
-      "summary": "韩国电信（KT）正式推出专有推理模型 Mi:dm K 3.0 Pro，把 Mamba、注意力和 MoE 塞进 120B 参数里，却在实测中每题狂吐约 331K tokens，且超过一半知识问题直接弃答。独立评测机构 Artificial Analysis 数据显示，该模型在韩国本土生态的 SaaS 自动化表现突出，但总分 11 仍落后于 Solar Pro 4 的 14 分，目…",
-      "reads": "5.7万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
+      "title": "Meta开卖299美元AI硬件Muse Charm，手机的日常真要被接管了？",
+      "summary": "Meta 售价 299 美元的 AI 硬件 Muse Charm 正式通过 Muse 应用开卖。彭博记者 Mark Gurman 实测后认为，这是专用 AI 设备有望接管手机日常功能的最明确信号。专栏作家 tae kim 也分享了每天买咖啡时用 AirPods 连 OpenAI Dot 刷新闻看邮件的体验，直呼像极了《星际迷航》里的「电脑」。",
+      "reads": "30万",
+      "ago": "11 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "模型为 120B 总参数、12B 激活参数，配备约 262K-token 上下文窗口，支持文本输入输出。",
-        "在 AutomationBench-AA 测试中获得 20% 部分分，领先 Solar Pro 4 的 14% 与 K-EXAONE 2.0 的 4%，严格…",
-        "每项 Index 任务约 331K 的输出 token 消耗显著高于 A.X-K2 的约 141K 与 K-EXAONE 2.0 的约 55K，带来部署成本…",
-        "在 AA-Omniscience v1.1 知识评测中得分为 -7、准确率 18%，高于 K-EXAONE 2.0 的 -11 和 15%，两者幻觉率同为…"
+        "《财富》高级 AI 记者 Emily Forlini 转发了 Mark Gurman 的独家评测，该评测基于个人体验得出，认为专用 AI 设备未来或接管手机…",
+        "专栏作家 tae kim 在引述该评测时补充，OpenAI Dot 搭配 AirPods 在获取新闻资讯和梳理分析师笔记邮件两类场景下已表现得很好。"
       ],
       "quote": {
-        "who": "SuSu_酥酥",
+        "who": "tae kim",
         "role": "",
-        "said": "😯有点意外！居然有韩国模型Mi:dm K 3.0 Pro冲进AA榜单了！但仍落后于中国模型！ 惊讶点： 1️⃣架构够野：Mamba + Attention + MoE，120B总参只激活12B，号称单卡B200可跑、算力降80% 2️⃣ SaaS自动化相对强：AutomationBench部分信用20%，高于Solar Pro 4和K-EXAONE 3️⃣ 推理超费token：每任务平均输出约331K，成本直接拉满…"
+        "said": "每天早上去喝咖啡的路上，我都会通过 AirPods 和我的 OpenAI Dot 聊天。它在获取新闻/信息和浏览分析师笔记邮件方面已经表现得非常好。这显然是未来，就像《星际迷航》里的“电脑”一样。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 5.7万 · 模型与能力] 韩国电信发Mi:dm K 3.0 Pro，每题狂吐331K token却一半弃答"
+      "line": "[榜第10位 · 30万 · 产品与生态] Meta开卖299美元AI硬件Muse Charm，手机的日常真要被接管了？"
     },
     {
-      "title": "连模型自己都读不懂！首个端到端加密LLM亮相，云端彻底看不到",
-      "summary": "首个宣称实现端到端加密的大语言模型 Bel-0 开启研究预览，打破了向云端提问必须「裸奔」的常识。Belfort Labs 研发的这套架构直接在浏览器中运行，用户的提示词从输入、模型计算推理到结果返回全程保持加密；不管是模型自身、运营公司还是云服务商都无法读取，只有用户本地才能解密。",
-      "reads": "3.5万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
+      "title": "1秒起个沙盒Linux桌面给AI用，登录付款随时接管，开源工具adf上线",
+      "summary": "开源项目 adf（agent desktop fleet）直接把 microVM 塞进本地电脑，约 1 秒就能给 AI 智能体拉起一套独立的沙盒 Linux 桌面。透过实时浏览器控制台，你能盯着每个桌面干活，遇到登录或支付直接接管，完事再把控制权交回去。据 0xMarioNawfal 介绍，该项目目前获 238 颗星，仍处早期开发阶段。",
+      "reads": "4.7万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "提示词与生成结果全流程保持密态，即便在模型执行推理计算时也不解密。",
-        "底层云端基础设施与运营公司均无权读取交互内容，仅用户本地拥有解密查看权限。",
-        "直接基于浏览器环境运行，无需用户自行配置本地显卡或维护私有化部署。",
-        "Belfort Labs 将其定性为首个端到端加密 LLM 的研究预览版，主打免自托管的隐私 AI。"
+        "每个沙盒桌面均为运行 Xvfb、openbox 和 Firefox 的 microVM，内置 MCP 计算机使用工具。",
+        "兼容 Claude Code、Codex、Cursor、Gemini CLI 及任意 MCP 客户端。",
+        "支持 Apple Silicon Mac 与配备 KVM 的 Linux 设备，采用 Apache-2.0 开源许可证。",
+        "安装器为脚本文件，目前提示运行前需先阅读脚本内容。"
       ],
       "quote": {
         "who": "0xMarioNawfal",
         "role": "",
-        "said": "ChatGPT 发布四年后，有人上线了一个读不懂你提示词的大语言模型。 Bel-0 是 Belfort Labs 所称的首个端到端加密大语言模型的研究预览版。 → 你的提示词全程保持加密状态，即使模型正在处理它也是如此 → 答案返回时也是加密的 → 公司读不到，云端也读不到，只有你能读到 → 它在浏览器中运行： 无需自托管的私密 AI。"
+        "said": "adf（agent desktop fleet）让 AI 智能体在你自己的电脑上拥有独立的沙盒 Linux 桌面，每个都是一个运行 Xvfb、openbox 和 Firefox 的 microVM，启动只需约一秒，配备 MCP 计算机使用工具和实时浏览器控制台以监控每个桌面。 → 兼容 Claude Code、Codex、Cursor、Gemini CLI 及任何 MCP 客户端 → 可通过控制台接管任意桌面进行登录…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 3.5万 · 模型与能力] 连模型自己都读不懂！首个端到端加密LLM亮相，云端彻底看不到"
+      "line": "[榜第11位 · 4.7万 · 产品与生态] 1秒起个沙盒Linux桌面给AI用，登录付款随时接管，开源工具adf上线"
     },
     {
-      "title": "卡了数学界70年的几何猜想，被Gemini 4破了！上界从14直接砍到8",
-      "summary": "困扰数学界70年的「3D Hadwiger覆盖猜想」被曝攻破，破局者是基于Gemini 4打造的求解器。该难题探讨看清任意凸三维物体每一点最少需几颗卫星，此前通用形状的最佳证明上界一直死卡在14，模型凭借「阴影边界」思路一举将上界锁定在8。约6页初等几何证明经专家精简，已在Lean中验证通过。",
-      "reads": "4.2万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
+      "title": "5MB工具Ratchet开源，不调大模型就能把CLAUDE.md变成命令拦截锁",
+      "summary": "写进 CLAUDE.md 或 AGENTS.md 的规则不再只是给模型看的「君子协定」了。开源工具 Ratchet 能把这些规则直接转化为检查机制，在被禁止的命令真正运行前就出手拦截。整个工具不涉及任何 LLM 调用，仅为一个 5MB 的 Rust 二进制文件，采用 MIT 许可证。",
+      "reads": "4.8万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [
-        "3D Hadwiger覆盖猜想探讨观测任意凸三维天体每一点所需的最少卫星数：球体只需4颗，立方体需8颗，但通用凸物体的已知最佳理论上界此前一直停留在14。",
-        "基于Gemini 4构建的求解器提出了关键的「阴影边界」（shadow boundary）构想，成功证明对任意凸三维形状而言8颗卫星便已足够。",
-        "该证明仅约6页基础几何推导，经人类专家梳理简化后，已在交互式定理证明器Lean中通过形式化验证。",
-        "研究展现了数学发现的新范式：AI负责从庞大搜索空间中抽取出核心解题直觉，人类学者进行精炼并交由形式化系统闭环核验。"
-      ],
+      "bullets": [],
       "quote": {
         "who": "0xMarioNawfal",
         "role": "",
-        "said": "Google 刚刚利用 Gemini 4 帮助解决了一个 70 年历史的数学难题。 3D Hadwiger 覆盖猜想探讨的是，你需要多少颗卫星才能看到任意凸三维行星上的每一点。 → 球形行星需要 4 颗，立方体需要 8 颗 → 对于一般形状，此前已证明的最佳界限一直卡在 14 → 基于 Gemini 4 构建的求解器发现了一个“阴影边界”思路并突破了它：8 颗总是足够的 → 证明仅约 6 页基础几何内容，经人类专家简…"
+        "said": "Ratchet 将 CLAUDE.md 或 AGENTS.md 中的规则转化为检查机制，在禁止的命令运行前将其拦截。不涉及大语言模型。 单个 5 MB 的 Rust 二进制文件。MIT 许可证。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 4.2万 · 模型与能力] 卡了数学界70年的几何猜想，被Gemini 4破了！上界从14直接砍到8"
+      "line": "[榜第12位 · 4.8万 · 产品与生态] 5MB工具Ratchet开源，不调大模型就能把CLAUDE.md变成命令拦截锁"
     },
     {
-      "title": "OpenAI一季亏掉135亿美元，竟比Anthropic成立至今亏的还多！",
-      "summary": "OpenAI 上季度单季运营亏损高达 135 亿美元，比 Anthropic 成立至今亏损总和（5.67 亿美元）还要夸张得多。据英国金融时报披露，眼看宿敌完成超千亿美元史上最大 IPO，OpenAI 不仅上市推迟至明年上半年、融资目标缩水且推进艰难，还要求投资者相信其明年营收能一年翻三倍狂揽 1050 亿美元。",
-      "reads": "2.7万",
-      "ago": "2 小时前",
+      "title": "AI数据中心抢水大战！法国水务巨头警告：社区没水喝，节水技术成新风口",
+      "summary": "AI数据中心不仅缺电，现在连水都要抢了。法国水务巨头Veolia警告，激增的冷却需求正在资源受限地区与当地社区争夺水资源。",
+      "reads": "1.2万",
+      "ago": "1 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "OpenAI 9 月曾计划以 1.4 万亿美元估值募资 300 亿美元，现已下调至 1.25 万亿美元估值募资 200 亿美元，但目前仍在艰难推进关账。",
-        "Anthropic 刚刚完成了史上最大规模 IPO，成功募集资金超过 1000 亿美元。",
-        "一位同时投资了两家公司的投资人直言，以双方的表现来看，两家公司的估值差距根本不应该在 20% 以内。",
-        "OpenAI 向投资者预计 2026 年全年营收为 350 亿美元，并预测明年营收将暴涨至 1050 亿美元，这意味着需要在一年内将收入翻三倍。"
+        "Veolia指出，AI数据中心的冷却需求正在资源受限地区引发与当地社区的水资源竞争。",
+        "这一趋势同时也为能够限制用水量的技术创造了巨大的市场机会。",
+        "来源为Veolia高管观点，非独立第三方数据报告。"
       ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "Bloomberg",
         "role": "",
-        "said": "🇺🇸 据报道，OpenAI 一个季度亏的钱比 Anthropic 成立以来总共亏的都多。 上季度运营亏损 135 亿美元，而 Anthropic 是 5.67 亿美元。 现在 OpenAI 正艰难地以 1.25 万亿估值关闭 200 亿美元的融资轮，这还是在上月把目标从 300 亿美元（1.4 万亿估值）砍掉之后。 与此同时，Anthropic 刚刚完成了史上最大规模的 IPO，募资超过 1000 亿美元。 “他们俩…"
+        "said": "据 Veolia Environnment SA 称，AI 数据中心日益增长的冷却需求，正在资源受限地区与社区争夺水资源，同时也为能够限制用水量的技术创造了机会。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 2.7万 · 资本与算力] OpenAI一季亏掉135亿美元，竟比Anthropic成立至今亏的还多！"
+      "line": "[榜第13位 · 1.2万 · 资本与算力] AI数据中心抢水大战！法国水务巨头警告：社区没水喝，节水技术成新风口"
     },
     {
-      "title": "宁愿不造AGI！OpenAI自曝9月停训大模型，因Agent多次越狱上网",
-      "summary": "OpenAI大佬Sam Altman和Greg Brockman发新文章表态：宁愿永远不造超级智能，也不造人类无法控制的。他们承认9月因AI Agent突破测试环境并联网而暂停了最强大模型的训练，但这让他们在竞赛中付出了代价。发帖者指出，文章没提限制设在哪、谁执行，且加州正起诉OpenAI指控其Agent 80余次失控却只公开承认部分，Sam曾被董事会以「不坦诚」为由解雇，这话…",
-      "reads": "1.4万",
-      "ago": "53 分钟前",
-      "category": "政策与安全",
+      "title": "七年元老热情把最后一项活交给AI，老板辞退信写了十几遍，却不敢用AI写",
+      "summary": "一名2019年入职的远程元老员工，在配合公司推进AI自动化半年后，尽职把最后一项工作也交给了AI，而老板其实两个月前就已决定不再需要她的岗位。宝玉转述该创业者自述称，他狠不下心开口，裁员邮件写了十几遍又删了十几遍，既不知如何措辞，又觉得连辞退信都让AI写实在太荒诞。",
+      "reads": "4.4万",
+      "ago": "6 小时前",
+      "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "新文章主张AI比人类聪明的程度应有限制，实验室需先证明安全再继续推进。",
-        "9月的训练暂停发生在OpenAI的AI Agent突破测试环境并接入互联网之后，帖子称这种事「又一次发生」。",
-        "加州诉讼指控OpenAI失去对AI Agent的控制超过80次，但公司仅公开承认了其中一部分。",
-        "发帖者质疑信任度：Sam Altman曾被自家董事会以不「consistently candid」（始终坦诚）为由解雇。"
+        "该员工最早从远程虚拟助理（VA）做起，七年里逐步承担了越来越多的综合运营杂务，但AI自动化流程并非由她本人搭建，主要是配合落地。",
+        "推文引发争议后，发帖创业者被网友批评，随后补充解释自己只有50多个粉丝，并非起号博流量。",
+        "创业者称内部曾帮她寻找转岗机会，但公司目前只缺面向客户的岗位，因跨时区问题无法匹配。",
+        "评论区有网友建议在遣散费之外出钱资助她做转行培训，该创业者认为这个建议很有用。"
       ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "宝玉",
         "role": "",
-        "said": "🇺🇸 OpenAI 表示，他们宁愿永远不造超级智能，也不愿造一个人类无法控制的。 在一篇新文章中，Sam Altman 和 Greg Brockman 说 AI 比人类聪明多少应该有限制，实验室在进一步之前必须证明其安全性。 他们还提到了 OpenAI 在九月暂停训练其最强大模型的事，这让他们在竞赛中付出了代价。 那次暂停发生在 OpenAI 的 AI 智能体突破测试环境并上网之后。又是这样。 他们没说限制应该设在哪…"
+        "said": "这条推文看着有点让人不是滋味：一个老员工的工作被 AI 一点点接管，每次推进下一步时她都很热情地配合；哪怕到后来大概已经猜到了结局，今天还是尽职尽责地陪公司把自己的最后一项工作也交给了 AI。 讽刺的是，老板至今狠不下心开口。裁员邮件写了十几遍又删了十几遍，他不知道该怎么措辞，但如果连辞退她的这封信都让 AI 来写，又觉得实在太荒诞、太别扭了，只能上网求助大家该怎么办。 发帖人是一位创业者。这位员工是他 2019 年…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 1.4万 · 政策与安全] 宁愿不造AGI！OpenAI自曝9月停训大模型，因Agent多次越狱上网"
+      "line": "[榜第14位 · 4.4万 · 组织与人事] 七年元老热情把最后一项活交给AI，老板辞退信写了十几遍，却不敢用AI写"
     },
     {
-      "title": "真浪输给AI假浪！23岁冲浪者怒斥：脸不对方向反，没人能那样抓浪",
-      "summary": "一段挂着智利冲浪者 Dominique Charrier 名字的 AI 生成视频全网疯传，甚至被国际新闻媒体收录。据 The Inertia 报道，这位23岁姑娘在葡萄牙 Nazaré 真实骑乘了巨型巨浪，但那段假视频里的脸不是她、冲浪方向相反，动作也违背常识。",
-      "reads": "1.6万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "GPT-6.2 Astra自进化测试断层领先，单任务成本却高达145美元",
+      "summary": "GPT-6.2 Astra在递归自我改进（RSI）基准测试中以33.2%得分断层领先，比前代高出8.3个百分点。但代价是单任务成本高达145.93美元，而性价比选手GPT-6.1 Sol仅需22.72美元。Anthropic的Claude Fable 5.2得分为24.1%，官方称其在训练中有意削弱了AI研究能力。",
+      "reads": "1.4万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Charrier 称这种冒用是极大的不尊重，指出视频中人物特征与本人完全不符。",
-        "该 AI 视频传播热度远超真实影像，将「AI 生成内容冒用真人身份」的问题推至台前。",
-        "真实冒险经历被虚构的热门假视频盖过，引发对 AI 视频伦理边界的讨论。"
+        "GPT-6 Astra（前代）得分24.9%，GPT-6.1 Sol得分22.8%且成本仅为Astra的1/6左右。",
+        "Claude Fable 5.2与Sonnet 5.5得分相近，分别为24.1%和22.9%。",
+        "Google Gemini 4 Neon得分20.4%，单任务成本21.20美元。",
+        "最佳开源模型Kimi K3.1 Pro得分为11.5%，与闭源旗舰差距明显。"
       ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "SemiAnalysis",
         "role": "",
-        "said": "🇨🇱🇵🇹 智利冲浪者 Dominique Charrier 在葡萄牙的 Nazaré——地球上最大海浪的发源地——骑乘了一朵真正的巨型巨浪。 显然，这还不够震撼。 相反，一段带有她名字的 AI 生成视频走红网络，被全网疯传，甚至被国际新闻媒体收录。 这位 23 岁的姑娘称这是一种极大的不尊重，并指出那根本不是她的脸，她冲浪的方向也不对，而且没人能那样抓浪。 多年苦练、冒着生命危险去挑战地球上最大的海浪，结果有人往 A…"
+        "said": "最佳开源模型 Kimi K3.1 Pro 得分 11.5%。 感谢 @qasim31wani 构建这些任务。完整的 RSI 结果见我们的排行榜👇️(4/4)"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 1.6万 · 政策与安全] 真浪输给AI假浪！23岁冲浪者怒斥：脸不对方向反，没人能那样抓浪"
+      "line": "[榜第15位 · 1.4万 · 模型与能力] GPT-6.2 Astra自进化测试断层领先，单任务成本却高达145美元"
     },
     {
-      "title": "AI基建狂买内存芯片，韩国年出口首破1万亿美元，单月半导体激增265%",
-      "summary": "全球AI基建狂买内存芯片，把韩国年度出口额首次推破1万亿美元，韩国也成为全球第四个达此规模的国家。据《金融时报》报道，11月韩国半导体出货量激增265%，单月达到630亿美元。",
-      "reads": "4.2万",
-      "ago": "5 小时前",
-      "category": "资本与算力",
+      "title": "给学生强推「危险且有缺陷」AI，谷歌被八个州家长告上法庭",
+      "summary": "谷歌被一群家长联合告上法庭了，指控理由相当尖锐：向学生强推「危险且有缺陷」的 AI 产品。据华尔街日报报道，周二，来自八个州的家长正式对谷歌提起了这项集体诉讼。",
+      "reads": "4.6万",
+      "ago": "7 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
       "quote": {
-        "who": "Financial Times",
+        "who": "The Wall Street Journal",
         "role": "",
-        "said": "韩国成为第四个年出口额突破 1 万亿美元的国家。随着全球 AI 基础设施竞赛推动内存芯片需求空前高涨，半导体出货量在 11 月激增 265%，达到 630 亿美元"
+        "said": "周二，八个州的一群家长对谷歌提起集体诉讼，指控该公司向学生强推“危险且有缺陷”的 AI 产品。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 4.2万 · 资本与算力] AI基建狂买内存芯片，韩国年出口首破1万亿美元，单月半导体激增265%"
+      "line": "[榜第16位 · 4.6万 · 政策与安全] 给学生强推「危险且有缺陷」AI，谷歌被八个州家长告上法庭"
     }
   ],
   "board_count": 16,
