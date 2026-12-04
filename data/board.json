@@ -3,18 +3,140 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-05 00:54:18 +0800",
+  "fetched_at": "2026-12-05 07:50:13 +0800",
   "today": "12/05",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "临近截止日，英伟达被曝将推迟提交季报！股价跌超7%",
-      "summary": "英伟达（$NVDA）在季度报告（10-Q）提交截止日被曝预计推迟，受此消息影响，其当日股价跌幅已扩大至超过 7%。据 Semafor 报道，这份 10-Q 文件原定于美东时间 12 月 4 日 17:30（北京时间 12 月 5 日 6:30）前提交，目前推迟原因尚不清楚。",
-      "reads": "52万",
-      "ago": "57 分钟前",
+      "title": "Anthropic晒曲线暴露3个未发布模型，11月版甩开Fable 5.2近7分",
+      "summary": "今年多数前沿Claude训练算力不到1e26 FLOPs，但内部最强未发布模型在能力指数上已冲到186.3，把公开旗舰Fable 5.2（179.4）甩在身后。Anthropic首席科学官Jared Kaplan近日公开预训练损失曲线回应OpenAI，业内随后从图表中拆解出3个未发布模型。他同时坦言，行业目前还没有扎实的对齐科学。",
+      "reads": "148万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "2026年OpenAI与Anthropic的预训练损失均出现史上最大幅度下降，业内估算OpenAI从约90%降至77%，Anthropic从约84%降至75…",
+        "按METR估算，OpenAI今年损失下降速度比Anthropic快4到10倍，但实证能力指数（ECI）并未同步加速，Anthropic从每单位损失改进中提取…",
+        "图表解读显示，Anthropic分别来自8月、9月和11月的3个内部模型跨度相当于从Opus 4.6到Claude Mythos的代际飞跃，GPT-6.2（…",
+        "Kaplan将低算力下的高产出归因于算法进步及强化学习（RL）后训练阶段，前OpenAI语音负责人Ananth也指出外部对Claude算力的公开估计普遍偏高"
+      ],
+      "quote": {
+        "who": "Jared Duker Lichtman",
+        "role": "",
+        "said": "非常令人鼓舞"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 1,
+      "line": "[榜第1位 · 148万 · 模型与能力] Anthropic晒曲线暴露3个未发布模型，11月版甩开Fable 5.2近7分"
+    },
+    {
+      "title": "英伟达季度财报延迟交卷，自曝内控存「重大缺陷」，新截止日撞车美联储",
+      "summary": "英伟达确认无法在12月4日美东截止前提交10-Q财报，将在5天标准延期窗口内补交。公司自曝财务报告内部控制存在「重大缺陷」，但强调未导致过往报表出现错误陈述。据 The Kobeissi Letter 等消息，受近期美国国会听证会影响，英伟达正重审披露内容，新截止日12月9日恰逢美联储公布利率决定。",
+      "reads": "16万",
+      "ago": "1 小时前",
       "category": "资本与算力",
       "source": "新智元",
+      "bullets": [
+        "原定10-Q季度财报提交截止时间为美东时间12月4日17:30（北京时间12月5日6:30）。",
+        "英伟达表示，在近期美国国会委员会听证会后，公司正重新评估并审查其披露内容。"
+      ],
+      "quote": {
+        "who": "The Kobeissi Letter",
+        "role": "",
+        "said": "突发：Nvidia, $NVDA, 表示将无法在 12 月 4 日美东时间下午 5:30 的截止日期前提交其 10-Q，但预计将在标准的 5 天延期窗口内提交。 Nvidia 表示，在近期美国国会委员会听证会后，它也在重新评估和审查其披露内容。 该公司指出其财务报告内部控制存在“重大缺陷”，但表示这并未导致其此前发布的财务报表出现任何错误陈述。 Nvidia 的 10-Q 现在预计将在 12 月 9 日前提交。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 16万 · 资本与算力] 英伟达季度财报延迟交卷，自曝内控存「重大缺陷」，新截止日撞车美联储"
+    },
+    {
+      "title": "微软混搭各家模型杀出榜首，Copilot Fusion单任务只要4.13美元",
+      "summary": "GitHub Copilot 靠编排 Anthropic 和 OpenAI 等多模型，以 60 分登顶编程 Agent 榜，单任务 4.13 美元仅为 Claude Code 中 Opus 5.5 的三分之一。Artificial Analysis 公布了 Coding Agent Index v2.1 榜单，微软 CEO 纳德拉转发确认其降本最高 67%。",
+      "reads": "11万",
+      "ago": "39 分钟前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在 Coding Agent Index v2.1 中，GitHub Copilot CLI 里的 Copilot Fusion（max）以 60 分领先…",
+        "单任务成本上，Copilot Fusion 为 4.13 美元，低于 Gemini 4 Neon（xhigh）的 6.86 美元，不到 Devin Fusi…",
+        "Token 消耗方面，Copilot Fusion 平均每个任务消耗 7.7M Token，约为 Claude Code 中 Opus 5.5（max，15…",
+        "在 Terminal-Bench 4.1 上，Copilot Fusion 拿到 71% 领跑，高于 Claude Opus 5.5（max，65%）和 G…"
+      ],
+      "quote": {
+        "who": "🚨 AI News | TestingCatalog",
+        "role": "",
+        "said": "微软 🔥：Github Copilot 凭借 Copilot Fusion 在 Artificial Analysis 编码智能体指数中夺魁。 得分 60，比使用 Gemini 4 Neon 的 Antigravity CLI 高出 1 分，后者混合使用了 OpenAI 和 Anthropic 的模型。 这一公告紧随微软近期开发模型无关解决方案的努力之后。微软在这里处境独特，因为大多数大型科技公司主要依赖自家模型（S…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 11万 · 模型与能力] 微软混搭各家模型杀出榜首，Copilot Fusion单任务只要4.13美元"
+    },
+    {
+      "title": "英伟达10-Q季报延期！董事会正因利益冲突调查黄仁勋",
+      "summary": "英伟达的季度 10-Q 财报踩了刹车，原因直指自家 CEO 黄仁勋。ZeroHedge 连发三条快讯披露，英伟达董事会正就「利益冲突」问题对黄仁勋展开独立调查与质询，公司同时还在审查近期听证会后的相关披露事项。",
+      "reads": "14万",
+      "ago": "1 小时前",
+      "category": "组织与人事",
+      "source": "新智元",
       "bullets": [],
+      "quote": {
+        "who": "zerohedge",
+        "role": "",
+        "said": "*NVIDIA 正在审查近期听证会后的披露事项"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 14万 · 组织与人事] 英伟达10-Q季报延期！董事会正因利益冲突调查黄仁勋"
+    },
+    {
+      "title": "黄仁勋的瓜烧进财报里了！英伟达季报延期，PwC审计结论失效",
+      "summary": "董事会查着查着黄仁勋，把英伟达的季报和审计结论都查「失效」了。英伟达在向SEC提交的文件中承认财务报告内控存在重大缺陷，不仅截至10月25日的10-Q季报无法按期提交，管理层与PwC对2026财年年报内控有效性的结论也不再可靠。不过英伟达表示，此前已发布的财务数据尚未因此出现错报，目前正争取在宽限期内补交季报。",
+      "reads": "8.8万",
+      "ago": "42 分钟前",
+      "category": "组织与人事",
+      "source": "新智元",
+      "bullets": [
+        "董事会自11月8日起聘请外部律师展开独立调查，重点核查黄仁勋与Megaspeed前高管的关系、黄仁勋涉及员工关系的政策违规，以及前执行副总裁Ajay Pur…",
+        "调查同时审查公司是否违反美国出口管制规定，英伟达也在重新评估部分台湾受控产品的发货合规性及近期美国国会听证会后的相关披露。",
+        "文件披露高管未能树立适当表率，且未按《行为准则》与《利益冲突政策》主动申报可能构成利益冲突的关系。",
+        "内部沟通与「Speak Up」举报热线机制失灵，涉及前高管的既有举报结果未按规定上报，制度也未明确高管或财报内控事项的上报门槛。"
+      ],
+      "quote": {
+        "who": "NIK",
+        "role": "",
+        "said": "🚨突发：英伟达在最新 SEC 文件中指出内部控制存在重大缺陷 董事会调查涵盖： • 总裁兼 CEO 黄仁勋与一位前 Megaspeed International 高管的关系 • 黄仁勋与“英伟达员工的关系” • 前 EVP Ajay Puri 与一位前 Super Micro 销售负责人的关系 • 是否存在“违反出口管制规则”的行为 文件指出： • 高级管理层未能确立适当的“高层基调” • 高级管理层未能按公司政策…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 8.8万 · 组织与人事] 黄仁勋的瓜烧进财报里了！英伟达季报延期，PwC审计结论失效"
+    },
+    {
+      "title": "英伟达被曝预计推迟交10-Q季报！盘中跌超7%，AI云概念股全线跳水",
+      "summary": "英伟达（$NVDA）赶在美东时间12月4日下午5:30（北京时间今早6:30）的截止日前，被曝预计推迟提交10-Q季度财报，盘中跌幅随即扩大至7%以上。据Semafor报道，推迟原因尚不清楚。同日AI云概念股全线跳水，《华尔街日报》称OpenAI的Q4营收表现比内部预期低了近20%。",
+      "reads": "121万",
+      "ago": "8 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "同日AI云概念股普遍下挫，Nebius（$NBIS）与CoreWeave均跌11.2%，IREN跌9.1%，TeraWulf跌9.0%，Oracle跌6.9…",
+        "据SemiAnalysis消息，Nebius因其新泽西州数据中心的62台燃气发电机正面临新的集体诉讼。",
+        "SemiAnalysis还指出，Nebius已将微软的容量交付推迟至2027年Q2，其70亿美元ARR目标也推迟至2月。"
+      ],
       "quote": {
         "who": "unusual_whales",
         "role": "",
@@ -24,14 +146,173 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 1,
-      "line": "[榜第1位 · 52万 · 资本与算力] 临近截止日，英伟达被曝将推迟提交季报！股价跌超7%"
+      "rank": 6,
+      "line": "[榜第6位 · 121万 · 资本与算力] 英伟达被曝预计推迟交10-Q季报！盘中跌超7%，AI云概念股全线跳水"
+    },
+    {
+      "title": "子智能体跑一半也能插话！Claude Code桌面版上新，Windows提速35%",
+      "summary": "Claude Code桌面应用刚刚上新多项实用功能：不用建文件夹或关联代码库就能直接开跑，运行中的子智能体也能随时发消息「遥控」纠偏。针对付费套餐的本地会话，新版本还支持代写CLAUDE.md、弹出/goal未达成原因卡片，并把Windows上的worktree创建速度拉高了约35%。",
+      "reads": "16万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "付费套餐用户在本地文件夹会话中，可让Claude代为起草CLAUDE.md，并直接在应用内编辑该文件、memory与settings.json。",
+        "付费套餐本地会话支持设置/goal后查看未达成原因卡片，以及向运行中的子智能体发消息引导；按下Cmd+Shift+J（Windows为Ctrl+Shift+…",
+        "本地会话图片发生变化时，Changes面板可展示前后对比，支持左右滑动切换、叠加淡化及高亮变化像素，且支持将截图和文件直接拖入侧边聊天提问。",
+        "无文件夹会话现已支持直接预览Claude生成的页面、图片和PDF，云端会话也无需关联代码仓库即可启动。"
+      ],
+      "quote": {
+        "who": "ClaudeDevs",
+        "role": "",
+        "said": "本地会话中图片发生变化时，Changes 面板现在会显示前后对比。你可以左右滑动切换、叠加淡化，或者高亮显示变化的像素。 你还可以把截图和文件拖到侧边聊天里直接提问。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 16万 · 产品与生态] 子智能体跑一半也能插话！Claude Code桌面版上新，Windows提速35%"
+    },
+    {
+      "title": "Anthropic联创摊牌：今年多数Claude训练算力压根不到1e26",
+      "summary": "2026年多数Claude模型的预训练算力都不到1e26 FLOPs，不少甚至远低于此。Anthropic联创Sam McCandlish公开直言外界高估了其算力消耗，近期能力跃升主要靠算法优化与AI辅助研发（RSI），而非单纯堆卡。他还主动建议将监管算力门槛从1e26下调至1e25 FLOPs，以防效率提升带来监管盲区。",
+      "reads": "3.4万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "社区按现有 H100 估算，1e26 FLOPs 约对应数千万 GPU 小时与数千万美元训练成本，大致与 GPT-4（约 2e25）或 Llama 3.1…",
+        "Anthropic 认为自身训练效率高于其他前沿实验室，即便下调监管门槛至 1e25 FLOPs 会让自家更多模型受管，仍主张收紧算力红线。",
+        "多名业内人士与投资人指出，单靠「算力规模」划定安全边界已不充分，监管还需直接评估模型能力本身与递归自我改进（RSI）进展。",
+        "训练算力走低并未抑制硬件需求，有投资人提到近一个月 GPU 租赁成本仍再涨 20% 至 30%，Token 降价正解锁更多原本不划算的应用场景。"
+      ],
+      "quote": {
+        "who": "Max For AI",
+        "role": "",
+        "said": "有意思，Anthropic自曝训练算力的使用量了👀 Anthropic联合创始人Sam McCandlish刚刚透露，外界普遍高估了Claude的模型训练算力。 2026年Anthropic发布的大部分Claude模型，包括一些刷新行业能力上限的模型，训练所消耗的算力都低于1e26 FLOPs，甚至有不少远低于这个数字（请注意是大部分）。 他还透露了几个很有意思的信息： - 近期大模型能力的提升，很大一部分来自算法进…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 3.4万 · 资本与算力] Anthropic联创摊牌：今年多数Claude训练算力压根不到1e26"
+    },
+    {
+      "title": "英伟达季报难产了！自曝内控存在「重大缺陷」",
+      "summary": "英伟达突然宣布推迟季度财务报告，给出的理由相当扎眼——内部控制存在「重大缺陷」。这一突发消息由《华尔街日报》率先披露，作为全球市值最高的 AI 芯片巨头，英伟达此举直接牵动投资者对其财务透明度与合规性的神经。",
+      "reads": "3.0万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "The Wall Street Journal",
+        "role": "",
+        "said": "突发：英伟达推迟其季度报告，称其内部控制存在“重大缺陷”"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 3.0万 · 资本与算力] 英伟达季报难产了！自曝内控存在「重大缺陷」"
+    },
+    {
+      "title": "SpaceX敲定513亿美元GPU大单！15%首付先租5年，到期名义价买断",
+      "summary": "SpaceX这波算力杠杆拉满了：高达513亿美元的GPU机架及相关设备，自己只掏15%也就是77亿美元首付，其余436亿美元全走5年融资租赁。据Wall St Engine报道，Apollo旗下管理实体将出资采购这批设备并租给SpaceX数据中心，5年期满后SpaceX还有权以名义价格直接买断。",
+      "reads": "3.5万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "本次敲定的436亿美元融资规模，高于10月最初宣布的400亿美元。",
+        "这份5年期租约的加权平均利率约8.28%，租金按季度支付。"
+      ],
+      "quote": {
+        "who": "Wall St Engine",
+        "role": "",
+        "said": "SPACEX 敲定与 APOLLO 的 GPU 融资协议，规模比最初宣布的更大 由 Apollo 管理的实体将购买价值高达 513 亿美元的 GPU 机架及相关设备，并租赁给 $SPCX 用于其数据中心。 关键财务条款： • 融资额 436 亿美元，高于 10 月宣布的 400 亿美元 • 首付 77 亿美元（15%） • 5 年租赁期 • 加权平均利率约 8.28% • 按季度支付租金 SpaceX 有权在租赁期结…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 3.5万 · 资本与算力] SpaceX敲定513亿美元GPU大单！15%首付先租5年，到期名义价买断"
+    },
+    {
+      "title": "坐拥1300亿美元却像要破产，OpenAI被指2025年实亏209亿",
+      "summary": "刚传出账上有1300亿美元，OpenAI却被指像破产般砍成本、忙融资，连亏损口径也前后打架。《财富》援引消息人士披露了这笔资产负债表余额；评论人士 Ed Zitron 随即质疑，有人对外放风2025年亏80亿美元，但经审计的财务数据显示实际亏损高达209亿美元。",
+      "reads": "4.6万",
+      "ago": "3 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "zerohedge 转发《财富》报道时反问，1300亿美元大概相当于OpenAI 10个月的现金消耗。",
+        "Ed Zitron 推测向多家媒体提供「2025年亏损80亿美元」说法的消息源来自 OpenAI，并直言手握巨额现金却像要破产一样削减成本和融资，「有点不对…"
+      ],
+      "quote": {
+        "who": "Ed Zitron",
+        "role": "",
+        "said": "我猜是 OpenAI 的一个消息源告诉多家媒体，它“2025 年亏损 80 亿美元”，但其经审计的财务数据显示实际亏损 209 亿美元。尽管账上有 1300 亿美元，它却像破产一样在削减成本/融资。这里面有点不对劲。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 4.6万 · 资本与算力] 坐拥1300亿美元却像要破产，OpenAI被指2025年实亏209亿"
+    },
+    {
+      "title": "英伟达10-Q季报悬在半空，CFO急着重审风险披露",
+      "summary": "往常随财报同步放出的详细季报，英伟达这次却可能要迟到了。CFO坦言需要更多时间审查向投资者披露的风险，毕竟自财报发布以来发生了不少事，包括黄仁勋赴国会作证。路透社援引SEC规则指出，若满足特定条件，公司最多可获5天宽限期，但投资者真正揪心的是报告里到底写了什么。",
+      "reads": "2.4万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "英伟达向SEC提交10-Q季度报告的原定截止时间为美东时间12月4日下午5:30（北京时间12月5日6:30）。",
+        "潜在的提交延迟已令部分投资者感到紧张，市场关注这家背负高期望的公司为何需要额外审查时间。"
+      ],
+      "quote": {
+        "who": "Mario Nawfal",
+        "role": "",
+        "said": "🇺🇸 Nvidia 潜在的提交延迟让投资者有些紧张。 该公司通常会在发布财报的同时发布详细的季度财务报告。 但这次，其 CFO 表示 Nvidia 需要更多时间来审查其向投资者披露的风险。 自财报发布以来，发生了很多事情，包括 Jensen Huang 在国会作证。 SEC 实际上有一个迟交流程。如果满足某些条件，公司可以获得额外的 5 天时间来提交季度报告。 所以投资者有理由问为什么 Nvidia 需要更多时间，尤…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 2.4万 · 资本与算力] 英伟达10-Q季报悬在半空，CFO急着重审风险披露"
+    },
+    {
+      "title": "OpenAI被曝IPO前急转弯，不卷用户数改盯「时间折现收入」",
+      "summary": "OpenAI 被曝要在 IPO 前更换考核「北极星」，从用户数量转向「时间折现收入」，要求员工全力增长收入。彭博社披露的这份内部备忘录，背景颇为微妙——此前《华尔街日报》曾报道，其 11 月年化营收约 500 亿美元，落后内部 Q4 预期近 20%。金融账号 zerohedge 直接反讽：这哪是北极星，更像是「南星」。",
+      "reads": "3.8万",
+      "ago": "3 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "zerohedge",
+        "role": "",
+        "said": "*OPENAI 告诉员工在 IPO 前将收入作为“北极星” 更像是南星"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 3.8万 · 资本与算力] OpenAI被曝IPO前急转弯，不卷用户数改盯「时间折现收入」"
     },
     {
       "title": "7000亿订单绑定全行业，OpenAI被曝营收卡在500亿",
       "summary": "GPT-6.2 表现平平加上 Token 价格暴跌，OpenAI 被曝 11 月年化营收停在约 500 亿美元，比自家 Q4 目标低近 20%。Zero Hedge 报道指出，身为 Oracle 和 Nvidia 等厂商的「锚定租户」，它那 7000 亿美元承诺订单正成为全行业焦虑源。市场随即剧烈反应，SoftBank 股价单日先涨 15% 后暴跌 10%。",
-      "reads": "31万",
-      "ago": "3 小时前",
+      "reads": "34万",
+      "ago": "10 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -47,324 +328,57 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 31万 · 资本与算力] 7000亿订单绑定全行业，OpenAI被曝营收卡在500亿"
-    },
-    {
-      "title": "500亿美元营收原地踏步！OpenAI被曝差内部预期近20%",
-      "summary": "两个月过去，OpenAI约500亿美元的年化营收几乎原地踏步，比内部Q4预期低了近20%。据《华尔街日报》引述知情人士消息，Q3末以来销售增长乏力，主因最新模型GPT-6.2发布表现平平；顶着本十年末约7500亿美元的算力承诺，OpenAI近期还缩减了估值1.25万亿美元的最新一轮融资规模。",
-      "reads": "7.0万",
-      "ago": "3 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "OpenAI发言人回应称，公司仍处于实现这项技术经济潜力的「非常早期阶段」。",
-        "OpenAI披露，截至第三季度末其资产负债表规模超过1300亿美元。",
-        "ChatGPT广告业务近期已达到30亿美元的年化营收。"
-      ],
-      "quote": {
-        "who": "Evan",
-        "role": "",
-        "said": "据 WSJ 报道，OpenAI 似乎未能达到其自身的第四季度营收目标 截至 11 月底，其年化营收约为 500 亿美元，与两个月前大致持平。这比其内部对该季度的预期低了将近 20%"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 7.0万 · 资本与算力] 500亿美元营收原地踏步！OpenAI被曝差内部预期近20%"
-    },
-    {
-      "title": "OpenAI Dots解锁本地电脑，手机远程操控Bash和文件",
-      "summary": "OpenAI Dots 默认用云端浏览器，但实测可连接任意本地电脑，直接访问已登录会话、Bash shell 和本地文件。这让它变成能远程操控电脑的 AI Agent，手机也能发号施令。",
-      "reads": "1.7万",
-      "ago": "40 分钟前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "连接只需运行 ChatGPT 桌面应用和装有扩展的 Chrome，无需额外特殊权限",
-        "电脑唤醒后，Dots 与本地环境的连接会自动恢复",
-        "OpenAI 已将云端电脑限制为仅浏览器访问，本地连接体验因此更优",
-        "实测者称 Dots 和 Codex 从未搞坏电脑，反而常帮忙修复问题"
-      ],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "@MichalCilek @OpenAI 这个云端电脑基本没啥用，因为 OpenAI 把它限制成只能浏览器访问了。 一开始它还是个完整的云端电脑，现在不是了。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 1.7万 · 产品与生态] OpenAI Dots解锁本地电脑，手机远程操控Bash和文件"
-    },
-    {
-      "title": "OpenAI被曝Q4营收低于预期近20%，AI云概念股集体暴跌！",
-      "summary": "AI云概念股集体大跌，Nebius与CoreWeave双双跌超11%，甲骨文和英伟达也未能幸免。《华尔街日报》报道OpenAI Q4营收追踪数据比内部预期低近20%，同时Semafor称英伟达预计推迟提交10-Q财报，SemiAnalysis也曝出Nebius面临集体诉讼且交付延期，三重利空砸懵算力板块。",
-      "reads": "2.0万",
-      "ago": "1 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "AI云板块普遍下挫，Nebius（NBIS）与CoreWeave均跌11.2%，IREN跌9.1%，TeraWulf跌9.0%，甲骨文跌6.9%。",
-        "《华尔街日报》报道称，OpenAI第四季度营收表现目前比其内部预期低将近20%。",
-        "据SemiAnalysis消息，Nebius因新泽西数据中心的62台燃气发电机面临新的集体诉讼。",
-        "SemiAnalysis同时披露，Nebius已将向微软交付容量的时间推迟至2027年第二季度，其70亿美元ARR目标也推迟至2月。"
-      ],
-      "quote": {
-        "who": "Wall St Engine",
-        "role": "",
-        "said": "AI 云概念股正在暴跌 NEBIUS $NBIS -11.2% COREWEAVE -11.2% IREN -9.1% TERAWULF -9.0% ORACLE -6.9% 《华尔街日报》报道，OpenAI 的 Q4 营收表现比其内部预期低了将近 20% 据 SemiAnalysis 消息，NEBIUS 还因其新泽西数据中心 62 台燃气发电机面临新的集体诉讼，并将微软的容量交付推迟至 2027 年 Q2，其 70…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 2.0万 · 资本与算力] OpenAI被曝Q4营收低于预期近20%，AI云概念股集体暴跌！"
-    },
-    {
-      "title": "Anthropic公测Terraform provider，智能体、密钥和部署全能写进代码",
-      "summary": "以后配置 Claude Managed Agents、工作区和成员，直接写进代码跟其他基础设施一起做版本控制就行，改之前还能用 terraform plan 预览审查每次修改。Anthropic 官方开发者账号 ClaudeDevs 宣布其 Terraform provider 现已进入公测，将 anthropics/anthropic 设为 provider 即可试用。",
-      "reads": "82万",
-      "ago": "13 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "在 Claude Managed Agents 方面，该 provider 可管理环境（environments）和密钥库（vaults）",
-        "智能体的技能（skills）、记忆存储（memory stores）以及部署（deployments）同样支持通过该 provider 管理",
-        "在 Admin API 方面，支持管理服务账户（service accounts）和工作负载身份联合（Workload Identity Federatio…",
-        "支持通过代码管理客户管理加密密钥（customer-managed encryption keys）"
-      ],
-      "quote": {
-        "who": "Wes Roth",
-        "role": "",
-        "said": "Anthropic 发布了其 Terraform 提供程序的公开测试版。 将 anthropics/anthropic 设置为提供程序，以便在代码中定义 Claude Managed Agents、工作区和成员。 在应用更改之前，运行 terraform plan 预览更改。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 82万 · 产品与生态] Anthropic公测Terraform provider，智能体、密钥和部署全能写进代码"
-    },
-    {
-      "title": "特朗普警告参议院：弄走黄仁勋，一块芯片都拿不到",
-      "summary": "「你把他弄走，你就一块芯片都拿不到。」面对参议员对英伟达CEO黄仁勋的审查，特朗普公开敦促调查人员查明事实后让其重返公司掌舵，并暗示若失去这位长期掌门人，英伟达将陷入大麻烦甚至变得一文不值。相关表态由 Mario Nawfal 账号转述。",
-      "reads": "2.5万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Mario Nawfal",
-        "role": "",
-        "said": "🚨🇺🇸 特朗普称如果没有黄仁勋，Nvidia 可能面临大麻烦 随着参议员们审视这家芯片制造商的 CEO，特朗普敦促调查人员查明事实，然后让黄仁勋回归管理公司。 “你把他弄走，你就一块芯片都拿不到。” 特朗普甚至更进一步，暗示如果没有这位长期领导者，Nvidia 将变得一文不值…… 撰稿人：Samuel"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 2.5万 · 政策与安全] 特朗普警告参议院：弄走黄仁勋，一块芯片都拿不到"
-    },
-    {
-      "title": "10万美元直接变100万，OpenAI砸重金办ChatGPT插件黑客松",
-      "summary": "10万美元奖金才挂出不到7小时，直接被拉到了100万美元。OpenAI开发者官方号原定12月10日在旧金山办「Built for ChatGPT」黑客松，邀开发者做插件或插件扩展、争夺10万API额度；负责Codex和ChatGPT的Tibo随后转帖一句话改口：「改成100万美元，到时候见。」",
-      "reads": "39万",
-      "ago": "10 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "OpenAI插件团队还将联合Cerebral Valley举办专场构建会话，目前开放名额申请。",
-        "原公告中的10万美元奖池以OpenAI API额度发放，Tibo随后转帖原公告宣布将总额加码至100万美元。"
-      ],
-      "quote": {
-        "who": "Tibo",
-        "role": "",
-        "said": "实际上，改成 100 万美元。到时候见。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 39万 · 产品与生态] 10万美元直接变100万，OpenAI砸重金办ChatGPT插件黑客松"
-    },
-    {
-      "title": "六大AI巨头白金汉宫同框！英王牵头，将发「人类尊严」原则",
-      "summary": "当地时间12月4日，英国国王查尔斯三世在白金汉宫举办招待会，召集Google DeepMind、Nvidia、OpenAI、Anthropic、Microsoft和Amazon六大巨头高管，将共同发布一套AI原则。据Bloomberg报道，这套由各方联合制定的原则旨在确保AI未来的开发和部署最能服务于人类尊严并造福社会。",
-      "reads": "3.0万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Wall St Engine",
-        "role": "",
-        "said": "英国国王查尔斯三世今天在白金汉宫接待了来自以下公司的 AI 高管： Google DeepMind Nvidia OpenAI Anthropic Microsoft Amazon 他们将发布一套共同制定的 AI 原则，旨在“确保人工智能的未来发展和部署最能维护人类尊严并造福社会”。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 3.0万 · 政策与安全] 六大AI巨头白金汉宫同框！英王牵头，将发「人类尊严」原则"
-    },
-    {
-      "title": "500亿美元年化营收卡壳两个月，OpenAI年底冲刺比预期低近20%",
-      "summary": "年底冲刺的关键时刻，OpenAI 的营收却在 500 亿美元年化规模上原地踏步了整整两个月。据《华尔街日报》援引知情人士消息，该公司 11 月的年化营收指标与两个月前基本持平，比季度展望低了近 20%。更让市场犯嘀咕的是，最新发布的 GPT-6.2 表现平平，并没能把业务增速拉起来。",
-      "reads": "40万",
-      "ago": "12 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "自第三季度末以来 OpenAI 销售额增长持续乏力，年底冲刺阶段的营收表现落后于内部设定目标。",
-        "媒体分析认为，GPT-6.2 未能有效拉动业务加速，已引发市场对 OpenAI 商业化增速的普遍担忧。"
-      ],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "谁能预料到 OpenAI 会陷入这种崩溃局面？"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 40万 · 资本与算力] 500亿美元年化营收卡壳两个月，OpenAI年底冲刺比预期低近20%"
-    },
-    {
-      "title": "OpenAI营收目标没达标，美股期货和科技股周五盘前集体跳水",
-      "summary": "OpenAI未能达到营收目标的消息，直接让周五盘前的美股期货和大型科技公司股价集体下跌。彭博社指出，这一消息引发了市场对AI交易前景的担忧。",
-      "reads": "1.1万",
-      "ago": "1 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "消息在周五开盘前发酵，直接拖累美股期货及大型科技公司股价下跌。",
-        "彭博社分析认为，OpenAI营收未达标的消息是引发市场担忧AI交易前景的直接导火索。"
-      ],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "周五开盘前，美股期货和大型科技公司下跌，因为 OpenAI 未能达到营收目标的消息引发了人们对 AI 交易的担忧"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 1.1万 · 资本与算力] OpenAI营收目标没达标，美股期货和科技股周五盘前集体跳水"
-    },
-    {
-      "title": "GitHub超40%PR已是AI初稿，上线前COO却只盯这一件事",
-      "summary": "GitHub 上超过 40% 的 PR 现在都由 AI 智能体先写初稿，而今年 3 月这个比例还只有 17%。即便推进这么快，GitHub COO 在代码上线前依然亲自把关一件事：让智能体先复现 Bug，再用产品本身验证修复确实有效，他把这套流程比作飞行员的起飞前检查清单。",
-      "reads": "3.4万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "0xMarioNawfal",
-        "role": "",
-        "said": "现在 GitHub 上超过 40% 的 pull request 是以 AI 智能体的初稿开始的。三月份这个比例还是 17%。 GitHub 的 COO 表示，在发布 AI 代码之前，他还是会亲自检查一件事。他让智能体先复现 bug，然后用产品验证修复是否有效。 他把这比作飞行员的起飞前检查清单。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 3.4万 · 产品与生态] GitHub超40%PR已是AI初稿，上线前COO却只盯这一件事"
-    },
-    {
-      "title": "投进去的钱还能回本吗？一份OpenAI报告又把股市带跌了",
-      "summary": "市场对AI投资能否回本的担忧再度抬头，一份OpenAI相关报告直接拖累股市下挫。彭博社已关注到这波下跌，并在其Bloomberg Surveillance节目中开播拆解市场影响。",
-      "reads": "2.6万",
-      "ago": "4 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "OpenAI 报告重燃回报担忧，股市下挫。在 Bloomberg Surveillance 获取市场洞察。@tomkeene @ptsweeney @AlexisTVNews 正在 YouTube 直播"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 2.6万 · 资本与算力] 投进去的钱还能回本吗？一份OpenAI报告又把股市带跌了"
-    },
-    {
-      "title": "80%自信却只猜对54%，连真实照片都和AI图分不清了",
-      "summary": "人类辨别2025年后AI生成图的准确率已跌至54%，几乎跟抛硬币没区别，但受试者全程平均确信度高达80%。Epoch AI对761名美国人的新测试发现，AI画图每隔几个月就迭代一次，人眼已经彻底跟不上了。",
-      "reads": "2.6万",
-      "ago": "4 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "双向误判同样严重，受试者正确识别真实照片的概率也只有54%。",
-        "对比2022至2023年，当时人们识破早期Midjourney图像的准确率约为71%。"
-      ],
-      "quote": {
-        "who": "Mario Nawfal",
-        "role": "",
-        "said": "🇺🇸 我们真的已经分不清真假了。 Epoch AI 的一项新研究让 761 名美国人辨认 AI 生成的图片。 对于 2025 年以后发布的模型，他们的准确率只有 54%，跟抛硬币差不多。 而在 2022 和 2023 年，大家能认出约 71% 的早期 Midjourney 图片。 反过来也一样。人们只有 54% 的概率能正确识别出真实照片。 而且他们全程都很有信心，平均确信度高达 80%。 AI 图片每隔几个月就进步…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 2.6万 · 政策与安全] 80%自信却只猜对54%，连真实照片都和AI图分不清了"
+      "line": "[榜第14位 · 34万 · 资本与算力] 7000亿订单绑定全行业，OpenAI被曝营收卡在500亿"
     },
     {
-      "title": "一行代码不用写，免费开源OhMyGame把做游戏到试玩全包了",
-      "summary": "现在不用写一行代码，就能直接做出一款完整的浏览器游戏。免费开源应用 OhMyGame 把游戏开发变成了一句话的事：你只管描述想法，AI 智能体自动包办设计文档、美术生成、写代码和试玩验证，最后发布出任何人都能打开的链接。0xMarioNawfal 发帖介绍，该工具支持 Windows 和 Mac，需用户自带 API Key。",
-      "reads": "5.3万",
-      "ago": "6 小时前",
-      "category": "产品与生态",
+      "title": "台积电没晶圆可分了，魏哲家当众点名ASML：记住他的脸，找他们要",
+      "summary": "台积电没多余晶圆可分了，CEO魏哲家在亚利桑那工厂仪式上当众指向ASML和应用材料高管，直言设备交付短缺才导致产能受限，让客户「记住他的脸，别再逼台积电」。话音刚落，同场的AMD CEO苏姿丰和博通CEO Hock Tan依然轮番喊着要更多晶圆，而苹果CEO库克透露该厂今年就将为苹果生产超1亿颗尖端芯片。",
+      "reads": "5.2万",
+      "ago": "4 小时前",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "魏哲家在演讲前专门请来所有设备供应商，点名ASML的Christophe、不敢举手的应用材料Prabu以及Tim Archer，调侃「世上没有免费的午餐」。",
+        "苹果是台积电亚利桑那工厂的首位及最大客户，库克称该厂以惊人速度扩张，正将近10年前美国本土制造先进半导体的设想变为现实。",
+        "苏姿丰透露AMD已出货数百万颗在亚利桑那制造的最高端EPYC服务器处理器，称该厂的良率和质量「绝对是一流的」。",
+        "尽管魏哲家刚表示没有晶圆，苏姿丰仍称不索要更多晶圆就无法离开舞台，并承诺全力填满Phase 5新厂产能以助力美国在超级智能领域保持领先。"
+      ],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "Fireside Alpha",
         "role": "",
-        "said": "现在你不用写一行代码就能做出一款完整的浏览器游戏。 OhMyGame 是一款免费开源应用。描述你的游戏，AI 智能体会写设计文档、生成美术、编写代码、试玩验证，然后发布到一个任何人都能打开的链接。 自带 API Key。支持 Windows 和 Mac。"
+        "said": "$AVGO - HOCK TAN：台积电亚利桑那工厂是“赢得超级智能竞赛所需” 博通 CEO Hock Tan 表示，“这里正在建设的新晶圆厂”将支持由“越来越多硅芯片驱动”的前沿模型。 Tan 称博通还需要“更先进、更复杂的芯片”来运行这些模型，使其“更快、更高效，而且更便宜”，这些芯片基于台积电的基础设施，他称之为“我们赢得这场通往超级智能竞赛所需的东西”。 Tan 描述博通是台积电 30 年的客户。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 5.3万 · 产品与生态] 一行代码不用写，免费开源OhMyGame把做游戏到试玩全包了"
+      "line": "[榜第15位 · 5.2万 · 资本与算力] 台积电没晶圆可分了，魏哲家当众点名ASML：记住他的脸，找他们要"
     },
     {
-      "title": "开源大佬的免费午餐！Anthropic送6个月Claude Ultra，门槛曝光",
-      "summary": "Anthropic宣布为符合条件的开源维护者提供6个月免费的Claude Ultra订阅。只要你的包有500+依赖仓库或20万+月下载量，或者过去一年合并了100+ PR，就能白嫖顶配AI。",
-      "reads": "7372",
-      "ago": "54 分钟前",
+      "title": "AI音乐抢钱？YouTube切断订阅版税，人类艺术家赢了",
+      "summary": "YouTube宣布切断AI制作音乐的订阅版税，理由是「低努力音乐」泛滥，正在从人类艺术家手中抢走收入。这一政策转折旨在保护人类创作者的经济利益，标志着平台在AI生成内容收益分配上的重大调整。",
+      "reads": "1.2万",
+      "ago": "1 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "资格门槛包括：维护拥有500+依赖仓库或200K+月下载量的包",
-        "CPython、Rust、Kubernetes、Linux内核等项目的核心贡献者直接符合",
-        "过去一年向他人仓库合并100+ PR，或拥有20+外部贡献者的仓库也可申请",
-        "具体资格细则需以官方链接为准"
+        "YouTube官方称目睹了「低努力音乐」的泛滥，认为这些内容正在从人类艺术家手中抢走钱",
+        "此举是YouTube在AI生成内容版权与收益分配政策上的重大转折",
+        "政策核心是保护人类创作者的经济利益，切断AI音乐的订阅版税来源"
       ],
       "quote": {
-        "who": "0xMarioNawfal",
+        "who": "Financial Times",
         "role": "",
-        "said": "如果你符合以下任一条件，CLAUDE 正在免费赠送 6 个月的 CLAUDE ULTRA： > 维护者，其包有 500+ 依赖仓库或 200K+ 月下载量 > CPython、Rust、Kubernetes 和 Linux 内核等项目的核心贡献者 > 过去一年向他人仓库合并了 100+ PR 的人 > 拥有 20+ 外部贡献者的仓库 如果你发布开源项目，请保存此帖。 完整资格："
+        "said": "YouTube 将停止为 AI 生成的音乐支付订阅版税"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 7372 · 产品与生态] 开源大佬的免费午餐！Anthropic送6个月Claude Ultra，门槛曝光"
+      "line": "[榜第16位 · 1.2万 · 产品与生态] AI音乐抢钱？YouTube切断订阅版税，人类艺术家赢了"
     }
   ],
   "board_count": 16,
