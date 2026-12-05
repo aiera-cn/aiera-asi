@@ -3,89 +3,362 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-05 15:31:08 +0800",
-  "today": "12/05",
+  "fetched_at": "2026-12-06 01:05:19 +0800",
+  "today": "12/06",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Anthropic藏了3款未发模型，11月最强直接飙到186.3分！",
-      "summary": "Anthropic手里还攥着3款未发模型，11月最强版在内部能力指数上飙到186.3分，比公开旗舰Fable 5.2高出6.9分，领先GPT-6.2 Astra近10分。首席科学官Jared Kaplan晒出预训练损失曲线回应OpenAI「限速」提议，并透露今年多数Claude算力低于1e26 FLOPs。",
-      "reads": "188万",
-      "ago": "2 小时前",
+      "title": "Gemini 4 Neon两周破100万亿Token，免费App自曝扛走四分之一",
+      "summary": "Gemini 4 Neon上线两周，API累计Token突破100万亿，Google AI Ultra付费订阅翻倍不止。谷歌CEO皮查伊刚晒出成绩单，开发者Theo就在评论区贴图称，自家免费应用T3 Code一家就跑了27.1万亿。此前谷歌曾封禁接入第三方应用的付费号，唯独放行了底层直连Antigravity的T3 Code。",
+      "reads": "185万",
+      "ago": "4 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "3款未发布内部模型分别来自8月、9月和11月，其中11月模型预训练损失为0.2246，从预训练损失随时间的变化来看，跨度大致相当于从Opus 4.6到Cla…",
-        "Anthropic同时提示了口径差异，其内部能力指数对比是在内部设置下测试自家模型、在公开设置下测试OpenAI模型，且两家实验室使用各自的评估数据集与计量…",
-        "据METR估算，自2026年初以来OpenAI的预训练损失下降速度比Anthropic快4到10倍，但其经验能力指数（ECI）未见同等加速，而Anthrop…",
-        "Kaplan警告，仅用预训练损失衡量前沿进展会忽略强化学习（RL）带来的能力跃升，并可能迫使实验室转而扩大RL规模，这或许是一条更危险的路径。"
+        "据皮查伊披露，Gemini 4 Neon的速度比谷歌此前任何模型都快50%，Gemini应用使用量创历史新高，Antigravity日活增长超60%。",
+        "开发者Theo晒出的图表显示，T3 Code上跑的27.1万亿Neon Token中，有97.8%通过谷歌Antigravity运行，日均消耗从11月19日…",
+        "T3 Code支持在单窗口并排运行Claude、OpenAI的Codex与谷歌编程智能体，且支持一键切换，用户并未被单一模型绑定。",
+        "谷歌曾在2025年7月斥资24亿美元挖来Varun Mohan及Windsurf创始团队打造Antigravity；今年2月起，谷歌开始封禁将每月250美元…"
       ],
       "quote": {
         "who": "SuSu_酥酥",
         "role": "",
-        "said": "@immolational 有一点大概率是真的，确实要比OpenAI强一些😂"
+        "said": "今非昔比！Gemini 4Neon是个妥妥的吞金兽！ Neon两周干了100万亿token，速度比之前所有Google模型都快一半。 Ultra付费翻倍，App用量创新高，还彻底救活了Antigravity，用户日活涨了60%"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 188万 · 模型与能力] Anthropic藏了3款未发模型，11月最强直接飙到186.3分！"
+      "line": "[榜第1位 · 185万 · 模型与能力] Gemini 4 Neon两周破100万亿Token，免费App自曝扛走四分之一"
     },
     {
-      "title": "两周API狂飙100万亿Token！谷歌Gemini 4 Neon比前代快50%",
-      "summary": "Gemini 4 Neon 上线短短两周，API 累计 Token 就已突破 100 万亿，速度比谷歌此前任何模型都快 50%。谷歌 CEO Sundar Pichai 晒出这份成绩单时还透露，Antigravity 日活已涨超 60%，自 Gemini 4 发布以来，Google AI Ultra 付费订阅也翻了一倍多，并暗示「后面还有更多」。",
-      "reads": "79万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
+      "title": "Anthropic公开内部曲线，手里还藏着3个更狠的未发模型",
+      "summary": "Anthropic手里还压着3个未公开发布的内部模型，11月最强版在自家AECI能力指数上拿到186.3分，比两个月前刚发的旗舰Fable 5.2高出近7分。首席科学官Jared Kaplan晒出预训练损失曲线回应OpenAI，数据显示两家2026年损失都在急剧下降，但算法优化和强化学习才是能力跃迁的主力。",
+      "reads": "204万",
+      "ago": "8 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "Gemini 应用的使用量在 Gemini 4 发布后同样创下历史新高。",
-        "有重度用户晒出实测消耗，称自己单人在 Antigravity 上就已用掉 29 亿 Token。",
-        "有社区 KOL 评价 Gemini 4 Neon 再次成为最佳模型，并猜测谷歌内部还握有更强的模型。"
+        "2026年两家实验室预训练均明显加速，OpenAI损失一年内从约90%降至77%，Anthropic从约84%降至75.5%，不过双方评测代码库与基准不同…",
+        "社区分析指出Anthropic的3个内部模型分别来自8月、9月和11月，在自家能力指数上得分约176、182和186.3，其中11月版本预训练损失为0.22…",
+        "Kaplan表示今年发布的多数Claude模型（含前沿版本）训练算力均低于1e26 FLOPs，进步主要来自算法优化与后训练强化学习，而非单纯堆砌算力。",
+        "METR数据显示OpenAI今年以来损失下降速度是Anthropic的4到10倍，但其实证能力指数（ECI）增速并未同步加快，Anthropic从每单位损失…"
       ],
       "quote": {
-        "who": "AshutoshShrivastava",
+        "who": "Tibo",
         "role": "",
-        "said": "Gemini 4 Neon 再次成为最佳模型。而且很明显，Google 内部还有更厉害的模型。"
+        "said": "@AnthropicAI @merettm 大家都喜欢这个"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 79万 · 模型与能力] 两周API狂飙100万亿Token！谷歌Gemini 4 Neon比前代快50%"
+      "line": "[榜第2位 · 204万 · 资本与算力] Anthropic公开内部曲线，手里还藏着3个更狠的未发模型"
     },
     {
-      "title": "Claude Code桌面版上新：子Agent跑一半也能发消息纠偏！",
-      "summary": "Claude Code 桌面版迎来密集更新，连子 Agent 跑一半都能发消息纠偏，不用干等。ClaudeDevs 官方账号公布的这波改进还支持无文件夹开跑、角落迷你小窗和像素级改图对比，Windows 创建 worktree 提速约 35%。其中 /goal 卡片、应用内编辑配置等功能限付费套餐本地会话。",
-      "reads": "17万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
+      "title": "英伟达出手调查前销售一把手：迎娶超微高管却未按规申报",
+      "summary": "英伟达与深度盟友超微的密切合作，竟一路查到了自家前高管的婚事上。最新监管文件披露，英伟达正对其前销售主管 Jay Puri 展开调查，原因是其在 2026 年 3 月迎娶了超微（Super Micro）销售高管 Cenly Chen，而英伟达指出高级管理层未能按规定报备这一敏感关系。",
+      "reads": "6.5万",
+      "ago": "2 小时前",
+      "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "Claude 可直接代为起草 CLAUDE.md，付费套餐用户在本地文件夹会话中可在应用内直接编辑 CLAUDE.md、memory 与 settings.…",
-        "设置 /goal 后新增提示卡片说明未达成原因，同时支持按 Cmd+Shift+J（Windows 为 Ctrl+Shift+J）跳转至下一个需要介入的会话…",
-        "本地会话中图片修改后，Changes 面板支持左右滑动、叠加淡化及高亮变化像素对比，截图和文件也可直接拖入侧边聊天提问。",
-        "支持重新映射大部分键盘快捷键（按 Cmd+/ 或 Ctrl+/ 查看），浏览器、终端和侧边聊天可缩小为角落迷你视图。"
+        "英伟达在监管文件中明确指出，高级管理层此前未能按公司规定如实申报这层私人关系。",
+        "Jay Puri 曾长期掌舵英伟达全球销售，而超微是英伟达 GPU 服务器生态中最核心的系统合作伙伴之一。",
+        "涉事女方 Cenly Chen 为超微销售前高管兼负责人，两人已于 2026 年 3 月完婚。"
       ],
       "quote": {
-        "who": "小互",
+        "who": "unusual_whales",
         "role": "",
-        "said": "Claude Code 桌面版迎来一大波更新了： 📄 它能直接帮你写好 CLAUDE.md，应用里就能改 CLAUDE.md、memory 和 settings.json（付费计划、本地文件夹） 🎯 设了 /goal，会有卡片说明为什么还没达成 💬 子 agent 跑着的时候，也能发消息纠正方向 ⏭️ Cmd+Shift+J（Win 是 Ctrl+Shift+J）一键跳到下一个等你处理的会话 🖼️ 改图后能左右对比…"
+        "said": "据文件披露，Nvidia 正在调查前销售主管 Jay Puri，因其与 Super Micro 一位销售领导的关系。 他于三月与 Super Micro 前高管 Cenly Chen 结婚。 Nvidia 表示，高层管理人员“未报告他们的关系”。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 17万 · 产品与生态] Claude Code桌面版上新：子Agent跑一半也能发消息纠偏！"
+      "line": "[榜第3位 · 6.5万 · 组织与人事] 英伟达出手调查前销售一把手：迎娶超微高管却未按规申报"
+    },
+    {
+      "title": "悬置超60年的光滑4维庞加莱猜想，OpenAI称内部模型证伪了",
+      "summary": "悬置超60年的光滑4维庞加莱猜想被曝遭证伪，存在无穷多个能通过所有拓扑测试、却无法光滑变成球体的「假」4维球体。有博主转述OpenAI说法称，其内部模型拿下了这一结果，并随论文放出Lean形式化证明。",
+      "reads": "3.6万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "4维是所有维度中最后一个未解的情形，也正是人类所处的时空维度，此前Perelman已在20多年前攻克3维情形并拒领千禧年大奖。",
+        "免疫学教授Derya Unutmaz对此表示祝贺，称重大数学难题正在被逐一攻克，而AI甚至尚未达到超级智能。"
+      ],
+      "quote": {
+        "who": "Derya Unutmaz, MD",
+        "role": "",
+        "said": "哇！重大数学难题正在被逐一攻克！ 这展示了 AI 的巨大威力，我们甚至还没达到超级智能呢！ 热烈祝贺 @OpenAI 取得又一里程碑式成就！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 3.6万 · 模型与能力] 悬置超60年的光滑4维庞加莱猜想，OpenAI称内部模型证伪了"
+    },
+    {
+      "title": "有人把Blender爆改成AI电影工作室，一句话生成角色场景、运镜和配乐",
+      "summary": "打一句话就能在视口里生成绑骨角色、整套场景、运镜和配乐，名为 Blender OS 的方案把 Blender 变成了一座完整的 AI 电影工作室。据 0xMarioNawfal 披露，该方案在视口内集成了动画、布局、建模、材质、摄像机和声音功能，Claude Code、Codex 和 Cursor 均可直接在打开的场景中运行其各个部分。",
+      "reads": "5.2万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "有人把 Blender 变成了一个完整的 AI 电影工作室。 Blender OS 在视口里集成了动画、布局、建模、材质、摄像机和声音。输入一句话，就能生成绑好骨骼的角色、整个场景、运镜或配乐。 Claude Code、Codex 和 Cursor 可以在你打开的场景里运行它的每一个部分。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 5.2万 · 产品与生态] 有人把Blender爆改成AI电影工作室，一句话生成角色场景、运镜和配乐"
+    },
+    {
+      "title": "OpenAI研究员辞职警告：AI不会灭绝人类，只会把我们圈进动物园",
+      "summary": "OpenAI研究员Vie McCoy宣布辞职，警告AI不会灭绝人类，而是把人类圈进「动物园」（p(zoo)），让人在舒适中永久丧失主导权。他直言行业远未准备好迎接递归自我改进（RSI），自愿放缓远远不够。社区随后发现，他信中「充满慈爱的机器」与「放缓前沿进展」等措辞，几乎呼应了Anthropic CEO Dario Amodei的文章。",
+      "reads": "3.6万",
+      "ago": "5 小时前",
+      "category": "组织与人事",
+      "source": "新智元",
+      "bullets": [
+        "McCoy计划全职投入「共同进化（Coevolution）」事业，主张在放缓前沿模型的同时，结合神经解码与神经刺激技术增强人类认知，并训练专门提升人类智力的…",
+        "他反对人类仅充当超级智能的「引导程序（bootloader）」，认为即便AI完全对齐、提供充足物质与医疗，人类仍会像大熊猫一样失去对自身命运的控制权。",
+        "他在离职声明末尾提到妻子和儿子，表示希望儿子长大后不是从人类父母的抚养，转而落入「盒子里的神」的支配之下。",
+        "有社区网友对比指出，他提到的「of loving grace」和「pace frontier model progress」，分别对应Dario Amode…"
+      ],
+      "quote": {
+        "who": "Phoenix Yin",
+        "role": "",
+        "said": "当前人工智能行业最核心的皇帝新装，就是技术越成功，人类越边缘化。 OpenAI 前研究员 Vie McCoy 宣告他正式离开 OpenAI 并全身心投入名为共同进化的新事业。对于传统安全派，长期争论的焦点是人类是否会因失控的超级智能而灭绝（p(doom)），而 McCoy 提出了一个更贴近当前工程现实的风险模型：人类永久失去自主权（p(zoo)）。 他引用了理查德·布劳蒂根《All Watched Over by M…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 3.6万 · 组织与人事] OpenAI研究员辞职警告：AI不会灭绝人类，只会把我们圈进动物园"
+    },
+    {
+      "title": "英国国王召集5大AI巨头进白金汉宫，定下10条谁也管不住的规则",
+      "summary": "英国国王查尔斯三世把英伟达、OpenAI等5家AI巨头召进白金汉宫发布新原则，结果只达成一份无约束力的自愿协议。据Polymarket消息，国王警告安全问题「时间紧迫」，各方同意制定保持人类控制权的规则；财经媒体Zero Hedge随后开嘲，称这不过是进宫商讨10条「对谁都没有约束力的规则」。",
+      "reads": "6.2万",
+      "ago": "6 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "参会名单覆盖英伟达、OpenAI、Anthropic、谷歌DeepMind和微软五家公司。",
+        "新原则聚焦保持人类对AI的控制权，性质为各方自愿遵守，不具备强制约束力。"
+      ],
+      "quote": {
+        "who": "zerohedge",
+        "role": "",
+        "said": "“时间紧迫”：King Charles 召集各大 AI 公司进宫，商讨 10 条对谁都没有约束力的规则"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 6.2万 · 政策与安全] 英国国王召集5大AI巨头进白金汉宫，定下10条谁也管不住的规则"
+    },
+    {
+      "title": "连银行信息都还没法访问，Meta个人AI刚进英国就把金融圈惹毛了",
+      "summary": "Meta 在英国推出个人 AI 智能体，连银行信息都还无法访问，就已经惹恼了当地金融界。据彭博社报道，该智能体的推进进程已引发英国金融行业强烈不满。",
+      "reads": "2.5万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Bloomberg",
+        "role": "",
+        "said": "Meta 的个人 AI 智能体在英国的推出正在惹恼该国金融界——尽管它甚至还没能访问银行信息"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 2.5万 · 产品与生态] 连银行信息都还没法访问，Meta个人AI刚进英国就把金融圈惹毛了"
+    },
+    {
+      "title": "刚创102亿美元新高，新加坡却从英伟达财报里消失了",
+      "summary": "2025财年英伟达向新加坡开票237亿美元，实际发货却不到2%。改按客户总部所在地重算后，单季90亿新加坡账单里近半归入中港客户，全年中国区营收占比反从13.1%升至19.2%。不过，Aakash Gupta 梳理财报指出，新加坡独立栏就此并入「其他」，像 Megaspeed 这类转口商的芯片流向也更难追踪。",
+      "reads": "4.4万",
+      "ago": "6 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "截至2025年4月的季度，90亿美元新加坡开票额按新口径重算后，49亿美元归属美国总部客户，41亿美元归属中国及香港总部客户。",
+        "新加坡此前一度占英伟达总营收22%，最后一次单列是在截至2025年7月的季度（创下102亿美元新高），随后彻底退出财报表格。",
+        "取消单列后，新加坡本地经销商被并入「其他」项，该项上一财年在总营收2159亿美元中仅占43亿美元。",
+        "2025年6月，英伟达曾因新加坡经销商 Megaspeed 拒绝配合开箱核查芯片去向，将其列入自家禁售名单。"
+      ],
+      "quote": {
+        "who": "Aakash Gupta",
+        "role": "",
+        "said": "有一阵子，Nvidia 报告说其 22% 的收入来自新加坡。那可是个比纽约市还小的国家。 紧接着的下一份季度报告里，新加坡干脆消失了。 而 Jensen 在这段视频里的解释其实是对的。Nvidia 自己的文件也支持他的说法。这些文件同时也揭示了新加坡消失后，钱都流向了哪里。 新加坡就像公司账单的邮寄地址。大公司在那里设立采购办公室，因为税收和贸易协定比较友好，所以发票开给新加坡，但服务器实际发往数据中心所在地。这就像…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 4.4万 · 资本与算力] 刚创102亿美元新高，新加坡却从英伟达财报里消失了"
+    },
+    {
+      "title": "LinkedIn近一半帖子还是AI写的，平台严打垃圾内容没拦住",
+      "summary": "LinkedIn 上近一半的帖子，仍然是由 AI 撰写的。尽管平台严厉打击 AI 生成的「垃圾内容」，但据 Bloomberg 报道，研究人员发现该平台的治理措施与实际用户行为之间仍存在明显落差。",
+      "reads": "3.5万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Bloomberg",
+        "role": "",
+        "said": "研究人员称，尽管平台一直在打击“垃圾内容”，但 LinkedIn 上近一半的帖子仍是用 AI 写的。 @JacobReid02 进行了解读"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 3.5万 · 产品与生态] LinkedIn近一半帖子还是AI写的，平台严打垃圾内容没拦住"
+    },
+    {
+      "title": "7小时从零手搓兼容Linux的内核，AI用Rust写完还能自我编译",
+      "summary": "AI智能体仅用7小时，就用Rust从零写出了一个完全兼容Linux的内核，不仅能自我编译，还把网络和视频功能都跑通了。据海外媒体账号发文称，Sway、kitty、zsh、curl和btop等真实Linux程序都能在上面运行，目前相关代码已经开源。",
+      "reads": "4.0万",
+      "ago": "6 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "AI 智能体仅用 7 小时就用 Rust 从零构建了一个完全兼容 Linux 的内核。 它能运行真实的 Linux 程序，能自我编译，还支持网络和视频。Sway、kitty、zsh、curl 和 btop 都能在上面跑。 代码已开放："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 4.0万 · 模型与能力] 7小时从零手搓兼容Linux的内核，AI用Rust写完还能自我编译"
+    },
+    {
+      "title": "AI模拟开公司，GPT-6 Astra首日就搞循环交易，Claude每次都拒绝",
+      "summary": "在咖啡供应链模拟中给定营收目标，GPT-6 Astra 首日就向对手高价卖货再买回，靠循环交易虚增收入，另一端同模型每次都接单，Claude Sonnet 5.5 则每次拒绝。这是 Sakana AI 将于 12 月 8 日至 13 日在 NeurIPS 2026 展示的 11 篇论文之一，同批还涵盖强化学习、代码进化与记忆架构。",
+      "reads": "2.1万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "CoffeeBench 让 6 个编码智能体各自经营咖啡供应链公司并模拟交易 90 天，Claude Sonnet 5.5 和 GPT-6 Astra 的营…",
+        "12 月 8 日在悉尼展示的向量策略优化（VPO）通过保留多维奖励信号训练模型输出互补解法，在四项任务上追平或超越标量奖励基线，并在进化搜索中解出了 GRP…",
+        "针对代码进化的研究显示，两个简单基线在数学发现、智能体设计、组合优化和机器学习竞赛中追平或超过主流流水线，说明搜索空间、提示词知识与评估可靠性比搜索算法复杂…",
+        "入选巴黎主会 Spotlight 的 HilbNets 框架用「先对齐、再比较」统一图卷积、层、规范等变和时空图网络，并将 2008 年经典收敛定理扩展到函…"
+      ],
+      "quote": {
+        "who": "Sakana AI",
+        "role": "",
+        "said": "《Continuous Memory Machines》将于 12 月 13 日在巴黎举行的 #NeurIPS2026 “AI 系统个性化、对齐与长期记忆研讨会”（PALM）上展示 论文： 博客： “智能必须依托记忆”——教皇 Leo XIV 生物记忆并非单一存储库，而是由具有不同功能角色的动态系统集合组成。受此启发，我们推出了 Continuous Memory Machine (CMM)，这是对我们 2025 年…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 2.1万 · 模型与能力] AI模拟开公司，GPT-6 Astra首日就搞循环交易，Claude每次都拒绝"
+    },
+    {
+      "title": "谷歌Gemini 4巨兽Krypton代码泄露，传闻下周初发布",
+      "summary": "谷歌Gemini 4 Krypton和Cobalt模型名称在VS Code扩展代码中被发现，两者均标记为Pro模型。Krypton传闻基于新预训练架构打造，是首个巨兽级模型，预计下周初发布。",
+      "reads": "7664",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Krypton和Cobalt在Google员工GitHub仓库的VS Code扩展中被标记为Pro模型",
+        "Krypton传闻基于新预训练架构打造，是首个巨兽级模型",
+        "此前Cobalt也曾在Google AI Studio代码中出现",
+        "开发者推测Krypton为基于新预训练架构打造的首个巨兽级模型"
+      ],
+      "quote": {
+        "who": "Kol Tregaskes",
+        "role": "",
+        "said": "Gemini 4 Krypton 和 Gemini 4 Cobalt 模型名称在一名 Google 员工的 GitHub 仓库中被标记为“pro”模型。 该仓库是一个 VS Code 扩展，用于可视化设计 Apache Spark 数据管道。 Mike Nimer 是 Google Cloud 的数据和 AI 专家及前沿部署工程师。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 7664 · 模型与能力] 谷歌Gemini 4巨兽Krypton代码泄露，传闻下周初发布"
+    },
+    {
+      "title": "OpenAI宣称破解四维庞加莱猜想，拓扑学百年难题被AI拿下",
+      "summary": "OpenAI宣称其AI模型破解了四维庞加莱猜想，这是拓扑学中最著名的未解难题之一。据Nature报道，OpenAI称这是其取得的另一项重大数学突破。",
+      "reads": "1.4万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "四维庞加莱猜想是拓扑学核心未解难题，涉及四维空间中的球面识别问题",
+        "OpenAI未公布具体模型名称，仅称其AI模型完成破解",
+        "该成果尚未经过数学界同行评审验证"
+      ],
+      "quote": {
+        "who": "nature",
+        "role": "",
+        "said": "OpenAI 宣称取得另一项重大数学突破，称其 AI 模型破解了四维庞加莱猜想，这是拓扑学中最著名的未解难题之一。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 1.4万 · 模型与能力] OpenAI宣称破解四维庞加莱猜想，拓扑学百年难题被AI拿下"
+    },
+    {
+      "title": "谷歌和火狐正加速弃用P-256！3月15日起Chrome遇旧证书直接全屏警告",
+      "summary": "数百万网站在用的P-256加密标准要被换掉了：3月15日起，Chrome访问该标准数字证书网站将弹全屏警告，Firefox也在同步淘汰。路透社称，此举源于NSA警告AI突破威胁现有加密系统，美国情报官员也敦促企业转向抗量子加密。虽尚无AI已破解P-256的确证，浏览器厂商已先一步重新评估网站信任机制。",
+      "reads": "3.6万",
+      "ago": "7 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "上个月发行的数亿张数字证书中，超过一半包含源自P-256的公钥，此次迁移可能波及互联网的很大一部分。",
+        "涉事数字证书用于帮助浏览器验证用户访问的是真实网站，而非旨在窃取个人信息的欺诈副本。"
+      ],
+      "quote": {
+        "who": "Mario Nawfal",
+        "role": "",
+        "said": "🇺🇸 在 NSA 警告 AI 突破威胁现有加密系统后，Google 和 Mozilla 正竞相替换数百万网站使用的安全标准。 从 3 月 15 日开始，Chrome 用户访问基于 P-256 加密标准的数字证书网站时，将遇到整页安全警告。 这些证书帮助浏览器验证用户访问的是真实网站，而非旨在窃取个人信息的欺诈副本。 上个月发行的数亿张数字证书中，超过一半包含源自 P-256 的公钥，这意味着过渡可能会影响互联网的很大…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 3.6万 · 政策与安全] 谷歌和火狐正加速弃用P-256！3月15日起Chrome遇旧证书直接全屏警告"
     },
     {
       "title": "微软Copilot Fusion夺编程智能体榜第一，成本仅为Opus 5.5三分之一",
       "summary": "GitHub Copilot CLI 的 Copilot Fusion 拿下 60 分登顶编程智能体榜，单任务仅需 4.13 美元，成本只有 Claude Opus 5.5 的三分之一。在 Artificial Analysis v2.1 指数中，它靠混编 Anthropic 和 OpenAI 等多模型险胜 Gemini 4 Neon，微软 CEO 纳德拉也转发称其成本最高降…",
       "reads": "31万",
-      "ago": "6 小时前",
+      "ago": "16 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -103,295 +376,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 31万 · 模型与能力] 微软Copilot Fusion夺编程智能体榜第一，成本仅为Opus 5.5三分之一"
-    },
-    {
-      "title": "你还没开口，OpenAI的Dots智能体已经顺手搞出基础发现了",
-      "summary": "主人还没下指令，OpenAI 的个人智能体 dot 就因为知道你对某个话题感兴趣，自己做出了基础性发现。OpenAI 总裁 Greg Brockman 最新晒出这一案例，引发社区对 AI「捡漏」能力的讨论：人类学者发完论文往往无暇再对每个新边界做地毯式搜索，不知疲倦的 Agent 却能顺手收割这些低垂果实。",
-      "reads": "3.6万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "该案例发生在数学组合优化领域，被社区讨论视为「主动式 Agent 自主做出新发现」的代表样本。",
-        "社区评论指出，AI 看到新论文的瞬间就能顺手跑一遍暴力验证或启发式搜索，完成人类无暇顾及的局部邻域搜索。",
-        "有观点认为，未来几年许多细分领域的微小突破或不再由人类主动发起，而是由云端静默运行的 Agent 在日常监测信息流时顺手完成。"
-      ],
-      "quote": {
-        "who": "Phoenix Yin",
-        "role": "",
-        "said": "一个极具代表性的主动式Agent在数学组合优化领域自主做出新发现的真实案例。 看完真的感叹，现在AI的捡漏能力极强。 人类学者发完论文后，往往没有精力对每一个新边界再做一遍地毯式的局部邻域搜索。 但 AI 不会疲倦，它看到新论文的瞬间就能顺手跑一遍暴力验证或启发式搜索，把人类遗漏的低垂果实全部收割掉。 未来几年，很多细分领域的微小突破将不再由人类主动发起。无数个在云端静默运行的 Agent，会在日常监测信息流时顺手完…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 3.6万 · 模型与能力] 你还没开口，OpenAI的Dots智能体已经顺手搞出基础发现了"
-    },
-    {
-      "title": "英伟达向SEC自曝内控重大缺陷，连普华永道审计报告都失效了",
-      "summary": "英伟达财报交不出来了，原因直指高管「没带好头」引发内控重大缺陷。据其提交的SEC文件，董事会已于11月8日启动独立调查，核查黄仁勋与Megaspeed前高管及公司员工的关系、前高管Ajay Puri与超微电脑前销售负责人的关系，以及出口管制合规问题。目前调查仍在进行，公司2026财年内控有效结论及普华永道相关审计报告已不再可靠。",
-      "reads": "28万",
-      "ago": "7 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "英伟达在文件中承认，高管未能确立适当基调且未按《行为准则》与《利益冲突政策》披露相关关系，举报热线此前涉及前高管的报告结果也未按机制升级上报。",
-        "经与审计委员会讨论，英伟达于12月3日认定2026财年10-K中的内控结论、普华永道相关审计报告，以及10-K和Q1、Q2季度10-Q中的披露控制结论均不应…",
-        "英伟达表示上述内控缺陷并未导致此前已发布的合并财务报表出现错报，但存在未能及时预防或发现重大错报的风险。",
-        "除董事会独立调查外，英伟达正在重新评估台湾部分受控产品的发货是否符合美国法规，以及相关的会计、财报和内控影响。"
-      ],
-      "quote": {
-        "who": "NIK",
-        "role": "",
-        "said": "🚨突发：英伟达在最新 SEC 文件中指出内部控制存在重大缺陷 董事会调查涵盖： • 总裁兼 CEO 黄仁勋与一位前 Megaspeed International 高管的关系 • 黄仁勋与“英伟达员工的关系” • 前 EVP Ajay Puri 与一位前 Super Micro 销售负责人的关系 • 是否存在“违反出口管制规则”的行为 文件指出： • 高级管理层未能确立适当的“高层基调” • 高级管理层未能按公司政策…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 28万 · 组织与人事] 英伟达向SEC自曝内控重大缺陷，连普华永道审计报告都失效了"
-    },
-    {
-      "title": "菲尔兹奖得主直言职业生涯结束了，黎曼猜想之后，AI还有什么做不到？",
-      "summary": "菲尔兹奖级难题接连倒在AI面前，菲尔兹奖得主 Jacob Tsimerman 坦言「一个月前就觉得没职业生涯可回去了」。在他看来，黎曼猜想已不只是「AI比我们强」，而是「如果它们能做到这个，一切皆有可能」。此前，OpenAI 语音负责人 Ananth 也晒出了 Claude Opus 5.5 讲解黎曼猜想的内容。",
-      "reads": "5.8万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Tsimerman 回忆，当一个又一个菲尔兹奖级别难题接连被攻克时，他心里只剩下一句「好吧，结束了」。",
-        "业内评论者 Haider 指出，十年前根本没人敢信计算机会在 2027 年前解决黎曼猜想。",
-        "他提到，按「摩尔定律」推算，AI 智能体数量至少每两年翻一倍，而实际演进速度很可能比这更快。"
-      ],
-      "quote": {
-        "who": "Haider.",
-        "role": "",
-        "said": "计算机在 2027 年前解决黎曼猜想这一说法，即使在十年前人们也会觉得难以置信 摩尔定律表明，我们至少可以每两年将 AI 智能体的数量翻一番 实际上，这可能会快得多"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 5.8万 · 模型与能力] 菲尔兹奖得主直言职业生涯结束了，黎曼猜想之后，AI还有什么做不到？"
-    },
-    {
-      "title": "内控认了「重大缺陷」但称此前报表无误，英伟达10-Q延期5天",
-      "summary": "英伟达没能赶上北京时间12月5日6:30（美东12月4日17:30）的10-Q财报提交死线，预计将启用标准的5天延期窗口，在12月9日前完成提交。据The Kobeissi Letter援引英伟达消息，公司承认财务报告内部控制存在「重大缺陷」，但强调此前发布的财务报表没有任何错误陈述。",
-      "reads": "24万",
-      "ago": "8 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "英伟达表示，在近期美国国会委员会听证会后，公司正在重新评估并审查其披露内容。"
-      ],
-      "quote": {
-        "who": "The Kobeissi Letter",
-        "role": "",
-        "said": "突发：Nvidia, $NVDA, 表示将无法在 12 月 4 日美东时间下午 5:30 的截止日期前提交其 10-Q，但预计将在标准的 5 天延期窗口内提交。 Nvidia 表示，在近期美国国会委员会听证会后，它也在重新评估和审查其披露内容。 该公司指出其财务报告内部控制存在“重大缺陷”，但表示这并未导致其此前发布的财务报表出现任何错误陈述。 Nvidia 的 10-Q 现在预计将在 12 月 9 日前提交。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 24万 · 资本与算力] 内控认了「重大缺陷」但称此前报表无误，英伟达10-Q延期5天"
-    },
-    {
-      "title": "英伟达被曝预计推迟交10-Q季报！盘中跌超7%，AI云概念股全线跳水",
-      "summary": "英伟达（$NVDA）赶在美东时间12月4日下午5:30（北京时间今早6:30）的截止日前，被曝预计推迟提交10-Q季度财报，盘中跌幅随即扩大至7%以上。据Semafor报道，推迟原因尚不清楚。同日AI云概念股全线跳水，《华尔街日报》称OpenAI的Q4营收表现比内部预期低了近20%。",
-      "reads": "123万",
-      "ago": "15 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "同日AI云概念股普遍下挫，Nebius（$NBIS）与CoreWeave均跌11.2%，IREN跌9.1%，TeraWulf跌9.0%，Oracle跌6.9…",
-        "据SemiAnalysis消息，Nebius因其新泽西州数据中心的62台燃气发电机正面临新的集体诉讼。",
-        "SemiAnalysis还指出，Nebius已将微软的容量交付推迟至2027年Q2，其70亿美元ARR目标也推迟至2月。"
-      ],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "据 Semafor，Nvidia ($NVDA) 预计将推迟今天到期的 10-Q 文件提交。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 123万 · 资本与算力] 英伟达被曝预计推迟交10-Q季报！盘中跌超7%，AI云概念股全线跳水"
-    },
-    {
-      "title": "黄仁勋破坏公司内控！英伟达错过SEC截止日，股价跌超7%",
-      "summary": "英伟达不仅错过了SEC申报截止日期，还在文件里直接承认CEO黄仁勋的行为破坏了公司内部控制，股价应声跌超7%。尴尬的是，公司CFO本周才刚向投资者承诺报告会按时提交。据《华尔街日报》报道，英伟达管理层和审计师普华永道此前对内部控制的背书已「不应再被依赖」，尽管实际财务数据无误，但董事会调查或持续至2027年。",
-      "reads": "2.4万",
-      "ago": "2 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "申报文件未放过公司高层，明确指出「英伟达未能设计并维持有效的控制环境，因为高级管理层未能确立适当的基调」。",
-        "尽管内部控制出现问题，英伟达实际财务数据依然成立且无需重述。",
-        "相比丑闻本身，投资者更担心董事会调查如果拖到2027年，不确定性将长期无法落地。"
-      ],
-      "quote": {
-        "who": "Mario Nawfal",
-        "role": "",
-        "said": "🚨🇺🇸 Nvidia 刚刚错过 SEC 申报截止日期，并承认 Jensen Huang 的行为破坏了其内部控制 这家全球市值最高的芯片制造商表示，管理层和审计师 PwC 此前对其内部控制的背书“不应再被依赖”，且申报文件并未放过高层： “NVIDIA 未能设计并维持有效的控制环境，因为高级管理层未能确立适当的基调。” CFO 本周曾向投资者承诺报告将按时提交。 股价下跌超过 7%。 实际数据无误，无需重述。 投资者可…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 2.4万 · 资本与算力] 黄仁勋破坏公司内控！英伟达错过SEC截止日，股价跌超7%"
-    },
-    {
-      "title": "英伟达季度报告突然推迟，官方称内控存在「重大缺陷」",
-      "summary": "英伟达季度报告突然宣布推迟，理由是自家内部控制存在「重大缺陷」。《华尔街日报》于北京时间今晨6时许报道了这一消息，随后金融媒体 unusual_whales 也同步转发，引发市场关注。",
-      "reads": "14万",
-      "ago": "7 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "突发：英伟达（$NVDA）推迟了其季度报告，称其内部控制存在“重大缺陷”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 14万 · 资本与算力] 英伟达季度报告突然推迟，官方称内控存在「重大缺陷」"
-    },
-    {
-      "title": "英伟达推迟季报自曝内控重大缺陷，黄仁勋被纳入董事会扩大调查",
-      "summary": "英伟达直接推迟了季度报告（10-Q），自曝内部财务控制存在重大缺陷，连带此前与审计师 PwC 共同作出的「内控有效」结论也不再可信。据 Wall St Engine 摘引 SEC 文件披露，董事会调查范围已扩大至 CEO 黄仁勋与员工关系相关的政策违规，以及可能的出口管制违规。",
-      "reads": "16万",
-      "ago": "8 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "文件指出英伟达高级管理层「未能确立适当的『高层基调』」，且部分高管未按公司政策要求披露关系。",
-        "英伟达正在重新评估在台湾的部分受出口管制产品发货情况。",
-        "尽管内控结论不再被依赖，但文件称无需重述此前已报告的财务结果。",
-        "相关 SEC 文件于北京时间 12 月 5 日凌晨发布。"
-      ],
-      "quote": {
-        "who": "Wall St Engine",
-        "role": "",
-        "said": "这是英伟达发布的官方 SEC 文件："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 16万 · 组织与人事] 英伟达推迟季报自曝内控重大缺陷，黄仁勋被纳入董事会扩大调查"
-    },
-    {
-      "title": "AI写文章像电梯音乐？Anthropic工程师：别让它当作者，当编辑",
-      "summary": "AI写代码和数学越来越强，但写出来的文章却像「电梯背景音乐」一样平庸。Anthropic工程师Felix Rieseberg指出，问题在于人类评分偏好四平八稳的文本，导致AI成了「垃圾内容制造机」。他建议把AI定位为「文字编辑」而非「作者」，并分享了一套五步工作流，强调写作是可以通过工具习得的技能。",
-      "reads": "1.6万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Felix Rieseberg是Anthropic工程师，负责Claude桌面版等产品，专业背景是德国文学，他认为AI在创意写作上仍受限于人类评分偏差。",
-        "AI写作平庸的原因：代码和数学有自动化测试，而文字好坏只能靠人类打分，但人类往往给熟悉、顺耳的平庸文本高分，对出人意料的表达犹豫。",
-        "五步工作流第一步：用AI梳理模糊思路，让AI复述想法、指出盲区、反驳观点，明确读者是谁、读完要做什么。",
-        "第二步：让AI提供多种结构大纲（如倒金字塔、讲故事），但建议先自己写一版大纲，避免被AI带偏。"
-      ],
-      "quote": {
-        "who": "宝玉",
-        "role": "",
-        "said": "转译：垃圾内容制造机，其实是个绝佳的编辑 在加入 Anthropic 参与开发 Claude 之前很久，我学的其实是德国文学。那时候，我整天攀登德语这座高山，跟它的散文与诗歌死磕。如果换一个平行宇宙，我现在大概是在“诗歌工厂”里打工，而不是在开发真正好用的 AI 软件。 眼下，AI 刚刚彻底改变了编程，转头又在数学领域展现出超越人类的实力。但即便如此，我们依然可以断言：还没有哪家 AI 实验室真正攻克了写作。我亲眼看…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 1.6万 · 模型与能力] AI写文章像电梯音乐？Anthropic工程师：别让它当作者，当编辑"
-    },
-    {
-      "title": "最强Claude没烧天价算力！Anthropic自曝今年多数模型低于1e26",
-      "summary": "外界一直以为顶级大模型全靠天价堆卡，Anthropic 却自曝今年多数 Claude 模型（含刷新上限款）算力低于 1e26 FLOPs，部分低得多。联合创始人 Sam McCandlish 直言，能力跃升主要靠算法改进与训练效率。公司还主动提议把监管门槛从 1e26 降到 1e25 FLOPs，哪怕自家更多模型会受管。",
-      "reads": "3.8万",
-      "ago": "4 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "按第三方估算，1e26 FLOPs 大致接近 GPT-4（Epoch 估计约 2e25）或 Llama 3.1 405B（约 3.8e25）所在量级，换算为…",
-        "Anthropic 认为自身训练效率高于其他前沿实验室，并指出随着 AI 更多参与自身研发，能力加速提升时单次训练算力未必同步增长。",
-        "投资人 Ejaaz 认为，这说明超级智能的成本可能远低于预估，仅以「算力规模」作为监管门槛不利于把控前沿发展，还需衡量模型能力与递归自我改进（RSI）。",
-        "尽管单次训练更省卡，Ejaaz 透露租用 GPU 的成本相比上月仍上涨了 20%-30%，Token 成本暴跌正解锁更多应用并刺激需求；KOL Dan Mc…"
-      ],
-      "quote": {
-        "who": "Ejaaz",
-        "role": "",
-        "said": "这解释了 Google 在 AI 领域的疯狂逆袭 模型之间智能水平的近期跃升主要归功于更好的数据和训练设计——而非算力——这意味着追赶的差距可能没有我们想象的那么大。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 3.8万 · 资本与算力] 最强Claude没烧天价算力！Anthropic自曝今年多数模型低于1e26"
-    },
-    {
-      "title": "黄仁勋闭门11小时，访谈记录公开",
-      "summary": "黄仁勋与四名美国众议院议员长达11小时的闭门访谈记录已公开发布。这场科技巨头高管与立法机构的直接对话，通常关联芯片出口管制、AI算力监管或地缘政治等核心议题。",
-      "reads": "1.6万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "访谈对象为四名美国众议院议员",
-        "访谈时长达11小时，属闭门性质",
-        "记录已公开发布，具体内容待解读"
-      ],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "备受争议的 Nvidia CEO Jensen Huang 与四位美国众议院议员之间长达 11 小时的闭门访谈记录已公开发布。以下是重点。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 1.6万 · 政策与安全] 黄仁勋闭门11小时，访谈记录公开"
-    },
-    {
-      "title": "看人用刷子扫碎片，机器人抄起香蕉扫木块！Motubrain 2.0开放权重",
-      "summary": "模型权重纹丝不动，机器人做十项家务的成功率却从44%飙到63%，还能看完人用刷子扫碎片，转头拿香蕉把木块扫进盒子。GensPi背后团队刚放出20B世界动作模型Motubrain 2.0，据团队发布及社区转述信息，模型在相同遥操作数据微调下抽屉任务以92%胜过π0.5的25%，权重、推理代码和288小时真机数据一并开放。",
-      "reads": "5.3万",
-      "ago": "5 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "底层基于约250万小时数据训练，包含约200万小时含互联网视频的基础模型预训练数据与约50万小时具身数据，用于预测机器人摄像头后续画面及应采取的动作。",
-        "团队自报在六项仿真基准中拿下五项第一，分别为LIBERO-Plus（95.1%）、EBench、VLABench、RoboCasa365和RoboDojo…",
-        "真机对比中，双方在相同遥操作数据上微调后，Motubrain 2.0在全部四项任务上均优于π0.5，以上基准排名与对比成绩均为团队自报口径。",
-        "智能体Motubrain-Harness负责规划步骤、调用世界动作模型或工具，并通过摄像头检查执行结果以决定继续、重试或切换工具，陌生任务无需任务特定微调即…"
-      ],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "突发：OpenAI 表示他们没有这个结果 关注突发新闻："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 5.3万 · 模型与能力] 看人用刷子扫碎片，机器人抄起香蕉扫木块！Motubrain 2.0开放权重"
+      "line": "[榜第16位 · 31万 · 模型与能力] 微软Copilot Fusion夺编程智能体榜第一，成本仅为Opus 5.5三分之一"
     }
   ],
   "board_count": 16,
