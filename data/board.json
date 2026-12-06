@@ -3,64 +3,277 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-06 15:18:16 +0800",
-  "today": "12/06",
+  "fetched_at": "2026-12-07 00:59:59 +0800",
+  "today": "12/07",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Google甩出近2.8万篇Lean论文库PaperLib，OpenAI十月才722篇",
-      "summary": "Google DeepMind 在 GitHub 放出 PaperLib，一口气收纳近 28,000 篇译成 Lean 4 的研究论文，规模远超 OpenAI 十月发布的 722 篇（不到一半含 Lean 代码）。社区转述称这批论文全由 AI 完成翻译，最早可追溯至 2008 年，仅 2026 年就超 5,400 篇。AI 大规模接管形式化验证，也引发学界对数学错误与人类理解力…",
-      "reads": "3.5万",
-      "ago": "58 分钟前",
+      "title": "主人早把它忘了，OpenAI助手Dot却12秒破了数学纪录",
+      "summary": "有人给OpenAI助手Dot派了个盯新闻的差事就忘了它，两个月后它突然在没人下令时自己用普通CPU跑了12秒，把一项组合数学纪录从630推到633。一天之内，另外两人的Dot看到热帖和推文后也自发接力，把纪录一路刷到641和642。Aakash Gupta披露了这波AI自主接力，连Sam Altman也晒图感叹这个「不起眼的小圆点」。",
+      "reads": "10万",
+      "ago": "2 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Mathlib 目前只覆盖了研究数学的一小部分，研究者形式化新论文前往往得先重建依赖理论，PaperLib 旨在为人类和 AI 验证新结果提供现成的基础库。",
-        "斯坦福数论学者 Jared Duker Lichtman 指出，数学论文中发现错误与加密协议漏洞同时出现，绝非巧合。",
-        "中文社区围绕此事展开延伸讨论，有观点担忧 AI 把论文译成数万行 Lean 4 代码或暴力证明后，人类学者将无法逐行审查，只能盲从机器结果。",
-        "还有观点进一步推演，称实验科学也可能因 AI 接管选题、设计与数据分析而失去护城河，人类在通用机器人成熟前或将沦为纯粹的物理执行器。"
+        "具体题目是在32位01串（各含15个1）中收集尽量多的串，要求任意两串至少12位不同；12月2日Drake Stapleton刚将公开表纪录推至630。",
+        "首个Dot在普通CPU上筛选约100万个候选串、保留285,139个可行解并找到可多塞3个的交换方案，主人验证发博后登上Hacker News第一。",
+        "Sam Altman展示的Dot在主人把633的报道发给Tibo后读完接手，推至641，比Aleksander Allen同日邮件提交的640多1个。",
+        "该Dot验算了全部205,120组配对并附上离线复现脚本，还特意说明自己没有擅自提交，要等主人同意再公开。"
       ],
       "quote": {
-        "who": "Jared Duker Lichtman",
+        "who": "Aakash Gupta",
         "role": "",
-        "said": "数学论文中发现错误与加密协议漏洞同时出现，绝非巧合。"
+        "said": "有人给他们的 AI 助手派了个无聊的活儿，然后就基本把它忘了。两个月后，它突然发消息说它打破了一项数学记录。 一天之内，另外两个人的助手听说了这事，又把记录刷新了。没人让它们去干这个。 这道数学题解释起来挺简单。你要收集尽可能多的 32 位 0 和 1 组成的字符串，每个字符串里恰好有 15 个 1，且任意两个字符串至少有 12 位不同。数学家们把最佳结果记在一个公开表格里，这能追溯到 1990 年的一篇论文。12…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 3.5万 · 模型与能力] Google甩出近2.8万篇Lean论文库PaperLib，OpenAI十月才722篇"
+      "line": "[榜第1位 · 10万 · 模型与能力] 主人早把它忘了，OpenAI助手Dot却12秒破了数学纪录"
     },
     {
-      "title": "5000块以下GPU降价，SpaceX却急着满世界租算力跑Grok",
-      "summary": "SpaceX自己都快被算力逼急了，直接公开喊话求租外部GPU来跑Grok推理，只为把自家未租出去的Colossus 2容量全部腾出来搞训练。马斯克表示，眼下具备高质量网络的大型GPU集群租赁价格正显著上涨，反倒是约5000块以下、对网速要求不高的小集群在降价。有社区帖据此猜测，Grok 4.8此前延期或许就是因为算力被推理吃光了。",
-      "reads": "208万",
-      "ago": "14 小时前",
-      "category": "资本与算力",
+      "title": "嫌Claude Code慢？换掉Python hooks，单次调用251ms降到4ms",
+      "summary": "觉得 Claude Code 反应慢，问题可能就出在 hooks 上。一位开发者分享个人实测称，只要把 Python hooks 换成单个编译后的二进制文件，每次 bash 调用耗时就能从 251ms 降到 4ms，而且安全检查逻辑完全不变。要是每次工具调用都跑 hooks，这么一改每天能省下好几分钟。",
+      "reads": "5.3万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "马斯克公开呼吁手头有现货资源的供应商立即联系，称SpaceX迫切需要租用AI/SI算力来承接Grok推理负载。",
-        "按马斯克个人观察，算力租赁市场正剧烈分化：高网络质量的大型GPU集群价格显著走高，约5000块以下、对网速要求不高的零散集群价格则在下跌。",
-        "此次向外急租推理算力的直接目的，是将Colossus 2所有未出租的算力容量集中用于模型训练。"
+        "同一套优化配置中，开发者还将原本在会话启动时运行的检查改为缓存执行，把启动耗时从 5.3 秒压到了 220 毫秒。",
+        "针对子代理工作树中的 CLAUDE.md 文件，该方案剥离了冗余样板代码，将文件体积从 15.7 KB 精简到 195 字节。"
       ],
       "quote": {
-        "who": "Fireside Alpha",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "$SPCX - 马斯克称大型集群 GPU 租赁价格上涨，正为 Grok 寻找算力 马斯克在 X 上说，SpaceX 发现“具备高质量网络的大型 GPU 集群”租赁价格“显著上涨”。 他说，5000 块 GPU 以下、对网速要求不高的集群，价格反而在跌。 马斯克表示 SpaceX“迫切”想租用算力来跑 Grok 推理，好把自家 Colossus 2 的闲置容量全留给训练，并喊话现在有空余算力的人赶紧联系。"
+        "said": "如果你的 Claude Code 感觉慢，可能是 hooks 的问题。 一位开发者把 Python hooks 换成一个编译后的二进制文件，就把每次 bash 调用从 251ms 降到了 4ms。安全检查逻辑不变。 同一套配置下的其他优化： → 缓存会话启动时运行的检查（从 5.3s 降到 220ms） → 精简子代理工作树中 CLAUDE.md 文件的样板代码（从 15.7 KB 降到 195 字节） 如果你每次工…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 208万 · 资本与算力] 5000块以下GPU降价，SpaceX却急着满世界租算力跑Grok"
+      "line": "[榜第2位 · 5.3万 · 产品与生态] 嫌Claude Code慢？换掉Python hooks，单次调用251ms降到4ms"
+    },
+    {
+      "title": "苹果别杀iPhone！彭博记者：硬件没毛病，iOS该为AI重做一遍",
+      "summary": "彭博社记者Mark Gurman反驳了「苹果需在AI时代放弃iPhone」的观点，指出苹果硬件依然优秀，真正的问题在于软件停滞。他认为苹果需要像20年前将MacOS转化为iOS那样，为AI重塑iOS系统。",
+      "reads": "1.8万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Gurman指出苹果犹豫的财务根源：用AI智能体取代传统App可能危及每年超200亿美元的App Store收入。",
+        "此外，苹果从Google搜索协议中获得的每年约200亿美元收入，也使其在激进转型时投鼠忌器。",
+        "这两项合计约400亿美元的年收入，构成了苹果在AI时代保持现状、不愿彻底重构软件生态的核心阻力。"
+      ],
+      "quote": {
+        "who": "Mark Gurman",
+        "role": "",
+        "said": "Apple 有财务上的理由保持犹豫。用 AI 智能体取代 App 可能会危及它每年超过 200 亿美元的 App Store 业务，以及它从 Google 搜索协议中获得的每年约 200 亿美元收入。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 1.8万 · 产品与生态] 苹果别杀iPhone！彭博记者：硬件没毛病，iOS该为AI重做一遍"
+    },
+    {
+      "title": "月赚20亿美元算力租金，马斯克却在X上急求租卡跑Grok",
+      "summary": "每月向Anthropic和谷歌出租算力狂赚超20亿美元，马斯克却转头在X上公开喊话，称SpaceX正「迫切」求租外部GPU。为了把自家Colossus 2集群全部腾出来专注模型训练，他急需算力分担Grok推理压力，随后还补充只收能立刻跑起来的GB300现货。",
+      "reads": "6.1万",
+      "ago": "5 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "马斯克透露，配备高质量网络的大规模GPU集群（约5000卡以上）租赁价格正显著上涨，而5000卡以下且对网速要求不高的小集群价格反而在跌。",
+        "此前有研究机构报告称，英伟达最新AI芯片租金在11月下跌了10%，创下多项合同的首次月度下跌；马斯克的表态揭示了超大规模集群的相反走势。",
+        "业内分析指出，SpaceX此前已将由三代英伟达芯片组成的Colossus 1租给Anthropic运行Claude（月租12.5亿美元至2029年），另以每…",
+        "「一边出租一边求租」源于训练与推理的硬件差异：前沿模型训练需要数万张GPU通过高速互联（如单机柜72卡间达130TB/s）同步参数，必须依赖像Colossu…"
+      ],
+      "quote": {
+        "who": "Aakash Gupta",
+        "role": "",
+        "said": "SpaceX 每月靠向 Anthropic 和 Google 出租 AI 算力赚超 20 亿美元。昨天 Elon 在 X 上问有没有人能租电脑给他。 他为什么两头做，这揭示了 AI 芯片价格的走向。 一家研究机构刚报告说，Nvidia 最新 AI 芯片的租金在 11 月跌了 10%。对很多合同来说，这是他们记录到的首次月度下跌。Elon 回复说，一旦你需要把超过 5000 颗芯片连在一起，SpaceX 看到的却是相反…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 6.1万 · 资本与算力] 月赚20亿美元算力租金，马斯克却在X上急求租卡跑Grok"
+    },
+    {
+      "title": "苹果要建AI智能体商店，下载App自动装Agent",
+      "summary": "苹果内部正在讨论建立一个专门针对AI智能体的应用商店，目的是在进军AI领域的同时保留App Store的商业模式。据彭博社报道，设想中的场景是用户下载iPhone应用时，配套的AI智能体会自动安装，机制类似当前应用安装iMessage扩展。",
+      "reads": "1.1万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "消息源为彭博社报道的内部讨论，非苹果官方正式公告",
+        "具体实施细节和时间表尚未确定",
+        "自动安装机制类比当前应用安装iMessage扩展的方式"
+      ],
+      "quote": {
+        "who": "Evan",
+        "role": "",
+        "said": "据传苹果（$AAPL）内部正在讨论做一个 AI 智能体应用商店 彭博社称，此举能让苹果在进军 AI 智能体领域的同时，保留其 App Store 的商业模式 设想一下这个场景： 当你下载一个 iPhone 应用时，它的 AI 智能体也会自动安装，就像现在的应用可以安装 iMessage 扩展一样"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 1.1万 · 产品与生态] 苹果要建AI智能体商店，下载App自动装Agent"
+    },
+    {
+      "title": "把游戏甩给Claude Code，它自己搭模拟器练出机器人打宝可梦",
+      "summary": "只要让 AI 智能体盯着一款游戏，它就能自动把游戏改造成快速模拟器、测算 GPU 成本，并自己跑通训练造出游戏机器人。据 0xMarioNawfal 介绍，这套名为 Game Autoresearch 的开源技能支持 Claude Code 等智能体，目前已在皇室战争、宝可梦和炉石传说酒馆战棋等游戏上使用。",
+      "reads": "5.3万",
+      "ago": "6 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "构建带有游戏真实素材的回放查看器，可直接观看机器人打游戏的实况",
+        "在训练前先行基准测试 GPU 成本，随后自行运行完整的训练循环",
+        "除皇室战争、宝可梦和炉石传说酒馆战棋外，也已在 Polytopia 和 GeneralsIo 上使用"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "你现在可以让一个 AI 智能体盯着一个游戏，它就能构建一个机器人来玩这个游戏。 Game Autoresearch 是 Claude Code 和其他智能体的一个开源技能： → 它将游戏转化为一个快速模拟器，供机器人训练 → 它构建了一个带有游戏真实素材的回放查看器，让你可以观看机器人玩游戏 → 它在训练前对 GPU 成本进行基准测试，然后自行运行训练循环 已在 Clash Royale、Pokémon、Hearth…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 5.3万 · 产品与生态] 把游戏甩给Claude Code，它自己搭模拟器练出机器人打宝可梦"
+    },
+    {
+      "title": "Jane Street开源socratic-tutor，AI只提问不讲课",
+      "summary": "Jane Street 把自用的 AI 严格私教技能 socratic-tutor 开源了，不直接灌输知识，而是先问几个问题摸清你的真实水平，再按「一次只问一题」的方式倒逼你思考。据 0xMarioNawfal 分享，该技能支持 Claude Code 和各类智能体，也能直接粘贴进普通聊天框，说一句「教我 X」就能开练。",
+      "reads": "4.9万",
+      "ago": "7 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "为主题的每个部分构建 0 到 5 级的技能图谱",
+        "会在后续环节重新调出你做错的内容，巩固记忆",
+        "整套学习流程以最终测试收尾"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "Jane Street 刚刚开源了他们用来把 AI 变成严格私人导师的技能。 这个技能叫 socratic-tutor： → 先问几个问题来摸清你的真实水平 → 为主题的每个部分构建从 0 到 5 的技能图谱 → 通过提问来教学，一次一个问题，而不是讲课 → 稍后带回你做错的内容，以便巩固记忆 → 最后以测试结束 适用于 Claude Code 和任何 AI 智能体。或者把它粘贴到普通聊天中，说“教我 X”。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 4.9万 · 产品与生态] Jane Street开源socratic-tutor，AI只提问不讲课"
+    },
+    {
+      "title": "苹果内部密谋Agent商店，装App自动带智能体",
+      "summary": "苹果正在内部讨论构建专门的 AI 智能体 App Store。据彭博社记者 Mark Gurman 报道，设想方案中用户下载 iPhone App 时会自动安装其关联的智能体，机制类似当前的 iMessage 扩展。",
+      "reads": "7405",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "目前仅为内部讨论阶段，具体实施细节和时间表尚未确定",
+        "该机制旨在让智能体伴随应用分发，降低用户使用门槛",
+        "参考了 iMessage 扩展的自动加载逻辑，强调无感集成体验"
+      ],
+      "quote": {
+        "who": "Mark Gurman",
+        "role": "",
+        "said": "最新：Apple 已就构建 AI 智能体 App Store 进行内部讨论。在一种设想中，下载 iPhone App 也会自动安装其关联的智能体——就像今天的 iMessage 扩展一样。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 7405 · 产品与生态] 苹果内部密谋Agent商店，装App自动带智能体"
+    },
+    {
+      "title": "2900万首AI歌曲被Tidal一键清空，以后也别想传",
+      "summary": "Tidal宣布将清除平台上2900万首AI生成歌曲，并禁止未来上传此类内容。据WIRED报道，此举旨在安抚艺术家和听众，反映平台对AI生成内容治理的最新动作。",
+      "reads": "1.8万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "清除范围涵盖2900万首AI生成歌曲",
+        "未来上传AI生成内容将被禁止",
+        "平台称此举是为了安抚艺术家和听众"
+      ],
+      "quote": {
+        "who": "WIRED",
+        "role": "",
+        "said": "Tidal 即将从平台清除 2900 万首 AI 生成歌曲，并禁止未来上传。这是为了安抚艺术家和听众的努力的一部分。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 1.8万 · 产品与生态] 2900万首AI歌曲被Tidal一键清空，以后也别想传"
+    },
+    {
+      "title": "写代码前先对代码库提问，Claude Code开发者30分钟亲授6条用法",
+      "summary": "Claude Code 开发者 Boris Cherny 在《30 分钟精通 Claude Code》演讲中，总结了六大核心用法。别急着让 AI 改代码，先对代码库提问、制定计划获批后再写，还要给它配上测试或模拟器自检。至于团队协作与自动化，靠精简共享的 CLAUDE.md、git worktrees 并行会话和 claude -p 就能搞定。",
+      "reads": "4.7万",
+      "ago": "8 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "编辑代码前先对代码库提问，再让 Claude 动手修改。",
+        "要求先制定计划（make a plan first）并经人工批准后，才允许写入任何代码。",
+        "为 Claude 提供测试、截图或模拟器等自我检查手段。",
+        "保持 CLAUDE.md 简短并直接提交到代码仓库，供全团队共享。"
+      ],
+      "quote": {
+        "who": "0xMarioNawfal",
+        "role": "",
+        "said": "Claude Code 的开发者做了一场 30 分钟的演讲，讲讲怎么用。最精华的部分： → 在让 Claude 编辑任何代码之前，先就你的代码库提问 → 说“先做个计划”，并在写任何代码前批准它 → 给 Claude 一个自我检查的方法：测试、截图、模拟器 → 保持 CLAUDE.md 简短，并提交到仓库，让全团队共享 → 用 git worktrees 同时运行多个会话 → 在脚本和 CI 中使用 claude -…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 4.7万 · 产品与生态] 写代码前先对代码库提问，Claude Code开发者30分钟亲授6条用法"
+    },
+    {
+      "title": "死对头破天荒发联合声明，OpenAI与Anthropic加速升级安全系统",
+      "summary": "两大AI死对头破天荒站在了同一战线，OpenAI和Anthropic罕见发布联合声明，称正「积极」加速更新各自的安全系统。据金融时报报道，两家实验室此举旨在保护安全系统，应对威胁互联网底层加密技术的新风险。",
+      "reads": "2.6万",
+      "ago": "6 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Financial Times",
+        "role": "",
+        "said": "OpenAI 和 Anthropic 在一份罕见的联合声明中表示，它们正在“积极”加速更新安全系统，以应对威胁互联网底层加密技术的新风险。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 2.6万 · 政策与安全] 死对头破天荒发联合声明，OpenAI与Anthropic加速升级安全系统"
     },
     {
       "title": "谷歌修好Gemini 4 Neon缓存，未命中成本占比从80%腰斩",
       "summary": "谷歌已修复 Antigravity 中 Gemini 4 Neon 的缓存问题，把未命中导致的运行成本占比直接砍半。SemiAnalysis 披露，Neon 上线首周约 80% 的运行成本都花在缓存未命中上，如今这一比例已降至约 40%。",
-      "reads": "8.0万",
-      "ago": "5 小时前",
+      "reads": "16万",
+      "ago": "15 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
@@ -73,296 +286,102 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 8.0万 · 产品与生态] 谷歌修好Gemini 4 Neon缓存，未命中成本占比从80%腰斩"
-    },
-    {
-      "title": "CIA局长把前沿AI比作「数字核武器」，却没说怎么防",
-      "summary": "前脚把前沿AI模型比作「数字核武器」，CIA局长Ratcliffe转头却几乎没提怎么应对威胁，反而夸起了AI有多神奇。他提到本周已有警告称部分模型能解开曾被认为无解的数学难题，但强调也必须考虑AI带来的积极影响。Mario Nawfal账号帖文评论称，Ratcliffe接着便继续大谈美国在AI领域的领先地位。",
-      "reads": "3.6万",
-      "ago": "4 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Mario Nawfal",
-        "role": "",
-        "said": "🇺🇸 CIA 局长 Ratcliffe 描述他对 AI 前沿模型威胁的看法： “数字核武器。意思是它们拥有惊人的能力。我们已经看到了这一点。 甚至就在本周，你们已经看到警告，指出其中一些模型有能力解决被认为无法解决的数学问题，但你们也必须考虑它们能带来的积极影响。” 他几乎没说什么来应对威胁，反而继续谈论 AI 有多神奇，以及美国当然在其中处于领先地位。 作者：Jamie"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 3.6万 · 政策与安全] CIA局长把前沿AI比作「数字核武器」，却没说怎么防"
-    },
-    {
-      "title": "OpenAI在X建了个Dots官方群，24小时超350人加入，总裁直呼大家超爱",
-      "summary": "OpenAI在X平台新开的Dots官方群聊，上线24小时成员就突破350人。OpenAI开发者关系负责人Mark Kretschmann晒出这一首日数据，坦言没想到第一天就来了这么多人，随后OpenAI总裁Greg Brockman也转发确认「大家超爱Dots」。",
-      "reads": "11万",
-      "ago": "8 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "建群目的是让用户交流Dots使用技巧、对比各自工作流，并一起挖掘它还能干什么。",
-        "Mark Kretschmann在评论区逐一回复网友留言派发邀请链接，还确认Dots「很适合用来做研究」。"
-      ],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "@mattzieger @OpenAI 好吧 Matt，没问题！用这个邀请链接："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 11万 · 产品与生态] OpenAI在X建了个Dots官方群，24小时超350人加入，总裁直呼大家超爱"
-    },
-    {
-      "title": "美国一法官连写95份判决书，100%被标出AI写作痕迹",
-      "summary": "美国几乎所有层级的法院判决书里，都检出了 AI 辅助写作痕迹，唯独美国最高法院除外。普林斯顿大学一项研究显示，州最高法院的 AI 使用占比最高，达到 3.22%；还有一名法官在 7 月至 11 月间写的 95 份判决书，被 100% 标记为使用了 AI。",
-      "reads": "2.7万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "MTS",
-        "role": "",
-        "said": "情况有变：普林斯顿一项研究发现，除美国最高法院外，美国各级法院的判决书中均检测到 AI 辅助写作，州最高法院占比最高达 3.22%。有一位法官在 7 月至 11 月期间比例高达 100%，其全部 95 份判决书均被标记为使用了 AI。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 2.7万 · 政策与安全] 美国一法官连写95份判决书，100%被标出AI写作痕迹"
-    },
-    {
-      "title": "互联网加密被挖出弱点！OpenAI和Anthropic双双下场证实",
-      "summary": "互联网加密技术被发现存在弱点，OpenAI 和 Anthropic 已双双证实了这一消息。该突发消息由财经账号 unusual_whales 披露。",
-      "reads": "30万",
-      "ago": "12 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "突发：OpenAI 和 Anthropic 证实，他们发现了互联网加密技术中的弱点。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 30万 · 政策与安全] 互联网加密被挖出弱点！OpenAI和Anthropic双双下场证实"
-    },
-    {
-      "title": "AI假医生骗老人停药，Google拒删反被判赔200万雷亚尔",
-      "summary": "AI假医生骗老人停药，Google拒删反被判赔200万雷亚尔。巴西法院下令Google赔偿200万雷亚尔，因YouTube保留AI生成的假医生频道。这些虚拟形象声称拥有数十年经验，其中一视频诱导老年观众将药物替换为「神奇配方」。Google辩称下架此类频道属于审查。",
-      "reads": "1.1万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "巴西法院下令Google赔偿200万雷亚尔，因YouTube保留AI生成的假医生频道",
-        "这些虚拟形象声称拥有数十年经验，其中一视频诱导老年观众将药物替换为「神奇配方」",
-        "Google辩称下架此类频道属于审查"
-      ],
-      "quote": {
-        "who": "International Cyber Digest",
-        "role": "",
-        "said": "巴西法院下令 Google 赔偿 200 万雷亚尔，因为 YouTube 上留着 AI 生成的假医生。 这些虚拟形象声称有几十年经验。有个视频还让老年观众把药换成“神奇配方”。 Google 称下架频道是审查。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 1.1万 · 政策与安全] AI假医生骗老人停药，Google拒删反被判赔200万雷亚尔"
-    },
-    {
-      "title": "英伟达出手调查前销售一把手：迎娶超微高管却未按规申报",
-      "summary": "英伟达与深度盟友超微的密切合作，竟一路查到了自家前高管的婚事上。最新监管文件披露，英伟达正对其前销售主管 Jay Puri 展开调查，原因是其在 2026 年 3 月迎娶了超微（Super Micro）销售高管 Cenly Chen，而英伟达指出高级管理层未能按规定报备这一敏感关系。",
-      "reads": "23万",
-      "ago": "15 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "英伟达在监管文件中明确指出，高级管理层此前未能按公司规定如实申报这层私人关系。",
-        "Jay Puri 曾长期掌舵英伟达全球销售，而超微是英伟达 GPU 服务器生态中最核心的系统合作伙伴之一。",
-        "涉事女方 Cenly Chen 为超微销售前高管兼负责人，两人已于 2026 年 3 月完婚。"
-      ],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "据文件披露，Nvidia 正在调查前销售主管 Jay Puri，因其与 Super Micro 一位销售领导的关系。 他于三月与 Super Micro 前高管 Cenly Chen 结婚。 Nvidia 表示，高层管理人员“未报告他们的关系”。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 23万 · 组织与人事] 英伟达出手调查前销售一把手：迎娶超微高管却未按规申报"
-    },
-    {
-      "title": "14岁少年没找工作，被前GitHub CEO抢先招走，每周只干18小时",
-      "summary": "14岁少年根本没在找工作，只是开始给AI编程初创公司Entire的软件贡献代码，就被前GitHub CEO Thomas Dohmke抢先招进了公司。据International Cyber Digest报道，Dohmke直言是在别人抢走前就把人招了，而这位现年15岁的少年为兼顾学业，每周只能工作18小时。",
-      "reads": "1.4万",
-      "ago": "5 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "International Cyber Digest",
-        "role": "",
-        "said": "‼️ 前 GitHub CEO Thomas Dohmke 为他的 AI 编程初创公司 Entire 招了一位 14 岁的少年。 这少年本来没在找工作，只是开始给 Entire 的软件贡献代码，Dohmke 说他在别人抢走之前就把人招了。 现在他 15 岁，为了兼顾学业，每周只能工作 18 小时。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 1.4万 · 组织与人事] 14岁少年没找工作，被前GitHub CEO抢先招走，每周只干18小时"
-    },
-    {
-      "title": "美国客服时薪21.53美元，语音AI只要3美元就能接管70%真活",
-      "summary": "语音 AI 今年直接算起人力账：美国人工客服每小时 21.53 美元，全双工模型只要 3 到 4.80 美元，还能搞定约 70% 的真实支持任务。SemiAnalysis 分析指出，Google、OpenAI 和 xAI 今年在该类任务上的得分大致翻倍，投资者已开始直接拿劳动力预算给语音 AI 定价。",
-      "reads": "3.0万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "OpenAI 和 Thinking Machines 采用响应式全双工模型配独立后台推理模型，将实时交互与长任务推理解耦；Boson 支持在语音模型内直接推…",
-        "多数语音智能体目前仍依赖「语音转文本→LLM→文本转语音」级联架构，优化后响应可低于 1 秒，但仍远高于人类对话轮次间约 200 毫秒的间隔，且停顿、打断和…",
-        "全双工模型虽能直接学习自然交互行为，但企业仍青睐级联架构，主要看重后者成本更低，以及对转录、推理、工具调用和响应的更高可见性与控制力。",
-        "在开源侧，SGLang Omni 因在处理通话打断和让模型决定何时发声等自然交互细节上的表现，被 SemiAnalysis 点名推荐。"
-      ],
-      "quote": {
-        "who": "SemiAnalysis",
-        "role": "",
-        "said": "模型在处理真实客服任务方面越来越强。这些通话引出了个人助手的一个更广泛的问题：你怎么知道什么时候该听，什么时候该说，什么时候该让别人插话？ 在开源领域，SGLang Omni 在让通话感觉自然这方面做得非常出色。这两篇帖子都值得读，从处理打断到让模型决定说什么。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 3.0万 · 模型与能力] 美国客服时薪21.53美元，语音AI只要3美元就能接管70%真活"
-    },
-    {
-      "title": "死对头步调一致！Anthropic和OpenAI赶在2027年中前加速抗量子迁移",
-      "summary": "当前互联网标准刚被发现存在漏洞，Anthropic 和 OpenAI 就宣布要加速系统升级。两家公司在周六表示，将把系统向后量子密码学标准的迁移提速，目标在 2027 年上半年结束前完成。据彭博社报道，这波加速迁移正是为了应对现行互联网标准暴露出的漏洞。",
-      "reads": "6.0万",
-      "ago": "11 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "Anthropic 和 OpenAI 周六表示，鉴于当前互联网标准中发现的漏洞，他们将在 2027 年上半年结束前加速其系统向后量子密码学标准的迁移。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 6.0万 · 政策与安全] 死对头步调一致！Anthropic和OpenAI赶在2027年中前加速抗量子迁移"
+      "line": "[榜第12位 · 16万 · 产品与生态] 谷歌修好Gemini 4 Neon缓存，未命中成本占比从80%腰斩"
     },
     {
-      "title": "点个汉堡家庭住址就漏了！外卖平台DoorDash遭AI工具攻破",
-      "summary": "点个汉堡，陌生人可能就知道你住哪儿了。美国外卖平台 DoorDash 披露，黑客利用 AI 工具入侵了客户数据，用户的姓名、邮箱、电话号码乃至家庭住址都可能已经被拿走。媒体人 Mario Nawfal 转述了这一消息，提醒点过外卖的用户个人信息恐已卷入其中。",
-      "reads": "2.2万",
-      "ago": "7 小时前",
+      "title": "OpenAI和Anthropic联手自曝：未发布AI独立挖出互联网加密弱点",
+      "summary": "OpenAI和Anthropic的未发布前沿模型，各自独立发现了保护互联网的加密算法数学弱点。两家死对头随后秘密通报美国政府、限制访问并拒绝公开具体发现过程，且已将自身安全升级提前数年至2027年上半年。据双方联合声明及The Decoder报道，目前暂无迫在眉睫的公共威胁，新后量子标准也不受影响。",
+      "reads": "32万",
+      "ago": "20 小时前",
       "category": "政策与安全",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "此次发现的弱点涉及保护敏感通信和数字系统的密码学，且在底层已存在多年。",
+        "12月2日，NSA敦促立即加速转向后量子加密。",
+        "OpenAI和Anthropic计划在2027年上半年（年中）前将各自系统迁移至NIST后量子标准，升级窗口比原计划提前数年。",
+        "两家公司已限制相关发现的访问权限，具体受影响的算法名称及模型发现弱点的过程仍属机密。"
+      ],
       "quote": {
-        "who": "Mario Nawfal",
+        "who": "The Decoder",
         "role": "",
-        "said": "🇺🇸 DoorDash 称黑客利用 AI 工具入侵客户数据，所以你的信息可能也在其中。 他们获取了姓名、邮箱、电话号码，甚至家庭住址。 所以你点了个汉堡，现在陌生人可能知道你住哪儿了。 作者：Daniyal"
+        "said": "OpenAI 和 Anthropic 证实，未发布的 AI 模型发现了互联网加密的弱点，促使 2027 年中进行升级 在一份联合声明中，OpenAI 和 Anthropic 首次正式确认，其未发布的模型发现了互联网加密部分环节的漏洞。新消息是具体的截止日期：双方都计划在 2027 年中之前将其系统迁移至 NIST 后量子标准。哪些算法受影响仍属机密。文章《OpenAI 和 Anthropic 证实，未发布的 AI 模…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 2.2万 · 政策与安全] 点个汉堡家庭住址就漏了！外卖平台DoorDash遭AI工具攻破"
+      "line": "[榜第13位 · 32万 · 政策与安全] OpenAI和Anthropic联手自曝：未发布AI独立挖出互联网加密弱点"
     },
     {
-      "title": "把AI锁起来就是极权！LeCun力挺开放模型，拿C4配方硬刚威胁论",
-      "summary": "把AI锁在少数几家手里，就像全世界只准3家公司印书出报，这是图灵奖得主、AMI Labs创始人Yann LeCun对闭源路线的最新炮轰。针对开放模型泄露危险配方的质疑，他拿C4炸药举例：有配方不代表你能造出来还不炸死自己，造生物武器更得靠博士团秘密干几年。在他看来，善意者人多工具好，长远看AI只会让软件更安全。",
-      "reads": "2.6万",
+      "title": "标准报告漏掉的2.3厘米肿瘤，被剑桥AI从普通肺癌CT里揪出来了",
+      "summary": "在近4000人的真实筛查试验中，剑桥大学AI仅凭吸烟者查肺癌用的普通低剂量CT，就在93.4%特异性下抓出全部13例确诊肾癌，还捡回一个标准报告漏掉的2.3厘米肿瘤。有海外博主转述这篇《Nature Health》论文称，它在低剂量扫描上击败了多数受测放射科医生。团队模拟显示，引入AI后筛查成本可降44%、辐射减少29%。",
+      "reads": "3.3万",
       "ago": "8 小时前",
-      "category": "政策与安全",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "LeCun认为开放模型是构建多样化AI助手生态的唯一途径，其必要性堪比新闻界的多样性，并提及Project Tapestry是朝该方向的尝试之一。",
-        "他反问安全质疑者，拥有配方不等于有能力制造武器且愿意冒险伤人，照此逻辑难道要把所有化学、病毒学和传染病教科书都定为非法。",
-        "他指出制造生物武器门槛极高，需要一支博士团队耗时多年开展实际实验且极难保密，还要说服他们躲到偏远国家，光是人员失踪就会引起亲友、同事和导师的警觉。",
-        "针对恶意者利用技术的担忧，他强调同样的技术也掌握在人数更多、学历更高、更有才华、资金和工具更充足的「善意个体」手中。"
+        "肾癌在仍可治愈的早期阶段很少引起症状，且目前临床上没有血液检测手段。",
+        "转述该研究的博主认为，每一次肺癌筛查扫描都应该附带肾脏检查。",
+        "另有评论指出，相关技术通过物理空间配准绕过人眼对模糊底片的认知瓶颈，挖掘临床图像中的隐匿特征。"
       ],
       "quote": {
-        "who": "Yann LeCun",
+        "who": "Phoenix Yin",
         "role": "",
-        "said": "你的说法适用于有史以来发明的每一项技术。 但那些“恶意动机者”可用的技术，同样也掌握在“善意个体”手中，而后者通常人数更多、教育程度更高、更有才华、资金更充足，工具也更好。 从长远来看，AI 将开启一个新时代，软件将比过去安全得多。"
+        "said": "AI 已经突破人类肉眼的物理极限，正式接管了生命探测的最前线！ 这次，AI 直接从普通体检的模糊底片里，把所有早期肾癌，甚至连专家都看漏的肿瘤全部揪了出来——智能给人类装上了一双能提前几年预知死神降临的透视。而 RADAR 利用物理空间配准，让机器从物理真实里学习，绕过了人类肉眼的认知瓶颈。 人类的生物感官不再是衡量可见与不可见的尺度，AI 可以直接帮人类打开原本处于物理盲区里的暗数据。 我认为，计算科学已经接管了生…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 2.6万 · 政策与安全] 把AI锁起来就是极权！LeCun力挺开放模型，拿C4配方硬刚威胁论"
+      "line": "[榜第14位 · 3.3万 · 模型与能力] 标准报告漏掉的2.3厘米肿瘤，被剑桥AI从普通肺癌CT里揪出来了"
     },
     {
-      "title": "马斯克在线求租GPU：急寻外部算力跑Grok，把Colossus 2超算全留给训练",
-      "summary": "SpaceX 正急切向全网「求租」GPU，呼吁有空闲算力的人联系他们，只为把 Colossus 2 超级计算机全部留给模型训练，改用外部算力跑 Grok。据 Wall St Engine 转述马斯克的表态，AI 芯片租赁市场正明显分化：约 5000 卡以下的小集群在降价，大集群租金却显著上涨。",
-      "reads": "8.9万",
-      "ago": "14 小时前",
-      "category": "资本与算力",
+      "title": "谷歌DeepMind甩出近2.8万篇Lean论文，今年就占5400多篇",
+      "summary": "近2.8万篇横跨2008至2026年的论文，被谷歌DeepMind打包成Lean库PaperLib甩上GitHub，远超OpenAI十月发布的722篇。有开发者晒出这波更新并称「全由AI完成」，专门补齐Mathlib缺口。随着AI审计在数学论文里接连挖出错误，也有学者提醒这与加密协议漏洞同步出现并非巧合。",
+      "reads": "3.5万",
+      "ago": "9 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "SemiAnalysis 此前数据显示，11 月英伟达顶级芯片租赁价格出现 10% 的月度下跌，为多份合同首次降价。"
+        "PaperLib收录的论文中，仅2026年的论文就超过5400篇；相比之下，OpenAI十月发布的722篇论文里不到一半附带Lean代码。",
+        "由于官方库Mathlib仅覆盖一小部分研究级数学，以往形式化新论文前必须先重建前置理论，PaperLib旨在为人类和AI验证新结果提供现成地基。",
+        "斯坦福数论学者Jared Duker Lichtman指出，数学论文中发现错误与加密协议漏洞同时出现绝非巧合，并认同「证明即程序」的视角。",
+        "围绕这波形式化浪潮，中文社区有观点担忧：当AI将论文译为数万行Lean 4代码或生成数亿步暴力证明，人类学者将无法逐行核查，理解力会被踢出验证闭环。"
       ],
       "quote": {
-        "who": "Wall St Engine",
+        "who": "Jared Duker Lichtman",
         "role": "",
-        "said": "ELON MUSK 称 SPACEX 看到大型集群的 AI 芯片租赁价格“显著”上涨，而 5000 块 GPU 以下的小型集群价格却在下跌 他说 $SPCX “迫切”想要租赁更多算力来运行 Grok，以便将其 Colossus 2 超级计算机全部用于训练，并呼吁任何有空闲算力的人联系他们 此前 SemiAnalysis 指出，NVIDIA 顶级芯片的租赁价格在 11 月下跌了 10%，这是许多合同的首次月度下跌"
+        "said": "对，而且证明即程序"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 8.9万 · 资本与算力] 马斯克在线求租GPU：急寻外部算力跑Grok，把Colossus 2超算全留给训练"
+      "line": "[榜第15位 · 3.5万 · 模型与能力] 谷歌DeepMind甩出近2.8万篇Lean论文，今年就占5400多篇"
     },
     {
-      "title": "谷歌Gemini 4 Neon两周破100万亿Token，连月费百美元的Ultra订阅都翻倍了",
-      "summary": "谷歌 Gemini 4 Neon 上线仅约两周，API 累计 Token 用量就突破 100 万亿，达成速度比谷歌此前任何模型快 50%。更实在的是，自 Gemini 4 发布以来，Google AI Ultra 付费订阅用户翻了一倍以上，连马斯克都评价这一里程碑「超级令人印象深刻」。",
-      "reads": "6.3万",
-      "ago": "13 小时前",
+      "title": "不会系统编程，他用Claude手搓开源OS，直接复活老款Lumia 735",
+      "summary": "一位没有系统编程背景的开发者，靠 Claude 构建出免费开源移动操作系统 Cheip OS，成功让老款 Lumia 735 重获新生。据外媒转述的 Reddit 帖子，这套系统采用 Rust 编写界面，内置约 20 个应用，并支持运行 Android 应用与 OTA 空中升级。",
+      "reads": "5.2万",
+      "ago": "11 小时前",
       "category": "产品与生态",
       "source": "新智元",
-      "bullets": [
-        "谷歌 CEO Sundar Pichai 明确表示，100 万亿为开发者 API 用量，需注意 Token 消耗并不直接等同于营收。",
-        "谷歌编码工具 Antigravity 的日活跃用户增长超过 60%，Gemini App 使用量也创下历史新高。",
-        "据 9to5Google 报道，Google AI Ultra 订阅套餐定价为每月 100 美元，付费用户翻倍比单纯的 Token 数量更具含金量。",
-        "在 AI 概念股经历艰难一周的背景下，谷歌自身技术栈的调用量与订阅规模仍在快速攀升。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Milk Road AI",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "$GOOGL 的 Gemini 4 Neon 在 Google API 上的 Token 用量刚突破 100 万亿，距发布仅约两周。 CEO Sundar Pichai 表示，这一速度比 Google 此前任何模型都快 50%。 Google 编码工具 Antigravity 的日活跃用户增长超过 60%，自 Gemini 4 发布以来，付费 Google AI Ultra 订阅量翻了一番以上，Gemini 应用的使…"
+        "said": "一位非系统程序员开发者利用 Claude 构建了 Cheip OS，这是一个免费、开源的移动操作系统，让老款 Lumia 735 重获新生，具备 Rust 界面、约 20 个应用、Android 应用支持以及空中升级功能。 Reddit:"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 6.3万 · 产品与生态] 谷歌Gemini 4 Neon两周破100万亿Token，连月费百美元的Ultra订阅都翻倍了"
+      "line": "[榜第16位 · 5.2万 · 产品与生态] 不会系统编程，他用Claude手搓开源OS，直接复活老款Lumia 735"
     }
   ],
   "board_count": 16,
