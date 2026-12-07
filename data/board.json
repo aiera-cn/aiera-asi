@@ -3,15 +3,15 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-07 07:15:42 +0800",
+  "fetched_at": "2026-12-07 15:52:59 +0800",
   "today": "12/07",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
       "title": "让OpenAI智能体Dots帮忙省钱，有用户被劝退订ChatGPT",
       "summary": "花钱订阅 ChatGPT Plus 让 AI 帮忙省钱，结果智能体 Dots 反手建议退订 ChatGPT、改买 Claude。这是 OpenAI CEO Sam Altman 推介 Dots 省钱功能后出现的戏剧性一幕，总裁 Greg Brockman 也跟进背书称 Dots 省下的钱能超过订阅费。不过从个别用户晒出的实测来看，也有人的 Claude 订阅直接被它取消了。",
-      "reads": "109万",
-      "ago": "1 小时前",
+      "reads": "132万",
+      "ago": "10 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -28,338 +28,361 @@
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 109万 · 产品与生态] 让OpenAI智能体Dots帮忙省钱，有用户被劝退订ChatGPT"
+      "line": "[榜第1位 · 132万 · 产品与生态] 让OpenAI智能体Dots帮忙省钱，有用户被劝退订ChatGPT"
     },
     {
-      "title": "OpenAI总裁突然提「品味」，自家语音负责人直接懵了：这咋发生的？",
-      "summary": "OpenAI 总裁 Greg Brockman 突然发帖只写了四个词：「品味、视野、自主性、判断力」。连 OpenAI 语音负责人 Ananth 都转发纳闷「怎么突然提『品味』了」，还有爆料账号调侃这刚好是受众列出的四件 OpenAI 没有的东西。也有评论认为这是被敲醒的信号，押注传闻中的下一代 Astra（GPT-6.3）将补齐短板。",
-      "reads": "129万",
-      "ago": "3 小时前",
-      "category": "组织与人事",
+      "title": "微调答对题不等于懂物理，LeCun连发三帖拆解大模型自回归死穴",
+      "summary": "大模型微调后能答对物理题，但在图灵奖得主、AMI Labs 创始人 Yann LeCun 看来，这根本不算理解现实世界。他连发三帖指出，当今 AI 能力极其有限，连最简单的日常任务都胜任不了，真正开始理解物理世界的是非生成式「世界模型」，而不是一旦吐出结束符就无法回头的自回归 LLM。",
+      "reads": "4.0万",
+      "ago": "48 分钟前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "有自称 GPT-6 前铁粉的评论者吐槽 GPT-6.2「简直是降级」，但类比 Anthropic 在 Opus 5 失利后靠 Opus 5.5 找回实力，看…",
-        "部分社区账号借该帖预测 AI 圈本周或迎多款新品，并猜测除了 GPT-6.3 外，还可能有 Opus 5.6、Sonnet 5.6 等迭代。"
+        "LeCun 以霍金为例指出，霍金拥有异常强大的现实心智模型，无需写下数学公式就能直觉出物理定律，这种智能完全超出当今 AI 的能力范围。",
+        "针对世界模型，LeCun 强调最优秀的版本是非生成式的，预测的是连续抽象表示，而非离散符号。",
+        "在自回归机制上，他解释模型一旦生成「<eos>」结束符便无法回溯；若在结束前强行假装回溯，只会吐出更多 token，反而增加偏离可接受答案集合的概率。",
+        "他指出让大模型生成多个答案再择优，本质上已不是纯自回归预测，而是他一直倡导的「通过搜索推理」（inference-by-search），目前编程与数学领域都…"
       ],
       "quote": {
-        "who": "🍓🍓🍓",
+        "who": "Yann LeCun",
         "role": "",
-        "said": "我们让受众列举四件 OpenAI 没有的东西。"
+        "said": "这是个非常常见的误解，我已经解释过无数次了。 自回归 Token 预测器是一个接一个地生成 Token，并用一个 <end-of-sentence> Token 来终止字符串。 一旦生成了 <eos> Token，就无法回头了。 你可以让 LLM 在生成 <eos> 之前假装回溯，但这会产生更多的 Token，从而增加偏离可接受答案集合的概率。 你也可以让 LLM 生成大量不同的答案，然后从中挑选最好的一个。 但那样…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 129万 · 组织与人事] OpenAI总裁突然提「品味」，自家语音负责人直接懵了：这咋发生的？"
+      "line": "[榜第2位 · 4.0万 · 模型与能力] 微调答对题不等于懂物理，LeCun连发三帖拆解大模型自回归死穴"
     },
     {
-      "title": "AI堆算力真能破加密？NSA秘密撤回多款模型，三巨头已停手",
-      "summary": "OpenAI、Anthropic 和谷歌已应 NSA 要求冻结所有密码学研究，多款未发布的前沿模型更被悄悄撤回。据路透社与 Axios 报道，三家实验室告知美方，AI 在复杂数学上的进展远超预期——虽未破解现代加密，但堆够算力现在就有可能做到。NSA 正考虑出台新规收紧管控，业内甚至猜测 GPT-6 Astra 当初的漫长延期也与此有关。",
-      "reads": "16万",
-      "ago": "55 分钟前",
-      "category": "政策与安全",
+      "title": "OpenAI赚钱慢了，软银信用风险飙至2009年来最高",
+      "summary": "软银的信用风险已飙升至2009年以来的最高水平，重仓AI的回本能力正遭遇市场新质疑。据彭博社分析，这一变化源于OpenAI营收增速放缓，让外界担忧这家日本科技投资机构能否收回在人工智能领域的巨额押注。",
+      "reads": "3.5万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "Anthropic 已于 10 月停止相关密码学研究，谷歌于 11 月停止，OpenAI 也已冻结所有同类研究。",
-        "NSA 正考虑实施三项全面限制，包括要求 AI 行业密码学从业者持有美国政府安全许可、限制公开模型发现加密弱点的能力，以及重大发现公开前须先经 NSA 审查…",
-        "NSA 已将上述拟议规则分享给 AI 公司，但目前尚不清楚各家作何回应，部分规则后续可能还需美国商务部介入。",
-        "三家实验室中不乏非美国公民的知名研究员，业内人士指出他们获取美国政府安全许可将非常困难甚至不可能。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Andrew Curran",
+        "who": "Techmeme",
         "role": "",
-        "said": "Sam Altman:"
+        "said": "分析：随着 OpenAI 营收增速放缓，市场担忧其能否收回巨额 AI 投资，软银信用风险升至 2009 年以来最高水平 (Takahiko Hyuga / Bloomberg) (访问 Techmeme dot com 获取链接和完整背景！)"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 16万 · 政策与安全] AI堆算力真能破加密？NSA秘密撤回多款模型，三巨头已停手"
+      "line": "[榜第3位 · 3.5万 · 资本与算力] OpenAI赚钱慢了，软银信用风险飙至2009年来最高"
     },
     {
-      "title": "100% AI生成作品一分不给！YouTube将停付版税，保护人类创作者收入",
-      "summary": "纯AI内容在YouTube上可能要断粮了：平台将停止为100% AI生成的作品支付版税，用来保护人类创作者的收入。微软AI CEO Mustafa Suleyman转发了这一进展并直言很有意思，还顺手抛出一个问题——这套规则接下来还该用到哪些地方？",
-      "reads": "14万",
-      "ago": "5 小时前",
+      "title": "给牛戴太阳能AI项圈估值20亿美元，Peter Thiel投的公司准备出海了",
+      "summary": "给牛戴上太阳能AI智能项圈，再配上专门的牛棚设施，这门听起来很接地气的养牛生意已经撑起了20亿美元估值。据Bloomberg报道，这家由Peter Thiel支持的新西兰农业科技公司正计划进一步扩张，把自家的AI养牛方案推向全球最大的几个养牛市场。",
+      "reads": "3.8万",
+      "ago": "2 小时前",
       "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "该公司的AI智能项圈采用太阳能供电，主要用于监测牛只的健康状况与位置"
+      ],
       "quote": {
-        "who": "Mustafa Suleyman",
+        "who": "Bloomberg",
         "role": "",
-        "said": "YouTube 将停止为 100% AI 生成的作品支付版税。这是一个保护人类收入的有趣进展。我想知道这还应该在哪些地方应用？"
+        "said": "一家由 Peter Thiel 支持的 20 亿美元新西兰农业科技公司，旨在将太阳能 AI 智能项圈推向全球最大的牛市场： 📷: Victor Staaf/Bloomberg"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 4,
-      "line": "[榜第4位 · 14万 · 产品与生态] 100% AI生成作品一分不给！YouTube将停付版税，保护人类创作者收入"
+      "line": "[榜第4位 · 3.8万 · 产品与生态] 给牛戴太阳能AI项圈估值20亿美元，Peter Thiel投的公司准备出海了"
     },
     {
-      "title": "微软AI数据中心62台燃气发电机昼夜狂转，半夜震墙把新泽西居民逼上法庭",
-      "summary": "半夜睡着觉，家里的墙却在跟着震——新泽西州居民一纸诉状把微软告上了法庭。据 zerohedge 转述，微软旗下 AI 数据中心全天候运行着 62 台燃气发电机，昼夜不停的运转引发夜间墙体震动，算力基建与周边居民生活正式爆发冲突。",
-      "reads": "7.7万",
-      "ago": "4 小时前",
-      "category": "政策与安全",
+      "title": "不用写一行编排代码，开源工具icm-architect把文件夹变成Agent工作流",
+      "summary": "想让 AI 编程助手按步骤干活，现在连编排代码都不用写了。开源工具 icm-architect 直接把任意流程转成编码智能体可运行的文件夹结构，已在 GitHub 放出。该工具由开发者 0xMarioNawfal 发布，靠最基础的文件目录就能驱动主流编程助手跑通流程。",
+      "reads": "4.2万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "通过编号文件夹设定任务执行顺序，并利用 Markdown 文件保存运行状态。",
+        "支持 Claude Code、Codex、Gemini CLI、Cursor 和 Copilot 主流编程助手。",
+        "除新建流程外，也支持直接重组用户现有的文件夹目录。"
+      ],
       "quote": {
-        "who": "zerohedge",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "夜间墙体震动：新泽西居民起诉 Microsoft，因 AI 数据中心全天候运行 62 台燃气发电机"
+        "said": "icm-architect 能将任何流程转化为你的编码智能体可以运行的文件夹结构，无需编排代码。 → 编号文件夹设定顺序，markdown 文件保存状态 → 支持 Claude Code、Codex、Gemini CLI、Cursor 和 Copilot → 也可以重组你已有的文件夹 GitHub:"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 5,
-      "line": "[榜第5位 · 7.7万 · 政策与安全] 微软AI数据中心62台燃气发电机昼夜狂转，半夜震墙把新泽西居民逼上法庭"
+      "line": "[榜第5位 · 4.2万 · 产品与生态] 不用写一行编排代码，开源工具icm-architect把文件夹变成Agent工作流"
     },
     {
-      "title": "AI被曝算力够或破加密，美政府急喊暂停，多款未发布模型遭撤回",
-      "summary": "前沿AI在复杂数学上的进展远超预期，已惊动NSA出手踩刹车，政府甚至拒绝或撤回多款未发布模型。Axios披露，OpenAI、Anthropic和Google此前告知NSA，算力充足时AI「可能」破解加密，特朗普政府随后要求暂停相关工作。路透社称NSA还考虑对敏感破译研究人员设安全许可，并优先看重大成果。",
-      "reads": "2.4万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
+      "title": "突发数据泄露！日本今年最大IPO搁浅，6.5亿美元上市计划踩刹车",
+      "summary": "原定成为2026年日本最大规模的IPO在临门一脚踩下急刹车。日本HR软件巨头WHI Holdings因突发数据泄露事件，正式推迟了约6.52亿美元的上市计划，给背后的贝恩资本与新加坡政府投资公司（GIC）泼了盆冷水。",
+      "reads": "2.1万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "目前尚无任何AI实际破解加密，也不清楚是否所有相关公司都已暂停工作。",
-        "消息人士称，Anthropic自10月起已搁置相关工作，Google则于11月暂停了密码学研究。",
-        "NSA一直在悄悄审查尚未发布的AI模型，并试图放缓前沿AI的开发节奏。",
-        "路透社指出，拟议中的安全许可规则将是1990年代以来美国对密码学最严格的限制，但目前尚不确定这些提案是否属于正式要求及将如何执行。"
+        "WHI Holdings推迟的上市计划规模约6.52亿美元，原本锁定了2026年日本最大IPO的头衔。",
+        "该上市项目背后资方包括贝恩资本（Bain Capital）和新加坡政府投资公司（GIC）。",
+        "推迟主因系近期发生的数据泄露事件破坏了既定上市进程。"
       ],
       "quote": {
-        "who": "International Cyber Digest",
+        "who": "Techmeme",
         "role": "",
-        "said": "‼️ 更新：路透社报道，NSA 正在考虑对从事敏感代码破解工作的 AI 研究人员实施美国安全许可制度。 据两名消息人士称，该机构还将率先获取有关加密领域重大 AI 发现的信息。 他们补充说，谷歌已于 11 月暂停了其密码学研究。 路透社称，这项许可规则将是自 1990 年代以来美国对密码学最严格的限制。目前尚无法确定这些提案是正式要求还是将如何执行。一名消息人士称，Anthropic 自 10 月以来一直处于搁置状态…"
+        "said": "申报：日本 HR 软件提供商 WHI Holdings 推迟了原定成为 2026 年日本最大 IPO 的计划，因为数据泄露导致约 6.52 亿美元的上市计划搁浅 (@yasutaka_tamura / Bloomberg) (访问 Techmeme dot com 获取链接和完整背景！)"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 6,
-      "line": "[榜第6位 · 2.4万 · 政策与安全] AI被曝算力够或破加密，美政府急喊暂停，多款未发布模型遭撤回"
+      "line": "[榜第6位 · 2.1万 · 资本与算力] 突发数据泄露！日本今年最大IPO搁浅，6.5亿美元上市计划踩刹车"
     },
     {
-      "title": "苹果为啥不敢让AI接管iPhone？背后卡着两笔每年200亿美元的账",
-      "summary": "AI时代苹果不用干掉iPhone，真正该动刀的是停滞在过去的软件。彭博记者Mark Gurman在Power On专栏指出，iPhone硬件很棒，苹果该像20年前把MacOS变成iOS那样为AI重塑系统。但用AI智能体取代App，可能会危及每年超200亿美元的App Store业务和约200亿美元的Google搜索协议收入。",
-      "reads": "14万",
-      "ago": "7 小时前",
+      "title": "不用账号也能本地跑大模型，开源工具Strata一键安装，直连Claude Code",
+      "summary": "开源工具 Strata 现已推出，不用注册账号就能在自己电脑上一键安装并运行大型 AI 模型，且完全免费。据 0xMarioNawfal 介绍，该工具已在 GitHub 开源，支持跨平台硬件与主流命令行编程工具接入。",
+      "reads": "4.8万",
+      "ago": "4 小时前",
       "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "支持 Windows、Linux 和 Mac 三大桌面系统一键安装。",
+        "兼容 Intel、AMD、Nvidia 和 Apple 硬件。",
+        "可接入 Claude Code、Codex CLI 和 OpenCode。"
+      ],
       "quote": {
-        "who": "Mark Gurman",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "Apple 有财务上的理由保持犹豫。用 AI 智能体取代 App 可能会危及它每年超过 200 亿美元的 App Store 业务，以及它从 Google 搜索协议中获得的每年约 200 亿美元收入。"
+        "said": "Strata 让你在自己的电脑上运行大型 AI 模型，支持 Windows、Linux 和 Mac 的一键安装。 → 兼容 Intel、AMD、Nvidia 和 Apple 硬件 → 可接入 Claude Code、Codex CLI 和 OpenCode → 免费、开源、无需账号 GitHub:"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 7,
-      "line": "[榜第7位 · 14万 · 产品与生态] 苹果为啥不敢让AI接管iPhone？背后卡着两笔每年200亿美元的账"
+      "line": "[榜第7位 · 4.8万 · 产品与生态] 不用账号也能本地跑大模型，开源工具Strata一键安装，直连Claude Code"
     },
     {
-      "title": "Google、OpenAI已暂停研究，NSA拟立90年代以来最严AI密码限令",
-      "summary": "AI公司搞密码学研究，以后可能得先拿政府安全许可，重大破译成果还得让美国国家安全局（NSA）优先过目。路透社援引两位知情人士称，NSA正考虑对AI驱动的密码学研究实施全面限制，若落地将是自1990年代以来美国对密码技术最严格的管控。此前，Google、OpenAI和Anthropic已应NSA要求暂停相关研究。",
-      "reads": "2.0万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
+      "title": "AI聊天别再糊一墙纯文本，开源OpenUI让模型流式直出真实组件",
+      "summary": "受够了AI每次回答都甩出一大段纯文本，开源生成式UI套件OpenUI试图让模型边流式输出、前端边渲染出真实组件。团队自称其紧凑语言OpenUI Lang比JSON省下多达67%的Token，但该数据仅为内部自测，且转述帖文只读了README、尚未实际跑通代码。项目采用MIT协议，README还特别打假称绝无官方代币，谨防借名诈骗。",
+      "reads": "4.0万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "核心机制是让模型流式输出名为OpenUI Lang的紧凑UI语言，应用在接收答案的同时实时渲染为界面组件。",
+        "一套核心代码同时支持React、Vue、Svelte和Angular四大前端框架，其中React版本额外自带现成组件与聊天界面。",
+        "开发者可通过npx @openuidev/cli@latest create --name genui-chat-app命令一键初始化体验项目。",
+        "项目采用MIT开源许可证，转述者明确标注本次信息仅基于README文档阅读，并未实际运行验证代码。"
+      ],
       "quote": {
-        "who": "Bloomberg",
+        "who": "0xMarioNawfal",
         "role": "",
-        "said": "路透社援引两名知情人士报道，美国国家安全局正在考虑对 AI 公司利用 AI 进行的密码学研究实施全面限制"
+        "said": "大多数 AI 应用还是回一大段纯文本。 OpenUI 是一个用于“生成式 UI”的开源（MIT）套件。模型流式输出一种紧凑的 UI 语言 OpenUI Lang，你的应用会在答案生成的同时将其渲染为真实组件。核心支持 React、Vue、Svelte 和 Angular，React 还有现成的组件和聊天界面。你可以用 npx @openuidev/cli@latest create --name genui-chat…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 8,
-      "line": "[榜第8位 · 2.0万 · 政策与安全] Google、OpenAI已暂停研究，NSA拟立90年代以来最严AI密码限令"
+      "line": "[榜第8位 · 4.0万 · 产品与生态] AI聊天别再糊一墙纯文本，开源OpenUI让模型流式直出真实组件"
     },
     {
-      "title": "黄仁勋没犯罪！美司法部长称英伟达并非Megaspeed调查目标",
-      "summary": "黄仁勋和英伟达都没犯罪，也不是 Megaspeed 案的调查目标。据媒体 Wall St Engine 转述，美国司法部长 Todd Blanche 公开表态，称司法部目前没有任何证据表明英伟达或其 CEO 黄仁勋存在犯罪行为，还评价到目前为止，英伟达一直是一家「优秀的企业公民」。",
-      "reads": "7.0万",
+      "title": "谷歌给Antigravity塞了200个动画智能体！被曝瞄准Grok Bot",
+      "summary": "谷歌最新 Antigravity 构建版本被曝加入名为 PixelBots 的 AI 智能体，一口气塞进 200 种自定义动画头像。爆料推测它或瞄准 Dots 与 Grok Bot，不过正式命名尚未确定。另一边，Josh Woodward 透露谷歌工程师用 Gemini 4 重写 Gemini iOS 聊天视图控制器，把 6.4 万行代码砍到 6 千行。",
+      "reads": "9.9万",
       "ago": "6 小时前",
-      "category": "政策与安全",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "200 个 PixelBot 头像各自配有专属名称，以及 Ember、Ice 或 Aurora 三种背景特质之一。",
+        "最新构建还包含侧边栏实现逻辑、状态动画与标签系统，此前 Antigravity 已支持用户配置智能体的头像、名称和目标。",
+        "Josh Woodward 称该次重写让代码量减少 90%、各项指标全面提升，目前整个 Gemini 应用内还有多个类似重写正在推进。",
+        "爆料称 Gemini 应用的底层重写虽在进行中，但整体用户体验预计将保持不变。"
+      ],
       "quote": {
-        "who": "Wall St Engine",
+        "who": "🚨 AI News | TestingCatalog",
         "role": "",
-        "said": "美国司法部长 Todd Blanche 表示，司法部没有证据表明 $NVDA 或其 CEO 黄仁勋犯罪。 Blanche 称，Nvidia 并非 Megaspeed 调查的目标。 “到目前为止，Nvidia 一直是一家优秀的企业公民。”"
+        "said": "这真的是本周关于 Gemini 应用的原话。 > “随着时间的推移，我们的 Gemini iOS 聊天视图控制器膨胀到了 6.4 万行代码，充满了架构债务和琐碎的小毛病。我们的一位工程师将其重写为 6 千行代码。代码量减少了 90%。各项指标全面提升。用强大的 Gemini 4 模型武装你们的工程师吧！目前我们在整个应用中正在进行多个这样的重写。更多消息即将发布！” @ joshwoodward 重写工作已经在进行中…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 9,
-      "line": "[榜第9位 · 7.0万 · 政策与安全] 黄仁勋没犯罪！美司法部长称英伟达并非Megaspeed调查目标"
+      "line": "[榜第9位 · 9.9万 · 产品与生态] 谷歌给Antigravity塞了200个动画智能体！被曝瞄准Grok Bot"
     },
     {
-      "title": "NSA拟限制AI密码学研究，三巨头或遭监管",
-      "summary": "美国国家安全局（NSA）正在权衡对人工智能公司利用AI进行密码学研究实施一系列广泛限制。据路透社援引知情人士消息，此举旨在应对AI在密码学领域可能带来的安全挑战。",
-      "reads": "1.1万",
-      "ago": "41 分钟前",
-      "category": "政策与安全",
+      "title": "AI基建刹车！Neocloud支出砍40%，微软Meta Anthropic算力告急",
+      "summary": "为微软、Meta和Anthropic提供AI算力的Neocloud（新型云服务商），预计2030年前的支出将比此前预测减少约40%。彭博社指出，融资困难、许可审批受阻以及数据中心建设挑战，是迫使这些巨头供应商大幅削减开支的主要原因。",
+      "reads": "2.0万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "消息源为路透社援引知情人士，尚未有NSA官方正式公告",
-        "具体限制范围和落地时间待定",
-        "涉及AI技术在密码学领域的应用监管动向"
+        "Neocloud是为科技巨头提供专用AI算力的新型云服务商，此次支出下调幅度高达40%。",
+        "支出削减主要源于三大瓶颈：融资渠道收紧、政府许可审批缓慢、数据中心建设进度滞后。",
+        "受影响客户包括微软、Meta Platforms和Anthropic等依赖大规模AI训练与推理的科技巨头。",
+        "这一预测调整反映了AI基础设施扩张速度可能不及此前乐观预期，行业进入理性回调期。"
       ],
       "quote": {
         "who": "Bloomberg",
         "role": "",
-        "said": "路透社援引知情人士消息称，美国国家安全局正在权衡对 AI 公司利用人工智能进行密码学研究实施一系列广泛限制"
+        "said": "为 Microsoft、Meta Platforms 和 Anthropic 等科技巨头提供 AI 算力的 Neoclouds，由于融资、许可和数据中心建设方面的挑战，预计到 2030 年的支出将比此前预测减少约 40%。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 1.1万 · 政策与安全] NSA拟限制AI密码学研究，三巨头或遭监管"
+      "line": "[榜第10位 · 2.0万 · 资本与算力] AI基建刹车！Neocloud支出砍40%，微软Meta Anthropic算力告急"
     },
     {
-      "title": "Datasette变身「AI造App工厂」！本地模型也能搓出交互仪表盘",
-      "summary": "Datasette Apps正式上线，允许用户直接在SQLite数据上构建HTML-JS交互应用，被开发者称为「Datasette版Claude Artifacts」。该功能不仅支持生成和标注图表，还完美兼容llama-server、Qwen 4等本地大模型，让私有化部署也能拥有AI辅助开发能力。",
-      "reads": "1.1万",
-      "ago": "43 分钟前",
-      "category": "产品与生态",
+      "title": "OpenAI被曝内部营收没达标，总裁发备忘录：像上市公司那样管，营收第一",
+      "summary": "在未能达成内部营收目标后，OpenAI 总裁 Greg Brockman 向员工发出备忘录，要求像上市公司那样运营公司，并将营收作为首要指标。这一内部备忘录内容由金融媒体 unusual_whales 曝光。",
+      "reads": "2.8万",
+      "ago": "3 小时前",
+      "category": "组织与人事",
       "source": "新智元",
-      "bullets": [
-        "核心机制是让用户在Datasette内部编写HTML-JS代码，并直接针对底层SQLite数据运行查询，无需额外搭建后端服务。",
-        "配套的Datasette Agent插件支持通过自然语言分析数据，并能与其他插件集成以自动生成带标注的可视化图表。",
-        "开发者实测表明，该工作流对本地LLM友好，使用llama-server和Qwen 4等开源模型即可流畅运行提示词工程与代码生成任务。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Simon Willison",
+        "who": "unusual_whales",
         "role": "",
-        "said": "@ImmuneFOMO 这是 Datasette Agent 的视频"
+        "said": "OpenAI 总裁 Greg Brockman 在内部备忘录中要求员工像上市公司那样运营公司，并将营收作为首要指标，此前 OpenAI 未能达成内部营收目标。 阅读更多："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 1.1万 · 产品与生态] Datasette变身「AI造App工厂」！本地模型也能搓出交互仪表盘"
+      "line": "[榜第11位 · 2.8万 · 组织与人事] OpenAI被曝内部营收没达标，总裁发备忘录：像上市公司那样管，营收第一"
     },
     {
-      "title": "英伟达永续合约翻红，延迟交SEC文件的盘后跌幅被一句无犯罪证据抹平",
-      "summary": "英伟达此前因延迟提交 SEC 文件带来的盘后跌幅，已被 $NVDA 永续合约在 Liquid Trading 的上涨彻底抹平。行情反转源自美国司法部长 Todd Blanche 的表态，称司法部没有证据表明英伟达或黄仁勋犯罪。该消息由媒体 Wall St Engine 转述。",
-      "reads": "4.7万",
-      "ago": "6 小时前",
-      "category": "资本与算力",
+      "title": "代码禁止人类编写审查！Databricks研究员：软件工厂才是AI时代正解",
+      "summary": "代码不能由人类编写，也不能由人类审查。Databricks研究员Yuchen Jin指出，「软件工厂」并非炒作，而是AI时代极具价值的设计理念。其核心在于通过彻底移除人类环节，倒逼构建具备严格自动化验证的智能体循环，而非盲目追求多智能体编排。",
+      "reads": "9369",
+      "ago": "48 分钟前",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "引用StrongDM定义：代码不得由人类编写，也不得由人类审查",
+        "作者认为多智能体编排或智能体集群在当今AI技术下通常是糟糕的主意",
+        "软件工厂的美妙之处在于，移除人类干预迫使系统建立严谨的自动化验证机制",
+        "Yuchen Jin补充观点：让每个工程师效率提升10倍，并不等于组织整体效率提升10倍，领导者需重构组织运作方式"
+      ],
       "quote": {
-        "who": "Wall St Engine",
+        "who": "Yuchen Jin",
         "role": "",
-        "said": "$NVDA 永续合约在 @liquidtrading 上涨，抹平了因延迟提交 SEC 文件导致的盘后跌幅。此前美国司法部长 Todd Blanche 表示，司法部没有证据表明 Nvidia 或 Jensen Huang 犯罪。"
+        "said": "@GillTanveer89 同意。让每个工程师效率提升 10 倍，并不意味着整个组织的效率也能提升 10 倍。 创始人和领导者需要从根本上重新思考，在 AI 时代他们的组织该如何运作。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 4.7万 · 资本与算力] 英伟达永续合约翻红，延迟交SEC文件的盘后跌幅被一句无犯罪证据抹平"
+      "line": "[榜第12位 · 9369 · 产品与生态] 代码禁止人类编写审查！Databricks研究员：软件工厂才是AI时代正解"
     },
     {
-      "title": "30人11个月拍完AI长片，微软AI CEO：反乌托邦未来已来",
-      "summary": "30人团队耗时11个月，用微型预算拍出了第一部AI长片《Gods Don’t Give Gifts》。微软AI CEO Mustafa Suleyman 看完首映后评价其视觉效果壮观，并认为这标志着反乌托邦未来的开启。",
-      "reads": "9739",
-      "ago": "1 小时前",
-      "category": "产品与生态",
+      "title": "AI数据中心电池供应商出事了，LG能源遭网络攻击暂停全球生产",
+      "summary": "给 AI 数据中心和电动汽车供电池的 LG 能源（LG Energy）出事了，在遭受网络攻击后已暂停全球生产。该消息由彭博社披露。",
+      "reads": "4.1万",
+      "ago": "5 小时前",
+      "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "影片《Gods Don’t Give Gifts》被描述为第一部使用AI制作的长片。",
-        "制作团队仅30人，耗时11个月，采用微型预算。",
-        "Mustafa Suleyman 称其为标志性时刻，预示明年将迎来创意浪潮。",
-        "影片呈现反乌托邦未来，视觉效果壮观且情节紧张。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Mustafa Suleyman",
+        "who": "Bloomberg",
         "role": "",
-        "said": "昨晚去看了《Gods Don’t Give Gifts》的首映，这是第一部完全用 AI 制作的长片。视觉效果壮观，它开启的那个通往极度反乌托邦未来的窗口令人难以置信。超级紧张刺激。 这绝对是一个里程碑时刻，为明年新一波创意浪潮铺平了道路。11个月，30人，微预算，对比传统 VFX 大片。 恭喜 @SaatchiEdward @Gossip_Goblin @fableshowrunner 👏"
+        "said": "为 AI 数据中心和电动汽车供应电池的 LG Energy 在遭受网络攻击后暂停全球生产"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 9739 · 产品与生态] 30人11个月拍完AI长片，微软AI CEO：反乌托邦未来已来"
+      "line": "[榜第13位 · 4.1万 · 政策与安全] AI数据中心电池供应商出事了，LG能源遭网络攻击暂停全球生产"
     },
     {
-      "title": "下载iPhone应用顺带自动装AI智能体？苹果被曝讨论建专属商店",
-      "summary": "苹果可能要为 AI 智能体单独搭一个 App Store 了。彭博社记者 Mark Gurman 透露，苹果内部已就此展开讨论；按照其中一种设想，用户今后下载 iPhone 应用时，系统还会自动安装对应的智能体，就像现在的 iMessage 扩展一样。",
-      "reads": "7.8万",
-      "ago": "7 小时前",
+      "title": "马斯克：Google AI数据牌比SpaceX好，Reddit授权OpenAI自毁长城",
+      "summary": "马斯克在访谈中坦言，Google在AI数据方面手里的牌比SpaceX好，并指出Reddit将内容授权给OpenAI损害了其长期价值。他同时重申，收购Twitter的首要原因是言论自由，而非AI数据。",
+      "reads": "1.3万",
+      "ago": "1 小时前",
       "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "马斯克预测SpaceX可能在五到六年内实现Starship无人登陆火星，以验证着陆系统。",
+        "马斯克希望2028年实现月球无人着陆，并尝试在2028年底进行载人着陆，随后大规模运送人员。",
+        "马斯克认为Reddit将内容授权给OpenAI削弱了其长期价值。",
+        "马斯克强调言论自由是他收购Twitter的第一原因，他压根没考虑过AI数据的事。"
+      ],
       "quote": {
-        "who": "Mark Gurman",
+        "who": "Fireside Alpha",
         "role": "",
-        "said": "最新：Apple 已就构建 AI 智能体 App Store 进行内部讨论。在一种设想中，下载 iPhone App 也会自动安装其关联的智能体——就像今天的 iMessage 扩展一样。"
+        "said": "*ELON MUSK：我觉得 $GOOGL 在 AI 数据上手里的牌比我们好，我想说点实话 *MUSK：我觉得把内容授权给 OpenAI 削弱了 $RDDT 的长期价值 *MUSK：言论自由是我买 Twitter 的第一原因，我压根没想过 AI 数据的事"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 7.8万 · 产品与生态] 下载iPhone应用顺带自动装AI智能体？苹果被曝讨论建专属商店"
+      "line": "[榜第14位 · 1.3万 · 产品与生态] 马斯克：Google AI数据牌比SpaceX好，Reddit授权OpenAI自毁长城"
     },
     {
-      "title": "Astra解出49道物理难题，人类专家已无法评估AI水平",
-      "summary": "Science News报道了一项研究：OpenAI的Astra在50道未发表理论物理题中解出49道，Anthropic的Opus排名第二。更令人震惊的是，当AI与专家意见不一致时，几乎每次都是专家犯了细微错误。印度国际理论科学中心的Raju表示，由于模型比最好的专家更强，人类已无法评估模型的好坏。",
-      "reads": "9227",
+      "title": "450万行代码匿名砸向普林斯顿，60年数学难题或已被AI破解",
+      "summary": "有人匿名向普林斯顿数学家发送了450万行Lean 4代码，声称解决了困扰数学界60多年的奇点消解等四大难题，且代码编译通过。目前独立审计尚未完成，尚无实验室认领该成果。",
+      "reads": "8177",
       "ago": "1 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "测试题目为50个未发表的理论物理问题，每个问题预计需要专家花费一天时间解决",
-        "OpenAI的Astra解决了49个问题，Anthropic的Opus位列第二",
-        "在AI与专家答案不一致的案例中，绝大多数情况下是专家出现了细微错误",
-        "研究者Raju在11月4日的线上研讨会上表示，这一结果完全改变了他的参考框架"
+        "代码包含38,409个文件，无sorry/axiom捷径，Bhargav Bhatt和János Kollár确认编译通过",
+        "一次性解决四大难题：正特征/混合特征奇点消解、任意维度半稳定约化、特征p弱因式分解、任意秩叶层",
+        "代码具有AI指纹，如重复证明和并行结构，且形式化陈述与Google DeepMind基准测试匹配",
+        "独立审计和完整验证尚未完成，目前仅有部分数学家确认编译通过，最终有效性待官方全面审核"
       ],
       "quote": {
-        "who": "Chubby♨️",
+        "who": "imjustnewatai",
         "role": "",
-        "said": "说到人类有多不擅长理解指数级增长，以及事情往往比预期来得更快： 一项研究给 AI 智能体出了 50 道未发表的理论物理题，每道题专家大约需要一天。OpenAI 的 Astra 解出了 49 道，Anthropic 的 Opus 排第二。Science News 报道，在几乎所有 AI 与专家意见不一致的案例中，都是专家犯了细微错误。 “我完全震惊了……这彻底改变了我的参照系，”印度班加罗尔国际理论科学中心的 Raju…"
+        "said": "有人刚刚匿名给两位传奇的 IAS/Princeton 数学家发了一封邮件，附带 450 万行 Lean 4 代码，声称解决了过去 60 年数学界最难的开放问题之一。 而且它编译通过了。 以下是用大白话解释发生了什么，以及为什么数学家们如此震惊： 想象一个充满尖锐折痕、挤压和自相交的几何形状，就像圆锥的尖端。“奇点消解”（resolution of singularities）问的是：你是否总能干净地平滑掉每一个尖锐点…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 9227 · 模型与能力] Astra解出49道物理难题，人类专家已无法评估AI水平"
+      "line": "[榜第15位 · 8177 · 模型与能力] 450万行代码匿名砸向普林斯顿，60年数学难题或已被AI破解"
     },
     {
-      "title": "造牛棚、给牛戴AI项圈，Peter Thiel投出20亿美元公司",
-      "summary": "一边造牛棚，一边给牛戴上AI项圈，新西兰这家农业科技企业已经把估值做到了20亿美元。据Bloomberg报道，这家由Peter Thiel支持的公司正准备进军全球最大的养牛市场。",
-      "reads": "2.5万",
+      "title": "AI成本一年降13倍，还敢拿最便宜模型死磕单点工作流？",
+      "summary": "AI成本正以每季度47%、每年约13倍的速度暴跌，省钱用便宜模型搭单点工作流反而容易踩坑。Ethan Mollick发文提醒，从前用Llama 4搭个编程流算精明，转眼整个任务就能被Claude Code包圆。他认为，按「等待方程」看，有时等模型变强比今天硬上不完美方案更划算。",
+      "reads": "2.6万",
       "ago": "4 小时前",
-      "category": "资本与算力",
+      "category": "模型与能力",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "Ethan Mollick引述研究指出，智能提升能降低错误率并成倍放大产出，准确率与判断力的微小优势会在长周期任务中产生复利效应，短任务里也能省去高昂的犯错…",
+        "同等性能每季度降本47%出自Epoch的基准测试估算；他同时提到Anthropic的观点，认为更强模型可将任务委派给便宜模型，在不降性能的前提下大幅省钱。",
+        "更聪明的模型更稳健、处理异常情况的能力也更强，因此不能简单把当下的「智能-成本」权衡直接外推成长期决策依据。",
+        "自动化单个任务不是未来的工作形态，廉价小模型虽仍有很大空间，但企业需要更前瞻地看待AI能力上升与成本下降。"
+      ],
       "quote": {
-        "who": "Bloomberg",
+        "who": "Ethan Mollick",
         "role": "",
-        "said": "牛棚和 AI 项圈：Peter Thiel 支持的这家价值 20 亿美元的新西兰农业科技业务旨在进军全球最大的牛肉市场"
+        "said": "公司里最大的问题之一，是往前看 AI 的发展。能力在提升，成本在下降。有时候，“等待公式”表明，与其今天去搞一个不完美且昂贵的实施方案，不如等 AI 变得更好。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 2.5万 · 资本与算力] 造牛棚、给牛戴AI项圈，Peter Thiel投出20亿美元公司"
+      "line": "[榜第16位 · 2.6万 · 模型与能力] AI成本一年降13倍，还敢拿最便宜模型死磕单点工作流？"
     }
   ],
   "board_count": 16,
