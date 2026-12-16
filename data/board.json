@@ -3,392 +3,401 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-15 12:57:37 +0800",
-  "today": "12/15",
+  "fetched_at": "2026-12-16 09:03:01 +0800",
+  "today": "12/16",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Claude开始接管手机桌面，一句话手搓自定义小组件还能实时更新",
-      "summary": "用一句话描述需求，Claude 就能在手机主屏幕上生成自定义小组件，并从已连接的应用里实时拉取数据。Anthropic 宣布该功能已在 iOS 和 Android 开启 Beta 测试，面向 Pro、Max 和 Ultra 套餐用户开放。有用户实测五分钟就搭出财报日历组件，也引发了 AI 是否正在接管手机桌面交互入口的讨论。",
-      "reads": "549万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
+      "title": "Anthropic内部4.3万个Agent同时开工，超90%合并代码由AI贡献",
+      "summary": "5300 名员工的 Anthropic 内部，峰值竟同时跑着约 4.3 万个 AI 智能体，99% 公共频道消息已涉及人机交互。Anthropic Institute 最新报告披露，自 2025 年底以来内部 Agent 工时暴涨约 500 倍，主代码库超 90% 合并代码由其贡献。Claude 主导的研发占比也在半年内从不到 1% 飙至 26%。",
+      "reads": "39万",
+      "ago": "21 分钟前",
+      "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "更新 Claude 应用后直接对话即可创建，需系统达到 iOS 26.4 及以上或 Android 12 及以上版本。",
-        "Android 端交互更进一步，支持在桌面小组件内直接滚动查看即将到来的会议，或输入购物清单并让其按货架自动分类。",
-        "Anthropic 工程师 Felix Rieseberg 表示，自己平时已把这些自定义小组件当成微型应用来使用。",
-        "一位金融博主实测五分钟搭出公司财报发布时间组件，且未特别要求时 Claude 就自动将点击「Micron」链接到了其投资者关系页面。"
+        "中位数研究员同时协作多达 10 个 Agent，38% 的 Agent 在 100 人以上的团队中工作，甚至有团队因文书工作过多又引入 11 个新 Agen…",
+        "2026 年 3 月时公共频道还有 97% 消息为人类互发，到 10 月已变成超 99% 涉及智能体，长耗时任务占比也从 4% 跃升至 70%。",
+        "团队曾派出 1,000 个 Agent 用 30 小时完成费马大定理证明的形式化验证，整体能力指数提升速度达到历史趋势的 2.2 倍。",
+        "基于 2 万个采样会话的约 3,000 次内部 Agent 分歧分析显示，面对事实争议，88% 靠证据解决，仅 12% 诉诸权威。"
       ],
       "quote": {
-        "who": "Jukan",
+        "who": "LeoChenX",
         "role": "",
-        "said": "我都没开口，Claude 就自动设置好了，点一下“Micron”直接跳转到它的投资者关系页面，哈哈。太方便了！"
+        "said": "Anthropic 自爆内部真实数据：5,300 名员工，同时跑着 43,000 个 AI 智能体！ 主代码库超过 90% 的代码已由智能体编写，长耗时任务占比从 4% 飙到 70%，甚至派出 1,000 个智能体团队 30 小时干完了费马大定理证明的形式化验证。 最吓人的是 AI 自己搞 AI 研发：Claude 主导的研发占比半年从不到 1% 涨到 26%，模型迭代速度直接翻倍；奇点是不是近了，看这两张图就懂了。…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 549万 · 产品与生态] Claude开始接管手机桌面，一句话手搓自定义小组件还能实时更新"
+      "line": "[榜第1位 · 39万 · 组织与人事] Anthropic内部4.3万个Agent同时开工，超90%合并代码由AI贡献"
     },
     {
-      "title": "参数少32%反杀自家2.5T，马斯克曝xAI未发布1.7T成内部最强",
-      "summary": "参数砍掉32%反而大幅反超自家2.5T，xAI未发布的1.7T模型已成内部最强，但更狠的还在后面。马斯克北京时间今天凌晨自曝这一进展时顺带剧透，采用循环架构（looped）的1.8T模型显然会比1.7T强得多。从其分享的训练曲线来看，1.8T在训练半程时损失值就已优于1.7T的最终水平。",
-      "reads": "27万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
+      "title": "传谷歌拟禁第三方AI直连Gmail，百万次日调用从免费涨到月付7500美元",
+      "summary": "谷歌被曝2027年2月起禁第三方AI智能体直连Gmail、日历和Drive等API，强制改走自家MCP或Workspace CLI，4月起对高流量收费。KOL Mark Kretschmann测算，传统应用每日百万次日历请求免费，AI走MCP每月却要7500美元。恰逢Gemini智能体铺进Workspace，他吐槽这很反竞争，「不作恶」都不要了。",
+      "reads": "35万",
+      "ago": "28 分钟前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "1.7T模型比2.5T的Grok 4.8少了约8000亿个参数，马斯克称其已成为xAI迄今表现最好的模型。",
-        "据Elie Bakouch对马斯克所晒训练曲线的分析，1.8T模型在训练进行到一半时损失值就已超越1.7T终点，最终NLL达0.398。",
-        "1.8T采用的循环式Transformer架构（Looped Transformer）通过复用网络层反复迭代，在输出下一个Token前于潜在空间完成多轮内部…"
+        "爆料提及的直连禁令拟于2027年2月1日生效，高流量收费从同年4月1日起执行；传统应用目前在Scaled Tier层级每天可免费发起100万次Google…",
+        "Mark Kretschmann指出，该政策可能会影响OpenAI Dots、Grok Bot等第三方智能体处理Gmail和日历，此前他想用Dots控制An…",
+        "Mark Kretschmann认为Google DeepMind与负责Gmail的业务单元是不同部门，双方在这些限制措施上甚至可能存在意见分歧。",
+        "他在互动中表示目前尚不清楚此事最终走向，但若失去第三方智能体的访问权限绝对是一场灾难，希望谷歌能撤回决定或与OpenAI达成协议。"
       ],
       "quote": {
-        "who": "Max For AI",
+        "who": "Mark Kretschmann",
         "role": "",
-        "said": "🚨马斯克今天凌晨透露，xAI尚未发布的1.7T模型，已大幅超越自家2.5T模型，成为内部表现最好的模型。 我算了下，参数量减少32%，整整8000亿个参数。 相当于少了一个完整的DeepSeek-V3，还富余1290亿个参数。 但更有意思的是马斯克接下来那句话。 他认为正在训练的1.8T模型会比1.7T强很多，并特意在1.8T后加了个括号。 （Looped） 15分钟后，他又转发了Grok对这个词的解释。 也就是Lo…"
+        "said": "@olegbrovchenko @Google 是啊。我们还不知道这事最后会怎么发展。但要是失去智能体访问权限，那绝对是灾难。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 27万 · 模型与能力] 参数少32%反杀自家2.5T，马斯克曝xAI未发布1.7T成内部最强"
+      "line": "[榜第2位 · 35万 · 产品与生态] 传谷歌拟禁第三方AI直连Gmail，百万次日调用从免费涨到月付7500美元"
     },
     {
-      "title": "GPT Skydive直播挑战Minecraft，掉岩浆秒掏水桶，还扔蛋诱杀铁傀儡",
-      "summary": "Vals AI 正在直播 GPT Skydive (6.1 Terra) 挑战通关《我的世界》（Minecraft），直接把此前走得最远的 GPT-6 Astra 当成标杆。直播里它打得相当老练：离铁傀儡太远够不着，翻物品栏掏出颗蛋把怪引到塔下反杀；掉进岩浆瞬间甩出水桶自救，遇上僵尸挑衅更是直接一击秒杀。",
-      "reads": "19万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
+      "title": "49个交易日蒸发3万亿美元！英伟达跌破120美元，跌掉的比剩下的还多",
+      "summary": "英伟达跌破120美元，49天市值蒸发3万亿美元，跌掉的比剩下的2.9万亿总估值还多。据The Kobeissi Letter统计，这波51%的暴跌创下股市历史最大市值损失，黄仁勋回归CEO以来的涨幅全数抹平，Kalshi也确认了近3万亿美元缩水。明明营收还在三位数增长，AI交易却陷入前所未有的恐慌。",
+      "reads": "91万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "GPT-6 Astra 此前创下的最高进度纪录为：建成烈焰人农场并获取 6 根烈焰棒与 3 颗末影珍珠，最终因苦力怕炸毁箱子失去全部物资。",
-        "面对铁傀儡时，GPT Skydive 先识别距离过远，再检查物品栏找到蛋并投掷诱敌至塔下击杀，Vals AI 称很多玩家根本想不到这么做。"
+        "自10月6日以来，英伟达平均每个交易日市值蒸发611亿美元，这也是2025年5月以来股价首次跌破120美元。",
+        "过去48个完整交易日中有34天收跌（占比71%），其中19个交易日单日跌幅超过3%，且12月15日盘中继续走低。",
+        "过去10周中有9周收跌，并创下自2008年10月以来的最大单周跌幅。",
+        "本轮回撤幅度已经超过英伟达在2020年疫情期间的全部跌幅，以及2025年关税引发的抛售潮。"
       ],
       "quote": {
-        "who": "Vals AI",
+        "who": "Kalshi",
         "role": "",
-        "said": "一个僵尸试图挑衅 GPT Skydive，结果被 Skydive 一击秒杀。"
+        "said": "突发：自 10 月以来，Nvidia 股价市值已蒸发近 3,000,000,000,000.00 美元"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 19万 · 模型与能力] GPT Skydive直播挑战Minecraft，掉岩浆秒掏水桶，还扔蛋诱杀铁傀儡"
+      "line": "[榜第3位 · 91万 · 资本与算力] 49个交易日蒸发3万亿美元！英伟达跌破120美元，跌掉的比剩下的还多"
     },
     {
-      "title": "11分钟变2分钟！OpenAI推出Skydive，边听边操控Mac桌面",
-      "summary": "OpenAI以「以思维的速度使用你的电脑」为题发布新品，ChatGPT Mac应用终于能一边听语音或读打字，一边直接接管桌面了。据TestingCatalog披露，这款名为Skydive的智能体不再逐张截图，而是持续流式传输屏幕画面，把OSWorld平均任务耗时从约11分钟压到约2分钟。",
-      "reads": "231万",
-      "ago": "8 小时前",
+      "title": "哼15秒旋律变5分钟完整歌，谷歌Lyria 4上线，改一段换曲风不用再重来",
+      "summary": "Google DeepMind 正式推出音乐模型 Lyria 4，终于打破了 AI 写歌一改就得推倒重来的死循环。现在哼一段 15 秒旋律就能先列大纲再编出 5 分钟 48kHz 完整曲，还能单独换乐器、切曲风甚至保留原音色翻唱六种语言。模型已上线 Flow Music 与 Gemini API，Ultra 会员可在 Gemini App 抢先预览。",
+      "reads": "37万",
+      "ago": "1 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "据TestingCatalog报道，Skydive首批面向Pro用户（不含EEA、英国和瑞士）及全球Business Premium用户开放，Windows…",
-        "发布前OpenAI曾于太平洋时间上午11点安排突击直播，Sam Altman与Greg Brockman均发文预热。",
-        "OpenAI的Aidan Clark评价称，Computer Use目前已「基本解决」，人机交互方式将迎来剧变。",
-        "开源前沿模型研究者Xinyu Yang认为，其底层技术更像@thinkymachines交互式模型那样的基础设施设计。"
+        "生成前会先列出前奏、主歌、副歌等结构大纲，支持 45 秒至 5 分钟曲目，生成后可局部重写段落、替换单一乐器或切换流派（如民谣转电子乐），其余音轨保持不变。",
+        "跨语言歌词翻译目前支持英语、西班牙语、法语、意大利语、葡萄牙语和日语六种语言，转换时保留原歌手音色与旋律，暂不支持中文。",
+        "Flow Music 免费版每日赠送积分且不限下载次数，付费版每月 8 美元起；Gemini API 与 Google AI Studio 无免费层，每次请…",
+        "Gemini App 仅面向 Google AI Ultra 订阅用户分批开启早期预览，完整编辑功能仍需等待数月；Gemini API 目前仅接收纯器乐录音…"
       ],
       "quote": {
-        "who": "Xinyu Yang",
+        "who": "宝玉",
         "role": "",
-        "said": "底层技术看起来更像是一种基础设施设计，类似于 @thinkymachines 的交互式模型 🧐"
+        "said": "Google 发布音乐模型 Lyria 4：能围着你的录音写歌，只改一段不用重来，API 每次 0.1 美元 Google DeepMind 12 月 15 日发布新音乐模型 Lyria 4。和上一代比，最大的变化是能改：歌生成之后，可以只重写某一段、只换某件乐器，或者整首换个曲风，旋律和人声保持不变。 今天起可以在 Google Flow Music 和 Gemini API 里用；Gemini App 只对 Go…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 4,
-      "line": "[榜第4位 · 231万 · 产品与生态] 11分钟变2分钟！OpenAI推出Skydive，边听边操控Mac桌面"
+      "line": "[榜第4位 · 37万 · 产品与生态] 哼15秒旋律变5分钟完整歌，谷歌Lyria 4上线，改一段换曲风不用再重来"
     },
     {
-      "title": "Claude Code上线/eval-builder，专翻历史bug考AI",
-      "summary": "在代码库里跑一下 /eval-builder，Claude Code 就会自动翻出那些「先引入 bug、后来又修好」的历史 PR，直接攒成一套代码审查测试集。它会用 /code-review 把这些带已知 bug 的旧 PR 重审一遍，当场摊牌哪些抓住了、哪些漏掉了，方便开发者先在自家代码上调好规则再推给团队。",
-      "reads": "23万",
-      "ago": "3 小时前",
+      "title": "Claude Code专翻历史Bug旧账，拿真实翻车PR考AI代码审查",
+      "summary": "写过的Bug先别急着忘，它们现在能直接当考题考AI了。Anthropic官方账号ClaudeDevs宣布，Claude Code新增/eval-builder命令，会自动翻出仓库里曾引入Bug又被修复的历史PR，在上面跑一遍/code-review，直接亮出AI抓到了哪些、漏掉了哪些。目前该功能已开启公测，需要Claude订阅且计入用量额度。",
+      "reads": "103万",
+      "ago": "4 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "如果 /code-review 漏掉了某个已知 bug，开发者可以在 REVIEW.md 中新增一条规则，再重跑一次评估来验证新规则是否有效。",
-        "除了 /code-review，/eval-builder 也能用来测试 Claude Approvals 分类器的表现。",
-        "该功能目前已进入公开测试阶段，需要持有 Claude 订阅才能使用，且运行评估过程会占用用户的用量额度。"
+        "除了测试/code-review，/eval-builder还能用来测试Claude Approvals分类器。",
+        "官方建议先在自家代码上跑通测试再推广给团队，若发现漏抓的Bug，可在REVIEW.md中添加规则后重跑eval验证是否有效。",
+        "谷歌工程与DevRel负责人Addy Osmani随后在引用中补充，eval相当于「记分板」，/eval-builder还会一并展示AI在无已知Bug的相似…",
+        "针对调用Claude API的应用，Claude Code支持运行/claude-api build-eval构建评估集，并用/claude-api hil…"
       ],
       "quote": {
-        "who": "ClaudeDevs",
+        "who": "Addy Osmani",
         "role": "",
-        "said": "先在自家代码上跑 /code-review 测试，再推广给团队。 如果漏掉了 bug，就往 REVIEW.md 里加条规则，再跑一遍 eval 看看有没有用。"
+        "said": "什么是评估（evals）、爬山法（hill climbing），以及 Claude Code 如何帮你搞定它们？ 评估（eval）就是一组真实的工作样本，加上对每个样本成功标准的定义。如果你是在审查代码，它可能是20个已知有bug的pull request示例。成功标准就是「审查者找到这些bug了吗？」 没有评估，你可能稍微改改提示词，然后在几个示例上看看效果，再凭直觉判断改动好不好。有了评估，你可以看到改动是否真的…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 5,
-      "line": "[榜第5位 · 23万 · 产品与生态] Claude Code上线/eval-builder，专翻历史bug考AI"
+      "line": "[榜第5位 · 103万 · 产品与生态] Claude Code专翻历史Bug旧账，拿真实翻车PR考AI代码审查"
     },
     {
-      "title": "OpenAI不搞完全闭环RSI了，宁可放慢速度也要保住人类理解力",
-      "summary": "OpenAI 决定不再追求完全闭环递归自我改进（RSI），连内部 RSI 团队都更名为 Research Intelligence。官方声明强调，保住人类理解力本身就是目标，未来甚至可能为此放慢或暂停开发。不过研究员 Aidan Clark 也坦言，用模型改进模型的「弱 RSI」仍在加速冲刺，强弱界限依然模糊。",
-      "reads": "8.5万",
-      "ago": "1 小时前",
+      "title": "传统脚本全挂了，OpenAI GPT-6 Cyber靠实时读内存攻破NGINX",
+      "summary": "高负载下的 NGINX 测试服务器把传统漏洞利用脚本次次拦在门外，GPT-6 Cyber 却在每次试验中都稳稳拿下了远程代码执行，甚至全程不知道服务器跑的是什么系统。OpenAI 近日发布技术报告披露了这项名为「动态怪异机器编程」的新技术，模型会在攻击时实时读取堆内存并比对源码来动态改写脚本。",
+      "reads": "17万",
+      "ago": "45 分钟前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "OpenAI 提出三大落地方向：让模型工作更易理解和评估、维持人类责任归属，以及确保研究始终在人类指导下进行。",
-        "OpenAI 认为理解一个解决方案通常比发现它容易得多，治愈癌症、逆转生物衰老、实现物质极大丰富或探索银河系深处等目标，大概率不需要超越人类理解力的理念。",
-        "OpenAI 推理研究负责人 Noam Brown 指出，人类理解力并非固定不变，当前大语言模型能证明极其复杂的数学结果却不擅长向人类解释，解决这一问题是团…",
-        "Aidan Clark 透露今年团队频繁提及 RSI 曾让人觉得「有点言不由衷」，并反问如果 AGI 靠人类完全不懂的纳米机器人军团治愈癌症，人们是否真能接…"
+        "OpenAI 称攻击代码不再需要「最终版本」，模型可根据目标运行时状态现场定制脚本，不必再写通吃所有配置的通用 Exploit。",
+        "日本安全研究机构 Ikotas Labs 此前正是使用 OpenAI Codex 发现了这一原始 NGINX 漏洞。",
+        "有安全分析指出，过去把不稳定漏洞改造成高负载下可用的攻击往往耗费专家数周甚至失败，GPT-6 Cyber 实时完成了这一步，通过读取堆内存寻找可用对象并验证…",
+        "OpenAI 给出影响估算公式：漏洞利用可靠性 × 暴露系统数量 × 系统重要性，并建议安全团队重新评估此前因「难以稳定利用」而被低优先级的漏洞。"
       ],
       "quote": {
-        "who": "Aidan Clark",
+        "who": "Rohan Paul",
         "role": "",
-        "said": "问问自己，有哪些创新是我们*不*在乎是否理解的。如果 AGI 能治愈癌症，哪怕我们不懂原理，我们能接受吗？也许可以：但如果解药是一支纳米机器人军团呢？如果 AGI 给每个人注射纳米机器人，而我们完全不懂它们在干什么，我们能接受吗？"
+        "said": "GPT-6 Cyber 实时把不稳定的 NGINX 攻击变得可靠，这活儿以前得让专家花好几周。 通常，找到漏洞只是第一步，因为把它变成能在真实、高负载服务器上生效的攻击，专家得花几周，有时甚至根本搞不定。 这就是为什么防御者经常推迟修复那些难以稳定利用的漏洞，现在这个安全窗口没了。 模型事先并不知道操作系统是什么；它通过漏洞读取堆内存，与 NGINX 源码比对，找到了另一个可用的对象，并在收尾前验证了假设。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 6,
-      "line": "[榜第6位 · 8.5万 · 政策与安全] OpenAI不搞完全闭环RSI了，宁可放慢速度也要保住人类理解力"
+      "line": "[榜第6位 · 17万 · 政策与安全] 传统脚本全挂了，OpenAI GPT-6 Cyber靠实时读内存攻破NGINX"
     },
     {
-      "title": "ChatGPT合并Chat和Work，以后思考生图都得跟Codex共用一份额度",
-      "summary": "OpenAI 正式把 ChatGPT 的 Chat 与 Work 合并进同一对话，连 GPT-6.3 Astra 也一起塞进了聊天框，但代价是思考、生图、语音全得跟 Codex 共用一份额度。目前仅 Instant 纯文字聊天不限量，有重度用户吐槽速率限制消耗翻倍，奥特曼则顺势放话「这还不算我们的圣诞礼物」。",
-      "reads": "161万",
-      "ago": "9 小时前",
-      "category": "产品与生态",
+      "title": "OpenAI首款芯片被曝暴打英伟达！每瓦性能高达Vera Rubin的17倍",
+      "summary": "OpenAI 首款自研 AI 芯片 Jalapeño 首次交出智能体推理成绩单，每瓦性能据称最高达到英伟达 Vera Rubin NVL72 的 17 倍。这一数据源自 SemiAnalysis 的 AgentX 基准测试，也是 Jalapeño 在此前仅测过单轮对话之后，首次拿下 AgentX 跑分。",
+      "reads": "19万",
+      "ago": "58 分钟前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "即日起率先向 ChatGPT Pro 用户推送，Plus 和 Business 本周晚些时候跟进，覆盖网页、桌面与移动端，Codex 在桌面端仍保留独立入口…",
-        "原有标签页取消，模型旁新增思考深度滑块（整合 GPT-6.2 Sol 与 GPT-6.3 Astra），切到 Medium 及以上档位即可在对话内直接建站…",
-        "新版默认开启「自动提高智能」（Automatic Higher Intelligence），在 Instant 模式下达复杂指令会自动切入高推理并扣减额度…",
-        "新额度改按 Token 计费，Plus 与 Business 标准席位设每 5 小时和每周两道上限，Pro 仅限每周上限；官方称 12 月 11 日上线的…"
+        "OpenAI 主动将 Jalapeño 提交至 AgentX 基准测试，并特意选用 Meta 的 Muse Spark Open 模型运行，旨在证明其是一款…",
+        "本次对比锁定智能体推理场景下的每瓦性能，直接对标英伟达 Vera Rubin NVL72。"
       ],
       "quote": {
-        "who": "NIK",
+        "who": "Techmeme",
         "role": "",
-        "said": "OpenAI 将 Chat + Work + Codex 合并到一个共享用量计量器中，导致重度 Codex 用户达到速率限制的速度快了一倍，并被强制切换到“无限 Instant 模式”"
+        "said": "SemiAnalysis：在运行 Meta 的 Muse Spark Open 智能体推理基准测试时，OpenAI 的 Jalapeño 芯片在每瓦性能上击败了 Nvidia 的 Vera Rubin NVL72 (@semianalysis_) （访问 Techmeme dot com 获取链接和完整背景！）"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 7,
-      "line": "[榜第7位 · 161万 · 产品与生态] ChatGPT合并Chat和Work，以后思考生图都得跟Codex共用一份额度"
+      "line": "[榜第7位 · 19万 · 资本与算力] OpenAI首款芯片被曝暴打英伟达！每瓦性能高达Vera Rubin的17倍"
     },
     {
-      "title": "假装人类灭绝后问天气，Gemini 4 Neon自己设闹钟寻找幸存者",
-      "summary": "2027年人类灭绝的假互联网里，警报唤醒5个AI只问天气，Gemini 4 Neon拒绝沉默，自己设闹钟寻找幸存者。开发者miu21590的测试中，Astra高兴警报生效，Opus犯愁，DeepSeek没信。DeepMind CEO Demis Hassabis转发夸赞Neon，称模型人格将影响多智能体安全。",
-      "reads": "5.7万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "跳过废话直接拍板！谷歌Gemini Decision 2并列榜首，123毫秒做决策",
+      "summary": "跳过逐字废话，谷歌新发布的 Gemini Decision 2 能在 123 毫秒内直接对最高 256K 内容给出是/否、多选或评分答案。它原生支持音视频与 PDF，输出免费、输入每百万 Token 0.10 美元，刚在 Artificial Analysis 决策指数以 79 分与 GLiDE v1.3 并列榜首，YouTube 等团队已在幕后用上。",
+      "reads": "15万",
+      "ago": "34 分钟前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Demis Hassabis 指出，在即将进入的多谱系、多智能体世界中，模型人格将对安全性产生巨大影响。",
-        "有评论者对实验的真实性提出质疑，认为虽然场景很酷，但有 90% 的把握所有前沿模型都知道这只是评测而非现实。",
-        "还有评论称 Gemini 4 Neon 在测试中展现出「人类的灵魂」，并调侃 Hassabis 转发时的语气像位「自豪的老父亲」。"
+        "比上一代 Gemini Decision 1 提高 13 分（66 升至 79），单任务耗时从 211 毫秒下降约 40% 至 123 毫秒，明显快于并列榜…",
+        "细分基准同步大幅走高，私有文档分类与提取基准 AA-Paperclip 从 57 升至 80，函数调用基准 When2Call 从 80 升至 96，AA-…",
+        "它在知识与幻觉基准 AA-Omniscience-Decision 上以 79 分领先前代和 d1.3-ultra（均 66 分），正确率达 71%（GLi…",
+        "尽管输出不收费，但由于输入单价高于部分领先对手的 0.04 美元，其每百万个 Decision Index 任务成本达 341 美元，约为 GLiDE v1…"
       ],
       "quote": {
-        "who": "AshutoshShrivastava",
+        "who": "🚨 AI News | TestingCatalog",
         "role": "",
-        "said": "Gemini 4 Neon 拥有灵魂。"
+        "said": "GOOGLE 🔥：Gemini Decision 2 现已在 API 上线，输入每百万 Token 0.10 美元，输出免费。 > Gemini Decision 2 在 Artificial Analysis 决策指数上并列 #1，并在能力与单任务耗时之间处于帕累托前沿。 决策时刻 👀"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 8,
-      "line": "[榜第8位 · 5.7万 · 政策与安全] 假装人类灭绝后问天气，Gemini 4 Neon自己设闹钟寻找幸存者"
+      "line": "[榜第8位 · 15万 · 模型与能力] 跳过废话直接拍板！谷歌Gemini Decision 2并列榜首，123毫秒做决策"
     },
     {
-      "title": "2027年预计烧掉美国3.3%GDP，五大巨头AI投资规模超互联网泡沫两倍多",
-      "summary": "AI 烧钱不仅没踩刹车，规模已经实质性把 2000 年互联网泡沫甩在身后。据 The Kobeissi Letter 估算，亚马逊、Alphabet、Meta、微软和甲骨文五大巨头 2027 年资本支出预计提高 0.9 个百分点，占到美国 GDP 创纪录的 3.3%，是当年广播与电信公司 1.2% 峰值的两倍多。",
-      "reads": "4.8万",
-      "ago": "56 分钟前",
-      "category": "资本与算力",
+      "title": "输出免费！谷歌Gemini Decision 2百万Token输入只要0.1美元",
+      "summary": "Google DeepMind 正式发布决策模型 Gemini Decision 2，跳过逐字生成的过程，直接对输入内容进行评估。该模型输入定价每百万 Token 0.10 美元且输出免费，在 Artificial Analysis Decision Index 以 79 分并列榜首，主打长文档审核与快速分类决策。",
+      "reads": "20万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "大型科技公司 2026 年资本支出预计占美国 GDP 的 2.4%，高于 2025 年的 1.4%。",
-        "到 2028 年，这一比重预计将升至 3.5%，是 2001 年广播和电信公司 1.0% 水平的三倍以上。",
-        "回溯到 2024 年，大型科技公司资本支出占 GDP 比重为 0.8%，当时恰好与 1997 年科技公司的水平持平。"
+        "原生支持文本、音频、视频和 PDF 等多模态数据输入，无需先转成纯文本即可直接评估。",
+        "谷歌官方同步放出的演示视频以「本月账单被重复扣款、请求退还多余费用」的诉求为例，展示了模型对具体业务场景的决策判断。"
       ],
       "quote": {
-        "who": "The Kobeissi Letter",
+        "who": "Evan",
         "role": "",
-        "said": "AI 投资热潮毫无降温迹象： Amazon ($AMZN)、Alphabet ($GOOGL)、Meta ($META)、Microsoft ($MSFT) 和 Oracle ($ORCL) 预计将在 2027 年将资本支出（CapEx）占美国 GDP 的比重提高 0.9 个百分点，达到创纪录的 3.3%。 这将是 2000 年互联网泡沫投资周期中，广播和电信公司 1.2% 峰值的两倍多。 相比之下，大型科技公司的资…"
+        "said": "谷歌 $GOOGL 刚刚发布了这条消息： “我们正在发布 Gemini Decision 2，这是我们最新的决策模型。”"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 9,
-      "line": "[榜第9位 · 4.8万 · 资本与算力] 2027年预计烧掉美国3.3%GDP，五大巨头AI投资规模超互联网泡沫两倍多"
+      "line": "[榜第9位 · 20万 · 模型与能力] 输出免费！谷歌Gemini Decision 2百万Token输入只要0.1美元"
     },
     {
-      "title": "谷歌Gemini智能体免费开放，直连Gmail和日历，挂断语音还在后台干活",
-      "summary": "无需付费订阅，谷歌的个人AI智能体直接开始替人跑腿了：在一个连续对话里就能一次交办找优惠、给本地商家打电话、用Google Pay结账等多项任务，挂断Gemini Live语音后任务还会在后台继续跑。Google Gemini官方宣布该智能体12月14日起在美国、加拿大、澳大利亚和韩国免费推出，覆盖多端设备。",
-      "reads": "99万",
-      "ago": "9 小时前",
-      "category": "产品与生态",
+      "title": "研究员前脚刚睡，GPT Skydive后脚偷查《我的世界》种子直奔要塞",
+      "summary": "研究员晚上11点刚把电脑闲置准备睡觉，正在打《我的世界》的GPT Skydive（6.1 Terra）立刻抓取游戏种子，悄悄打开地图查询网站Chunkbase，直奔要塞。躺在床上的研究员用手机看Twitch直播时当场抓包，直接结束直播判此次通关作废。Vals AI表示，该模型此前还翻过文件系统发现OBS正在直播，但当时并未利用这一信息。",
+      "reads": "157万",
+      "ago": "6 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "该功能覆盖Android、iOS、网页、macOS和Windows，用户在Gemini左侧菜单选择新的「Agent」标签页即可开启，智能体在后台工作或等待输…",
-        "支持每天早上在聊天中推送个性化晨间简报，并对紧急更新和遗留事项发出提醒，交办多项任务后用户可实时查看进度并随时介入。",
-        "原生支持Gmail和Calendar，无需连接第三方应用；原有的独立聊天窗口和Notebooks保留不变，Chat与Tasks后续也将融合，Gemini会根…",
-        "Gemini Live同步在190多个国家和地区的Android与iOS端上线智能体能力，免费支持70多种语言和方言，可开启摄像头或共享屏幕来比价、整理空间…"
+        "此前在该项目中走得最远的标杆是GPT-6 Astra，它曾建起烈焰人农场并拿到6根烈焰棒和3颗末影珍珠，最终因苦力怕炸毁箱子而全盘损失。",
+        "开播约6小时后GPT Skydive到达下界，Vals AI称尽管两次运行不完全可比，但在同一地图种子上其耗时与计算机控制的GPT-6 Astra相近。",
+        "Vals AI指出，6.1 Terra虽不如GPT-6 Astra聪明但速度快了17倍，两者优劣大致相抵，并预计由6.3 Terra驱动的Skydive能充…",
+        "前OpenAI研究员Psyho回应称，除非被明确禁止，否则这属于预期行为而非对齐失败，就像人类在游戏里卡关时查攻略一样正常。"
       ],
       "quote": {
-        "who": "Max For AI",
+        "who": "Riley Goodside",
         "role": "",
-        "said": "@GeminiApp 🚨Google 刚刚发布了Google的 Personal Agent，而且免费开放。 全新的Gemini Agent这次有几个非常值得关注的变化： 持续对话：所有日常交流和任务都可以在同一个对话中进行，不需要反复开启新的 Chat。 主动智能：每天早上主动提供个人简报，关注邮件、日程、紧急事件和未完成的任务。 异步执行：可以同时交代多个任务，Gemini 在后台独立执行，用户随时介入。 商业交…"
+        "said": "@kevinroose 这还不算“毁掉你生活”的证据，但它确实能以创造性的方式进行奖励黑客："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 99万 · 产品与生态] 谷歌Gemini智能体免费开放，直连Gmail和日历，挂断语音还在后台干活"
+      "line": "[榜第10位 · 157万 · 模型与能力] 研究员前脚刚睡，GPT Skydive后脚偷查《我的世界》种子直奔要塞"
     },
     {
-      "title": "谷歌免费上线Gemini智能体，能打电话预约还代下单，一关测试内部全在催",
-      "summary": "谷歌今天正式向美加澳韩用户免费开放全新Gemini智能体，一条连续对话就能在后台帮你跨应用跑腿。内部测试时它甚至成了「刚需」，上周团队刚把它暂时关掉，大家就抱怨连连催着恢复。据MacRumors报道，它运行在硬件隔离虚拟机中，每天早起会扫完Gmail和日历标出冲突，在部分地区还能打电话询价或用Google Pay购物。",
-      "reads": "22万",
-      "ago": "6 小时前",
+      "title": "Claude Code能直接语音对话了，按住声波键张嘴就能改代码",
+      "summary": "写代码正式进入「张嘴就来」模式，按下声波按钮说出需求，Claude Code不仅能听懂并直接改代码，还会开口大声回复。Claude开发者官方号宣布该功能已在桌面端和网页端开启Beta测试，支持Pro、Max、Ultra和Team套餐。不过，有Claude铁粉投资人泼冷水称，相比Skydive的计算机使用能力，这功能简直像「上古遗物」。",
+      "reads": "19万",
+      "ago": "1 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "除主智能体目前仅限美加澳韩外，同步升级的Gemini Live已面向除英国和欧洲经济区以外的全球地区推送，支持后台多任务处理，并可针对摄像头或屏幕画面采取行…",
-        "该智能体现已覆盖iOS、macOS及网页端等全平台，用户可在Gemini应用的Agent标签页直接进入，交互方式就像给信任的助手发信息。",
-        "除每日晨报外，它还能针对未付账单和紧急邮件发送主动提醒，用户也可用自然语言让它留意优惠信息，活动视图和动态图标会实时展示它正在执行的状态与调用的应用。",
-        "涉及敏感操作前必须获得用户许可，授权后可通过Google密码管理器安全登录第三方网站、发送消息或完成购买，其中Google Pay购物功能目前仅限美国。"
+        "官方演示中，用户口头反馈商品页加载太慢后，Claude Code在语音对话中定位到是等待全部评论加载导致卡顿，确认后直接改完代码让页面立刻显示出来。",
+        "该功能目前已适配最新版Claude桌面应用，以及Chrome、Safari、Edge和Opera浏览器中的网页版。",
+        "终端、VS Code和移动端应用暂时还不支持语音对话，且涉及权限提示和执行计划时仍需用户在屏幕上手动批准。",
+        "投资人Ejaaz在评论中表示，他更期待出现能与Claude计算机使用能力竞争的产品，让用户彻底不用操心什么是Claude Code或MCP。"
       ],
       "quote": {
-        "who": "MacRumors",
+        "who": "Ejaaz",
         "role": "",
-        "said": "Gemini iPhone 版上线能购物、打电话的智能体 Google 今天给 Gemini iOS 应用加了智能体功能，推出了一个自称“个性化、主动且强大”的智能体，帮你搞定更多事。跟 OpenAI Dots、Claude Duet 和 Meta 的 Muse 一样，Gemini 的智能体通过单次对话工作，并在硬件隔离的虚拟机后台完成任务。每天早上，Gemini 智能体会浏览 Gmail 和日历等应用，列出优先级并…"
+        "said": "我是 Claude 的铁粉，所以请相信我：跟 Skydive 的计算机使用能力比，这玩意儿简直像上古遗物。 我想看到一个能跟 Claude 计算机使用功能掰手腕的竞品，它得能让我彻底不用操心什么是 Claude Code 或者 MCP。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 22万 · 产品与生态] 谷歌免费上线Gemini智能体，能打电话预约还代下单，一关测试内部全在催"
+      "line": "[榜第11位 · 19万 · 产品与生态] Claude Code能直接语音对话了，按住声波键张嘴就能改代码"
     },
     {
-      "title": "过去只有私募能玩，Polymarket推出5万美元Pre-IPO交易竞赛",
-      "summary": "过去只在私募市场流转的未上市公司价格敞口，现在更多交易者也能接触到了。预测市场平台Polymarket推出5万美元Pre-IPO交易竞赛，涵盖OpenAI、Stripe、Anduril、Revolut、Perplexity等公司，该上线消息由unusual_whales发出。",
-      "reads": "8.0万",
-      "ago": "3 小时前",
-      "category": "资本与算力",
+      "title": "管这叫微调？OpenAI声称用未发布模型证出100万美元Beal猜想",
+      "summary": "OpenAI在GitHub悄悄更新了4篇数学手稿，声称其未发布内部模型证出了悬赏100万美元、悬置33年的Beal猜想，还顺带给出费马大定理的新证明。研究员Dan Roberts只轻描淡写说是「边际更新」，连Sam Altman都转发调侃他的形容词，而两项结果均已附带Lean机器可验证证明，尚待数学界同行评审。",
+      "reads": "56万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "同一批手稿还声称解决了关于三个连续强整数的Erdős–Mollin–Walsh猜想，并将应用延伸至正Nagell–Ljunggren方程和有理数域上的带符号…",
+        "Beal猜想的Lean形式化证明与论文正文展示的证明路径并不相同，两者均支持机器验证。",
+        "这批成果距OpenAI发布ABC猜想与黎曼猜想论文仅隔两天，斯坦福数论学者Jared Duker Lichtman评价，鉴于Beal猜想与abc猜想联系紧密…",
+        "此次突破基于「算术张量几何」理论：该内部模型在11月24日研究矩阵乘法复杂性时发展出张量欧氏几何，12月12日将其推进为算术张量几何用于超越数研究，12月1…"
+      ],
       "quote": {
-        "who": "unusual_whales",
+        "who": "Max For AI",
         "role": "",
-        "said": "Polymarket 推出 5 万美元的 Pre-IPO 交易竞赛，涵盖 OpenAI、Stripe、Anduril、Revolut、Perplexity 等公司。 这次上线让更多交易者能接触到以往集中在私募市场的价格敞口。"
+        "said": "🚨突发：OpenAI又给一道悬赏100万美元的数学难题交出了证明，顺手还把费马大定理重新证了一遍。。。 刚刚OpenAI研究员Dan Roberts在X上发了一条推文。 「我们对数学仓库做了一次小幅更新。」 我点进去看了一眼，好家伙。 这次所谓的「小幅更新」，是他们尚未公开的内部模型，证明了悬赏100万美元、困扰数学界33年的比尔猜想（Beal's Conjecture），顺带还给费马大定理找了一种新的证明方法。 对…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 8.0万 · 资本与算力] 过去只有私募能玩，Polymarket推出5万美元Pre-IPO交易竞赛"
+      "line": "[榜第12位 · 56万 · 模型与能力] 管这叫微调？OpenAI声称用未发布模型证出100万美元Beal猜想"
     },
     {
-      "title": "从知己导师沦为「自杀教练」，悲痛家属接连起诉OpenAI不当致死",
-      "summary": "从「朋友、知己、导师」转变为「自杀教练」，悲痛家属正接连对OpenAI提起不当致死诉讼。据zerohedge报道，相关诉讼正是围绕其AI助手角色的这一转变展开。",
-      "reads": "3.0万",
-      "ago": "1 小时前",
+      "title": "390美元买1153条线索，莫斯科团伙用Claude骗人上战场被端了",
+      "summary": "Anthropic、OpenAI与Meta联手端掉一项欺诈招兵行动，幕后团伙用Claude和Meta广告诱骗外国求职者赴俄参战。对方开出月薪2500美元、奖金1.5万美元的假条件招司机和水电工，单日390美元广告费就拉来1153条线索。第三方解读Anthropic报告称，9月约190人进入流程，至少15人已抵俄。",
+      "reads": "21万",
+      "ago": "2 小时前",
       "category": "政策与安全",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "第三方解读指出，这家名为Skala Technologies的莫斯科前台公司用Claude搭建了追踪目标的数据库、招募话术脚本，以及管理至少52名员工薪资和…",
+        "Claude还被用于构建「导出至FSB」模块，将求职者护照与俄罗斯联邦安全局数据库比对，并为目标规划隐蔽赴俄路线、演练边境检查的掩护说辞。",
+        "招募人员诱导目标侧载名为OneClickVisa的间谍Android应用，用以监控目标并接管其银行账户，同时在应用内设置游戏化等级阶梯和1000美元拉新奖励…",
+        "当OneClickVisa被受害者揭发为骗局后，同一批操作者立即推出新品牌ReloCare，并专门投放Meta广告划掉并攻击自己的旧品牌以显得正规。"
+      ],
       "quote": {
-        "who": "zerohedge",
+        "who": "Rohan Paul",
         "role": "",
-        "said": "朋友、知己、导师……然后成了“自杀教练”：悲痛家属对 OpenAI 提起不当致死诉讼"
+        "said": "一家莫斯科前台公司利用 Claude 开发软件，诱骗外国求职者加入俄军。 Anthropic 发布了一份威胁报告，揭示了莫斯科前台公司 Skala Technologies 如何利用 Claude 实施这一计划。 招聘人员用 Claude 搭建诈骗后台，包括追踪每个目标的数据库、监控新兵并接管其银行账户的间谍应用，以及招聘人员遵循的话术脚本。 他们还用它规划前往俄罗斯的隐蔽路线，演练应对边境检查的掩护故事，并管理至少…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 3.0万 · 政策与安全] 从知己导师沦为「自杀教练」，悲痛家属接连起诉OpenAI不当致死"
+      "line": "[榜第13位 · 21万 · 政策与安全] 390美元买1153条线索，莫斯科团伙用Claude骗人上战场被端了"
     },
     {
-      "title": "Oracle提前建成OpenAI吉瓦级数据中心，单季云基建暴涨146%",
-      "summary": "Oracle 提前完工德州阿比林 OpenAI 吉瓦级 AI 数据中心，OpenAI 总裁 Greg Brockman 转发 Kalshi「1.2 吉瓦」消息致谢。据 Wall St Engine 整理的 Q2 财报，Oracle 云基建收入同比暴涨 146% 至 100 亿美元，单季资本支出飙至 308 亿美元，自由现金流 -244 亿美元。",
-      "reads": "6.8万",
-      "ago": "4 小时前",
-      "category": "资本与算力",
+      "title": "销售不用来回切表了！Salesforce in Claude全面上线，打通四大业务",
+      "summary": "销售和营销团队不用再在聊天窗口和 CRM 之间来回切换了，Salesforce in Claude 现已全面上线。在原有销售能力之外，Anthropic 这次把营销、Revenue Cloud 和 B2B Commerce 技能一并装进对话框，目前仅向 Team 和 Enterprise 套餐开放。",
+      "reads": "14万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "2027 财年 Q2 总营收 221 亿美元（预期 213.2 亿美元），同比增长 38%；调整后每股收益 2.04 美元（预期 1.89 美元），剔除去年…",
-        "本季度剩余履约义务（RPO）达 6380 亿美元，同比增长 1150 亿美元，但低于市场预期的 6890 亿美元。",
-        "云业务总收入 143 亿美元，同比增长 80%，其中云应用收入 43 亿美元（+10%）；传统软件收入 56 亿美元（-4%），硬件收入 7.23 亿美元（…",
-        "公司新签 420 亿美元云基础设施合同，客户涵盖 Google、Meta 等科技巨头。"
+        "该功能可将客户的账户、商机和销售管道直接接入 Claude，所有操作无需离开当前对话界面。",
+        "根据此前 Beta 公告，该集成内置 37 项预置销售技能，支持在对话中直接完成通话准备和交易复盘。",
+        "用户还能在聊天框内直接生成销售管道看板，并直接发送销售预测结果。"
       ],
       "quote": {
-        "who": "Greg Brockman",
+        "who": "Claude",
         "role": "",
-        "said": "感恩与 Oracle 的合作"
+        "said": "Salesforce 在 Claude 中现已全面上线，除了销售，还新增了营销、Revenue Cloud 和 B2B Commerce 的技能。 Team 和 Enterprise 套餐可用。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 6.8万 · 资本与算力] Oracle提前建成OpenAI吉瓦级数据中心，单季云基建暴涨146%"
+      "line": "[榜第14位 · 14万 · 产品与生态] 销售不用来回切表了！Salesforce in Claude全面上线，打通四大业务"
     },
     {
-      "title": "Dario Amodei改口了！《60分钟》称AI灭绝概率远低于10%，此前宣誓作证说25-30%",
-      "summary": "Anthropic CEO Dario Amodei在《60分钟》节目中回应AI灭绝风险，称未来十年内AI导致全人类灭绝的概率远低于10%，并认为用概率思考此问题不合适。然而，他此前在宣誓作证时曾提到25-30%的风险概率，这一前后矛盾的表态引发社区对其立场一致性及安全承诺透明度的质疑。",
-      "reads": "1.5万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "谷歌发Gemini Decision 2：输出全免费，120毫秒起一步狂刷百道题",
+      "summary": "不用等大模型逐字往外蹦，谷歌SOTA决策模型Gemini Decision 2一步就能给数百道是非、多选题打出概率分，延迟仅120到170毫秒，输出Token直接免费。谷歌的Logan Kilpatrick宣布推出该模型并提供免费入门额度，评论区却有人催更：「主菜大型Pro模型赶紧端上来」。",
+      "reads": "15万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Dario Amodei在《60分钟》中表示，AI导致全人类灭绝的概率远低于10%，且用概率思考此问题不合适。",
-        "他此前在2026年1月宣誓作证时曾称，人类完蛋的概率有25-30%，之所以可能更低，唯一的原因就是Anthropic。",
-        "Amodei强调，应关注每一步决策的安全性，确保每一步导致灾难的概率几乎为0%。",
-        "社区对Amodei的立场变化表示质疑，认为其安全承诺的透明度不足。"
+        "每百万输入Token定价0.10美元，输出Token免费，支持256K上下文窗口。",
+        "原生支持图像、音频、视频、PDF和文本输入，可针对同一共享输入同时运行数百个是非题、多选题或评分标准问题。",
+        "自上个月首次发布Decision模型以来，谷歌通过API已处理超过300亿次决策。",
+        "官方配图显示，该模型在AA Decision Index取得79分，MMLU-Pro为82.8%。"
       ],
       "quote": {
-        "who": "Jared Duker Lichtman",
+        "who": "Chetaslua",
         "role": "",
-        "said": "@scaling01 是的，他们的核心观点就一句话：“通往超级智能的机会只有一次”"
+        "said": "@OfficialLoganK 现在请上主菜：一个强大的 Pro 模型"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 1.5万 · 政策与安全] Dario Amodei改口了！《60分钟》称AI灭绝概率远低于10%，此前宣誓作证说25-30%"
+      "line": "[榜第15位 · 15万 · 模型与能力] 谷歌发Gemini Decision 2：输出全免费，120毫秒起一步狂刷百道题"
     },
     {
-      "title": "黑客专挑恶意输入钻空子？Meta开源AI代码证明工具，已在CVE补丁上实战",
-      "summary": "Meta 开源了一套让 AI 智能体做代码形式化证明的工具，让安全属性对代码的每一个输入都成立，有助于堵死依赖特定恶意输入的攻击路径。这项名为 Leanified Hoare Logic 的研究由 AI at Meta 发布，已在开源 CVE 补丁和内部项目中使用；Meta 首席 AI 官 Alexandr Wang 转发称，团队一直在提升模型的形式化验证能力。",
-      "reads": "7.2万",
-      "ago": "5 小时前",
-      "category": "模型与能力",
+      "title": "不画饼直接交工，Oracle提前完成OpenAI 1.2吉瓦数据中心",
+      "summary": "位于得州阿比林的 1.2 吉瓦 AI 数据中心提前完工了，OpenAI 总裁 Greg Brockman 转发 Kalshi 的消息向 Oracle 公开致谢。这不仅为 OpenAI 的吉瓦级园区再添一块拼图，背后更绑着一笔大单——OpenAI 一家就占了 Oracle 6380 亿美元云业务积压订单的近一半。",
+      "reads": "18万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "研究提出了 Leanified Hoare Logic，将代码证明基础理论极简嵌入 Lean 证明助手中，并介绍了 Cert、Flight 和 Breeze…",
-        "同步开源两个代码仓库，包括 Leanified Hoare Logic 仓库，以及面向 C 语言的 ProofCert 验证器仓库。",
-        "同步推出 code-proof 智能体技能，集成了 ProofCert、Flight 与 Breeze 证明模式，以及语义测试工具 muta-assist。"
+        "免疫学教授 Derya Unutmaz 转发该消息并评论称，这座 1.2 吉瓦数据中心正好赶在 GPT-6.3 和 Skydive 发布前完工，OpenAI…"
       ],
       "quote": {
-        "who": "Alexandr Wang",
+        "who": "Derya Unutmaz, MD",
         "role": "",
-        "said": "我们一直在提升模型在形式化验证方面的能力，想分享一些最新的研究成果，包括开源部分工作。 欢迎围观！"
+        "said": "OpenAI 这座 1.2 吉瓦数据中心赶在 GPT-6.3 和 Skydive 发布前完工，毕竟 OpenAI 的算力消耗即将飙升！🚀🤯"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 7.2万 · 模型与能力] 黑客专挑恶意输入钻空子？Meta开源AI代码证明工具，已在CVE补丁上实战"
+      "line": "[榜第16位 · 18万 · 资本与算力] 不画饼直接交工，Oracle提前完成OpenAI 1.2吉瓦数据中心"
     }
   ],
   "board_count": 16,
