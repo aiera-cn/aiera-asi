@@ -3,65 +3,163 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-17 05:39:46 +0800",
+  "fetched_at": "2026-12-17 10:16:36 +0800",
   "today": "12/17",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Axiom不到1个月写出1100万行证明，揪出OpenSSL数十个漏网漏洞",
-      "summary": "不到一个月，AI 数学公司 Axiom 用智能体集群生成超 1100 万行 Lean 代码，在不重写几十年老旧 C 代码的前提下，对 OpenSSL 的 TLS 1.3 常见配置完成了形式化验证，还顺手揪出几十个传统测试漏掉的真实漏洞。Axiom 宣布正与 OpenSSL 基金会合作修复这些问题，并计划将验证扩展到整个库。",
-      "reads": "171万",
-      "ago": "1 小时前",
+      "title": "32亿设备都在用的OpenSSL，被Axiom用AI揪出几十个陈年漏洞",
+      "summary": "支撑32亿台设备加密的OpenSSL，被AI在不到一个月内揪出了数十个陈年漏洞。Axiom宣布，旗下AI智能体集群针对Lean精简规范，完成了OpenSSL TLS 1.3常见配置的形式化验证，生成超1100万行Lean代码。这些漏洞连几十年的测试和代码审查都漏掉了，目前团队正与OpenSSL基金会合作修复并扩展验证范围。",
+      "reads": "297万",
+      "ago": "4 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "OpenSSL 自 1998 年起支撑互联网加密，目前保护着全球 32 亿台设备的安全，其实现的 TLS 1.3 协议是 HTTPS 加密连接的核心。",
-        "本次验证在清晰记录假设的前提下，针对精简的 Lean 规范覆盖了 TLS 1.3 常见配置及核心客户端路径，从数学上证明代码符合规范，而非停留在「未发现漏洞…",
-        "此前 Axiom 以 AI 攻克数学难题闻名，有熟悉团队的观察者透露其内部做纯数学的人不到 10%，自今年 3 月起便悄悄组建了软件验证团队。",
-        "Axiom 创始数学家、弗吉尼亚大学教授 Ken Ono 评价，这正是「AI for Math」在真实世界软件验证场景中的落地。"
+        "自1998年以来，OpenSSL一直是互联网加密的核心底座，浏览器地址栏的小锁和HTTPS都依赖它背后的TLS协议。",
+        "此次验证在明确记录的假设条件下进行，无需重写原有C语言生产代码，直接用数学证明确认OpenSSL客户端核心路径符合规范。",
+        "Axiom已披露所有发现的漏洞，正与OpenSSL维护者协作修复，并计划将形式化验证扩展到整个OpenSSL代码库。",
+        "Axiom创始数学家、UVA教授Ken Ono评价这是「AI for Math」在真实软件验证场景的落地；Axiom创始人兼CEO Carina Hong表…"
       ],
       "quote": {
-        "who": "Axiom",
+        "who": "Guodong Zhang",
         "role": "",
-        "said": "@MTSlive @perkinscr97"
+        "said": "恭喜！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 171万 · 政策与安全] Axiom不到1个月写出1100万行证明，揪出OpenSSL数十个漏网漏洞"
+      "line": "[榜第1位 · 297万 · 政策与安全] 32亿设备都在用的OpenSSL，被Axiom用AI揪出几十个陈年漏洞"
     },
     {
-      "title": "谷歌Gemini Titanium专攻网安，普通人根本用不了",
-      "summary": "谷歌刚放出前沿网络安全模型 Gemini Titanium，一口气拿下 Chrome 漏洞利用 63.5% 和漏洞修补 77.1% 的榜首成绩，但普通用户根本摸不到。CEO Sundar Pichai 宣布，该模型目前仅通过「Fairwind Beacon」新层级向 CrowdStrike、Snowflake 等获批安全伙伴、关键基建运营方及盟国政府开放。",
-      "reads": "127万",
+      "title": "15分钟揪出严重云漏洞，谷歌突袭发布安全模型Gemini Titanium",
+      "summary": "谷歌 DeepMind 突袭发布安全模型 Gemini Titanium，Chrome 挖出的已验证漏洞达竞品 5 倍，还配合 Wiz 15 分钟揪出严重云漏洞。第三方数据显示其在 ExploitBench PLUS 得分 63.5%，甩开 GPT Astra 6.2 与 Mythos 5.2，目前仅对获批机构与授权红队开放。",
+      "reads": "62万",
       "ago": "1 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "模型覆盖漏洞发现、利用、渗透测试、修补、恶意软件逆向工程、安全运营与 AI 红队测试七大防御能力，并内置抗提示词注入攻击机制。",
-        "官方披露的两项 SOTA 基准分别为专注 Chrome JS 引擎已知漏洞利用的 ExploitBench PLUS（63.5%）和代码漏洞修补测试 CWE…",
-        "目前 Titanium 已开始向谷歌内部团队、顶尖安全研究员以及 CrowdStrike、Snowflake 和 Zscaler 等首批获批伙伴推送，官方称…",
-        "有海外安全博主分享称，5 名研究员用该模型在 48 小时内挖出超 100 个关键互联网系统零日漏洞，在 Chrome 代码库中找出 140 个未知漏洞且 9…"
+        "在 CWE-Bench v2 代码漏洞修补和 WebExploitBench v1.2 渗透测试等外部基准上取得 SOTA，图表中 SEC-bench Pr…",
+        "社区披露的 ExploitBench PLUS Chrome ACEs 测试中，Gemini Titanium 得分 63.5%，高于 GPT Astra…",
+        "有安全博主汇总测试称，5 个独立研究团队用它在 48 小时内挖出 100 多个零日漏洞，谷歌自家 Chrome 安全团队也借此新发现 140 个未知漏洞。",
+        "同份汇总还提到，Titanium 在 15 分钟内发现了一处其他 AI 智能体耗时超 370 小时仍未察觉的关键漏洞；Seats.aero 早期测试者 Ia…"
       ],
       "quote": {
-        "who": "Sundar Pichai",
+        "who": "MTS",
         "role": "",
-        "said": "Next I/O 在 Ibiza？🫣"
+        "said": "情况说明：Google 的 Gemini Titanium 在 15 分钟内发现了一个其他 AI 智能体花了 370 多个小时都没发现的关键安全漏洞。 • Titanium 在几乎所有网络安全基准测试中都优于 GPT-6.2 Astra、Gemini 4 Neon 和 Claude Mythos 5.2。 • 在 ExploitBench PLUS 上，Titanium 得分 63.5%，而 Mythos 5.2 仅…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 127万 · 模型与能力] 谷歌Gemini Titanium专攻网安，普通人根本用不了"
+      "line": "[榜第2位 · 62万 · 模型与能力] 15分钟揪出严重云漏洞，谷歌突袭发布安全模型Gemini Titanium"
+    },
+    {
+      "title": "谷歌端出安全王炸Gemini Titanium，七项防御能力屠榜，普通人无缘",
+      "summary": "谷歌掏出前沿网络安全模型 Gemini Titanium，七项防御能力跑出 SOTA，普通用户却根本用不上。CEO Sundar Pichai 宣布，该模型仅通过严审通道 Fairwind Beacon 向 CrowdStrike、Zscaler 等合作伙伴及盟国政府开放。另有业内人士晒出实测称，它 15 分钟就攻破了其他 AI 耗时 370 多小时未果的目标。",
+      "reads": "233万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在测试 Chrome JS 引擎已知漏洞利用的 ExploitBench PLUS 基准中以 63.5% 领先，在 CWE-bench v2 漏洞修补中以…",
+        "除发现、验证和修补漏洞外，新增恶意软件逆向工程、自主企业安全运营、主动 AI 红队测试三项能力，并内置提示词注入防御。",
+        "官方已开始向谷歌内部团队、领先安全研究人员以及 CrowdStrike、Snowflake、Zscaler 等合作伙伴推送，服务范围涵盖关键基础设施运营商与…",
+        "有安全圈爆料称，5 位安全研究员借该模型在 48 小时内挖出超 100 个关键系统零日漏洞，并在 Chrome 代码库中发现 140 个未知漏洞。"
+      ],
+      "quote": {
+        "who": "🚨 AI News | TestingCatalog",
+        "role": "",
+        "said": "@sundarpichai 那将是最好的一个 💪👀"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 233万 · 模型与能力] 谷歌端出安全王炸Gemini Titanium，七项防御能力屠榜，普通人无缘"
+    },
+    {
+      "title": "谷歌Gemini新智能体免费上线，聊天框里直接接管日程、邮件与买票跑腿",
+      "summary": "全新 Gemini 智能体正式面向符合条件的用户免费开放，把日程、任务和日常聊天全塞进了同一个对话框。谷歌 Gemini 官方宣布，该功能已在美、加、澳、韩的五大平台上线，不仅能并行填日历、拟 Gmail 回复和上网调研，还会先征求你一键批准再发邮件或买单。",
+      "reads": "12万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "每天醒来可收到优先事项、日程冲突与重要更新摘要，全天大部分时间保持安静，只在出现双重预订或紧急邮件时主动提醒。",
+        "在 Gemini Live 中将摄像头对准储物箱货架即可在 Google Sheet 中清点内容，也可共享屏幕把正在看的内容转化为 Google Doc。",
+        "委派多任务后可随时在 Activity 查看进度并手动介入，连接 Gmail 和 Calendar 等所选 Google 应用上下文即可上手。",
+        "目前支持 Android、iOS、网页、macOS 与 Windows，入口位于左侧菜单「Agent」标签页；官方计划未来合并 Chat 与 Tasks，由…"
+      ],
+      "quote": {
+        "who": "Google Gemini",
+        "role": "",
+        "said": "@worldteacherman 嘿 Gareth！更新一下你的 Gemini 应用，留意左侧菜单里的 Agent 标签页。很期待你体验一下。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 12万 · 产品与生态] 谷歌Gemini新智能体免费上线，聊天框里直接接管日程、邮件与买票跑腿"
+    },
+    {
+      "title": "Meta连发Muse Video 2与Image 2，小扎重点点名长时长和多轮编辑",
+      "summary": "Meta 正式推出 Muse Video 2 和 Muse Image 2，这次把重点放在了更长时长生成与多轮连续编辑上。扎克伯格今日发文官宣了这两款新模型，目前已在 Muse 应用和 Meta API 平台开始逐步推送。此前已有社区爆料在 API 端发现了 muse-image-2.0 和 muse-video-2.0 的身影。",
+      "reads": "28万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "扎克伯格随帖放出的演示视频以复古电视机切入，随后第一视角角色带领观众依次穿梭于豪宅、马厩和工作区并口播介绍日程。",
+        "社区流出的 Meta AI 视频生成界面截图显示，muse-video-2.0 可设置 16:9 画幅、10 秒时长及单镜头（1 take）参数。"
+      ],
+      "quote": {
+        "who": "🚨 AI News | TestingCatalog",
+        "role": "",
+        "said": "Muse 上也开始上线了！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 28万 · 模型与能力] Meta连发Muse Video 2与Image 2，小扎重点点名长时长和多轮编辑"
+    },
+    {
+      "title": "100万个「你」以100倍速思考，专家为什么总低估AI加速？",
+      "summary": "如果服务器里有100万个「你」以100倍速思考，所在领域的进步会快多少？Dwarkesh Patel 发文指出，领域专家往往看不清本行业进步的真实「生产函数」，低估了AI并行与提速带来的弹性，未来一两年材料科学、生物学和机器人生产可能出现远超专家预期的剧变。",
+      "reads": "37万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "他以数学界为例表示，数学研究异常依赖纯粹思考，极易从巨大的串行时间加速中获益，但一两年前多数数学家并未将此视为显而易见的趋势。",
+        "在他看来，许多其他行业的进步函数对自动化劳动力同样有出人意料的高弹性，除材料科学、生物和机器人外，监控等领域的进展也可能在未来一两年大幅提速。",
+        "他进一步表示，除非专门深入思考过，否则AI研究员和实验室高管自己也未必对「递归自我改进」和超级智能有特别深刻的见解。",
+        "他指出，日复一日构建环境、调试损失尖峰的工作，并不能让人擅长建模更快速、更聪明的自动化研究员如何迭代下一代自身，宏观预测完全是另一项任务。"
+      ],
+      "quote": {
+        "who": "Jared Duker Lichtman",
+        "role": "",
+        "said": "放下对结果的执念，你或许才能看清真相"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 37万 · 模型与能力] 100万个「你」以100倍速思考，专家为什么总低估AI加速？"
     },
     {
       "title": "950个Claude连干21小时，在DNA里挖出类CRISPR未知酶系统",
       "summary": "一个 Claude 智能体在运行 21 小时后，独立在 DNA 序列库中挖出人类从未完整描述过的类 CRISPR 酶系统（ART 系统），甚至在推理日志里兴奋到打出全大写外加约 51 个感叹号。Anthropic 在最新播客中披露了这一实验：团队共部署约 950 个智能体、消耗 2.1 亿 Token，而人类科学家已独立审查并认同该发现，目前正深入研究其具体功能。",
-      "reads": "57万",
-      "ago": "1 小时前",
+      "reads": "68万",
+      "ago": "6 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -78,313 +176,227 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 57万 · 模型与能力] 950个Claude连干21小时，在DNA里挖出类CRISPR未知酶系统"
+      "rank": 7,
+      "line": "[榜第7位 · 68万 · 模型与能力] 950个Claude连干21小时，在DNA里挖出类CRISPR未知酶系统"
     },
     {
-      "title": "15分钟揪出严重云漏洞，谷歌突袭安全模型Gemini Titanium",
-      "summary": "谷歌DeepMind突袭发布网络安全模型Gemini Titanium，专为跑赢自动化攻击打造，测试中15分钟联手Wiz揪出严重云漏洞，Chrome挖洞量达同类5倍。不过普通人暂时无缘，目前仅通过Fairwind Beacon层级向获批基建、盟国政府及授权安全机构开放，连FrontierMath负责人都忍不住公开催着向公众开放。",
-      "reads": "62万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "在CWE-Bench v2代码漏洞修补和WebExploitBench v1.2渗透测试等外部基准中拿下SOTA成绩，官方图表还显示其在SEC-bench…",
-        "社区爆料的ExploitBench PLUS Chrome ACEs评测数据显示，Gemini Titanium得分63.5%，高于GPT Astra 6.…",
-        "有观察者拆解对比图表指出，谷歌榜单里的「GPT Astra」一列其实混用了三个不同版本，找漏洞项为6.3，Chrome利用和渗透测试项则为6.2。",
-        "DeepMind CEO Demis Hassabis转发力挺称网络防御是当务之急，Fairwind Beacon计划旨在新威胁到来前帮获批伙伴守住关键系统…"
-      ],
-      "quote": {
-        "who": "Adam Holter",
-        "role": "",
-        "said": "Google 的“GPT Astra”专栏里其实是三个不同的 Astra"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 62万 · 模型与能力] 15分钟揪出严重云漏洞，谷歌突袭安全模型Gemini Titanium"
-    },
-    {
-      "title": "Anthropic把Claude塞进Outlook了！办公四件套全齐，付费用户直接用",
-      "summary": "Claude for Outlook 正式全面上线，与 Excel、PowerPoint 和 Word 一起覆盖所有付费套餐。Anthropic 旗下 Claude 官方账号同时宣布，Word 新增了修订（redlining）功能，PowerPoint 制作演示文稿的速度也进一步提升。",
-      "reads": "23万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Evan",
-        "role": "",
-        "said": "Anthropic $ANT 旗下的 Claude 刚发了这条： “Claude for Outlook 现已全面上线，加入 Claude for Excel、PowerPoint 和 Word，适用于所有付费计划。”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 23万 · 产品与生态] Anthropic把Claude塞进Outlook了！办公四件套全齐，付费用户直接用"
-    },
-    {
-      "title": "加州警方狂追逃逸半挂卡车，拦下超2亿美元被盗英伟达芯片",
-      "summary": "价值超2亿美元的英伟达芯片被装上半挂卡车一路逃逸，好在加州警方在南加州追停货车，成功把这批失窃芯片追了回来。据美联社消息，这批追回的被盗芯片估值约2亿美元，看来眼下最值钱的「硬通货」连公路大案都盯上了。",
-      "reads": "11万",
-      "ago": "2 小时前",
+      "title": "SpaceX被曝联手博通自研AI芯片，台积电代工，最快2028年完成设计",
+      "summary": "SpaceX被曝正与博通联手开发自研AI芯片，制造环节计划交给台积电。按照这一规划，芯片目标最早在2028年完成设计。该消息由路透社周三援引知情人士披露。",
+      "reads": "6.8万",
+      "ago": "1 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [],
       "quote": {
-        "who": "unusual_whales",
+        "who": "Bloomberg",
         "role": "",
-        "said": "突发：据美联社消息，警方在南加州追捕一辆逃逸的半挂卡车后，追回约 2 亿美元被盗的 Nvidia 芯片"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 11万 · 资本与算力] 加州警方狂追逃逸半挂卡车，拦下超2亿美元被盗英伟达芯片"
-    },
-    {
-      "title": "谷歌放出网安王炸Gemini Titanium，但普通用户根本用不上",
-      "summary": "谷歌DeepMind正式推出前沿网络防御模型Gemini Titanium，号称「全球最强网络模型」，但普通用户暂时无缘体验。谷歌的Logan Kilpatrick宣布该模型通过Fairwind计划向网络防御者开放；另有消息称，内测48小时内5支研究团队就在关键系统中挖出超100个未知漏洞，在Chromium中更发现140个。",
-      "reads": "16万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "有第三方转述称，Titanium在Chromium中的表现比同类竞品高出5倍，安全研究员Justin Gardner甚至表示，其他前沿模型耗时数周未解的最难…",
-        "根据官方配图披露，Titanium在8项安全基准测试中，SEC-bench Pro拿下92.2%，ExploitBench PLUS取得63.5%。",
-        "另有消息称，该模型目前暂无作为主流Gemini模型发布的计划，访问权限仅限经批准的组织、政府机构和安全研究人员。",
-        "Logan Kilpatrick表示，保障全球软件安全是目前AI领域最重要的事情之一；也有评论称谷歌正借此瞄准全球第一的网络防御能力。"
-      ],
-      "quote": {
-        "who": "Haider.",
-        "role": "",
-        "said": "在所有主要实验室中，Sergey Brin 可能是目前最支持加速主义的 AI 领导者 谷歌在短短一个多月内发布了所有这些产品，也就不足为奇了： gemini titanium gemini 4 neon gemini 4 carbon gemini 4 hydrogen genie 4 nano banana 3 gemini decision 2 lyria 4 gemini robotics 2.5 alphag…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 16万 · 模型与能力] 谷歌放出网安王炸Gemini Titanium，但普通用户根本用不上"
-    },
-    {
-      "title": "以后改代码直接张嘴喊就行，Claude Code开启语音对话Beta",
-      "summary": "写代码终于不用全程手敲了，按下声波键说出需求，Claude Code就能开口回答并同步进当前会话。Anthropic官方账号ClaudeDevs宣布该功能开启Beta，面向Pro、Max、Ultra和Team套餐开放。不过动口之余，权限和计划还得在屏幕上手动点确认。",
-      "reads": "19万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "目前仅支持最新版Claude桌面应用，以及Chrome、Safari、Edge和Opera浏览器中的网页版，终端、VS Code和移动端应用暂不支持。",
-        "官方演示中，用户语音反馈「产品页很慢」，Claude定位到页面需等所有评论加载完才显示，经用户语音同意后改为先渲染页面、再加载评论。",
-        "社区对此评价不一：KOL Dan McAteer称这是用Claude进入心流状态的方式，而投资人Ejaaz则吐槽相比Skydive的计算机使用能力「像上古遗…"
-      ],
-      "quote": {
-        "who": "Dan McAteer",
-        "role": "",
-        "said": "如果你想用 Claude 进入心流状态，方法如下。"
+        "said": "路透社周三援引知情人士消息称，SpaceX 正与博通合作开发自研 AI 芯片"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 8,
-      "line": "[榜第8位 · 19万 · 产品与生态] 以后改代码直接张嘴喊就行，Claude Code开启语音对话Beta"
+      "line": "[榜第8位 · 6.8万 · 资本与算力] SpaceX被曝联手博通自研AI芯片，台积电代工，最快2028年完成设计"
     },
     {
-      "title": "传连干6分53秒！Physical Intelligence放出动作模型π₁",
-      "summary": "Physical Intelligence 正式推出动作原生多模态模型 π₁，能直接看懂复杂指令，在物理世界里连贯完成做菜、卸杂货和制作线束等长程任务。有爆料晒出对比称，π₁ 连续干活可达 6 分 53 秒，远超同期对比中的 GPT-6.2 Astra（32 秒）和 Fable 5.2（20 秒），还能去没见过的公寓做饭、自己调磨豆机做浓缩咖啡。",
-      "reads": "8.6万",
-      "ago": "2 小时前",
+      "title": "谷歌Gemini Live Duplex 1上线，边看边听还会抢话反驳",
+      "summary": "共享屏幕或摄像头后，AI 不仅能边看边听，还会直接打断你并反驳。谷歌 DeepMind 在 AI Studio 推出全双工多模态模型 Gemini Live Duplex 1，以 90.9 分登顶 Artificial Analysis 语音到语音指数，同场还带来了支持 70 多种语言的升级音频模型 Gemini Live 1。",
+      "reads": "14万",
+      "ago": "3 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "官方表示，π₁ 主打灵巧与精准执行，能在多个层面同步推理以支撑更长、更复杂的任务。",
-        "官方发布的代际 50% 任务进展范围图横跨 2025 至 2027 年，涉及 π₀ 与 GPT-6.2 Astra 等模型。",
-        "前述爆料对比显示，Physical Intelligence 8 个月前的自家模型连续作业时长仅为 39 秒。",
-        "该爆料还称，π₁ 采用动作与视觉、语言一起预训练的路线，而非后期再挂控制器。"
+        "在 Artificial Analysis 语音到语音指数中，Gemini Live Duplex 1 拿下 90.9 分位列第一，小幅领先 Phonic…",
+        "谷歌官方演示里，用户在介绍技术架构时要求「太学术就打断我」，模型随即叫停并吐槽「企业黑话太多」，随后还就「热狗算不算三明治」与人当场抬杠。",
+        "媒体发布的实测视频显示，当用户拿着葡萄和橙子却口误说成「红苹果」时，模型直接纠正那是橙子，并建议先吃更方便入口的葡萄。",
+        "同步上线的 Gemini Live 1 面向实时语音应用开发，支持 70 多种语言和 2000 多种声音，官方称其叙述更清晰流畅，复杂任务跟进能力也更强。"
       ],
       "quote": {
-        "who": "SuSu_酥酥",
+        "who": "NIK",
         "role": "",
-        "said": "什么？！Physical Intelligence 刚放的多模态模型 π₁，物理任务碾压了 Fable 5.2、GPT-6.2 Astra！让机器人连续干活！ π₁ 能连续干到 6 分 53 秒 Astra 32 秒 Fable 20 秒 他们自己 8 个月前的模型也才 39 秒 已经能在没见过的公寓里做饭、自己调磨豆机参数做浓缩、还能焊线束。 动作和视觉、语言一起预训练，而不是后期挂控制器。 数字世界的长程推理大家…"
+        "said": "突发：Google 发布 Gemini Live Duplex 1：碾压 OpenAI GPT-Live-1 一个真正的全双工多模态实体，能实时看（1 FPS 连续视觉）、听（连续 16kHz）、笑、反应、插话（4.09 情商），拥有 2000 种人声，现在持续醒在你的电脑上，像坐在你旁边的真人一样，自己决定何时打破沉默并主动插话"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 9,
-      "line": "[榜第9位 · 8.6万 · 模型与能力] 传连干6分53秒！Physical Intelligence放出动作模型π₁"
+      "line": "[榜第9位 · 14万 · 模型与能力] 谷歌Gemini Live Duplex 1上线，边看边听还会抢话反驳"
     },
     {
-      "title": "谷歌把Mac版Gemini电脑操控免费了，后台帮你点击填表，还连上苹果邮件日历",
-      "summary": "Mac 版 Gemini 一口气端出三项免费更新，连 Computer use 操控电脑也直接免费了，能在后台跨应用和网页帮你点击、打字、填表，还不抢你屏幕。Google Gemini 官方表示新功能今天起向 18 岁以上个人账户陆续推送，顺带还打通了苹果原生应用和聊天旁改文件。",
-      "reads": "15万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
+      "title": "谷歌Gemini Live连发两款实时模型！霸榜语音第1和第3，能边看边插话",
+      "summary": "语音助手终于告别对讲机模式！谷歌推出 Gemini Live Duplex 1 与 Live 1，联手包揽 Artificial Analysis 语音榜第 1 和第 3。谷歌 CEO Sundar Pichai 宣布，Duplex 1 能边看边听边说并自然插话，Live 1 多语言任务完成率达 88%，已接入 Gemini App 边聊边办事。",
+      "reads": "21万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Computer use 支持从照片文件夹整理二手转卖清单等跨文件、应用和网页操作，目前仅在美、印、日、韩以英语提供。",
-        "支持接入 Apple Mail、备忘录、提醒事项、日历和信息，可将邮件和短信待办拉进提醒事项、把旅行笔记转成日历事件或用备忘录准备明日会议，且未经用户批准不…",
-        "苹果原生应用集成目前仅在美国以英语提供，其他国家后续跟进。",
-        "文件可在聊天窗口旁打开精修，支持将连接文件夹、笔记、CSV 或 PDF 转化为 Google Workspace 文档、演示文稿、电子表格或 Web 应用…"
+        "官方演示中，Duplex 1 面向开发者在 Google AI Studio 与 Live Interactions API 开放，可共享实时摄像头或屏幕并…",
+        "据博主宝玉解读，Artificial Analysis 语音对话综合榜上 Duplex 1 得 90.9 分、Live 1 得 89.6 分，分列第一和第三…",
+        "据谷歌官方图表及宝玉解读，Live 1 在 Tau-Bench 3.0 Voice 的 88.0% 成绩较上一代（79.2%）提升明显，对比对象为 Open…",
+        "据宝玉解读，Live 1 支持 70 多种语言且已在 Gemini App 手机端免费推送（暂不含英国和欧洲经济区），可通过已连接的 Gmail、日历、Do…"
       ],
       "quote": {
         "who": "宝玉",
         "role": "",
-        "said": "求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！"
+        "said": "Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 15万 · 产品与生态] 谷歌把Mac版Gemini电脑操控免费了，后台帮你点击填表，还连上苹果邮件日历"
+      "line": "[榜第10位 · 21万 · 模型与能力] 谷歌Gemini Live连发两款实时模型！霸榜语音第1和第3，能边看边插话"
     },
     {
-      "title": "说好的合作黄了？Anthropic被曝拟举债170亿美元买英伟达芯片",
-      "summary": "谁说英伟达那笔5000亿美元大单黄了？Anthropic正被曝与贷款方洽谈筹集约170亿美元债务资金，专门用来采购英伟达芯片。据彭博社援引知情人士称，高盛、阿波罗和黑石都在参与洽谈安排这笔融资，这也是今年早些时候英伟达宣布5000亿美元合作后的首笔此类交易。不过融资尚处早期阶段，规模和结构等细节仍可能生变。",
-      "reads": "14万",
-      "ago": "3 小时前",
-      "category": "资本与算力",
+      "title": "边看边听还能随时插话！谷歌发布Gemini Live Duplex 1",
+      "summary": "跟AI聊天终于不用干等回合了。谷歌推出首款同时看、听、说的全双工模型Gemini Live Duplex 1，可随时插话、共享画面，AI还会用「嗯哼」和轻笑接话并中途纠错。同场发布的Gemini Live 1支持70多种语言，两款均已上线AI Studio，Live 1今日起推送至手机端Gemini App。",
+      "reads": "27万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "参与安排这笔芯片债务融资的机构包括高盛（Goldman Sachs）、阿波罗全球管理（Apollo Global Management）以及黑石（Black…",
-        "此前曾有传闻称英伟达与 Anthropic 的 5000 亿美元合作已经终止，此次融资洽谈表明双方合作仍在继续推进。",
-        "AI 与芯片专栏作者 tae kim 借此反讽此前的流产传闻，调侃称「但我听说英伟达那笔 5000 亿美元的华尔街合作已经黄了？」。"
+        "在 Artificial Analysis 的 Speech-to-Speech Index 榜单中，新模型拿下第 1 和第 3 名，并在 Hume 的 R…",
+        "使用 Gemini Live Duplex 1 时，人在句中停顿或随口插一句「嗯」「收到」都不会打断它的思路，共享摄像头或屏幕时它也能边说边持续观察画面。",
+        "Gemini Live 1 在 70 多种语言中带来了更温暖、清晰且稳定的声音，手机端用户在聊天结束后还能把任务交给后台继续完成。",
+        "官方演示中，Gemini Live Duplex 1 不仅能在讲述者满嘴术语时直接喊停纠偏、争论热狗算不算三明治，还能盯着白板草图一步步猜出画的是海盗船。"
       ],
       "quote": {
-        "who": "Evan",
+        "who": "Google",
         "role": "",
-        "said": "Anthropic $ANT 正与贷款方洽谈，拟筹集约 170 亿美元用于从 Nvidia $NVDA 购买芯片 - Bloomberg"
+        "said": "Gemini Live 1 在 70 多种语言中带来更温暖、清晰且稳定的声音，在 Hume 的 Real World VoiceEQ 排行榜上与 Duplex 1 并列领先，主打自然语音表现。 今天开始在 @GeminiApp 的 Gemini Live 中推出，你可以边聊边处理任务，展示你看到的内容，并在聊天结束后让任务在后台继续完成。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 14万 · 资本与算力] 说好的合作黄了？Anthropic被曝拟举债170亿美元买英伟达芯片"
+      "line": "[榜第11位 · 27万 · 模型与能力] 边看边听还能随时插话！谷歌发布Gemini Live Duplex 1"
     },
     {
-      "title": "Claude平台OpenTelemetry追踪转正，MCP调用也能全程监控",
-      "summary": "写Agent和跑Claude Code终于不用盲猜哪里烧Token、哪一步报错了。Anthropic正式将Claude平台的OpenTelemetry追踪推向全面可用，覆盖AWS与Google Cloud托管模型，可直接把Messages API、Managed Agents和Claude Code的数据接进现有监控工具。",
-      "reads": "7.9万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
+      "title": "亚马逊、微软获准入群，白宫《超级智能协议》凑齐8大科技巨头",
+      "summary": "亚马逊和微软双双获准签署《白宫超级智能协议》，这份原本由六大巨头握在手里的名单正式扩充到8家。特朗普亲自发文宣布这一决定，表示经过慎重考虑才同意让这两家科技巨头加入，还透露不少优秀公司和强国也对签约兴致勃勃。两家接下来将作出同等承诺，协同「超级智能部队」推动美国在超级智能领域的领先与安全。",
+      "reads": "5.6万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "相比此前的公测版，正式版新增支持追踪MCP服务器内部的工具调用链路。",
-        "支持直接监控Token用量与异常报错，并能精准定位批量请求中的失败项。",
-        "官方同步提供20多份接入指南，方便把追踪数据接进更多外部监控工具。"
+        "该协议最初于2026年9月签署，首批签约方包括Anthropic、Google、Meta、NVIDIA、OpenAI和SpaceX共六家公司。",
+        "特朗普在声明中提及「超级智能部队」（SIF），称其正与首批六家「超级智能公司」迅速高效地协同履行保护美国人利益与改善生活的承诺。",
+        "除科技公司外，该协议的协调范围还涵盖了消费者、公共利益团体、关键基础设施提供商以及宗教组织。",
+        "特朗普在发文中将超级智能（SI）形容为许多人认为比工业革命和互联网意义更重大的领域，并称该协议自9月签署以来已取得巨大成功。"
       ],
       "quote": {
-        "who": "ClaudeDevs",
+        "who": "Kalshi",
         "role": "",
-        "said": "OpenTelemetry 追踪功能现已在 Claude 平台正式全面可用，包括 AWS 上的 Claude 平台和 Google Cloud 上的 Claude 模型（Anthropic 托管）。 你可以将来自 Messages API、Claude Managed Agents 和 Claude Code 的追踪数据发送到你已经使用并喜爱的监控工具中。 文档："
+        "said": "突发：特朗普称亚马逊和微软将获准签署白宫《超级智能协议》"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 7.9万 · 产品与生态] Claude平台OpenTelemetry追踪转正，MCP调用也能全程监控"
+      "line": "[榜第12位 · 5.6万 · 政策与安全] 亚马逊、微软获准入群，白宫《超级智能协议》凑齐8大科技巨头"
     },
     {
-      "title": "特朗普政府盯上AI抢饭碗！美国劳工部找OpenAI等四巨头要招聘数据",
-      "summary": "美国政府终于亲自下场摸底 AI 抢饭碗了，特朗普政府已启动追踪 AI 如何改变美国就业。据海外金融快讯消息，美国劳工部正从 OpenAI、Google、Meta 和 Amazon 获取数据，专门盯着 AI 对招聘环节的实际影响。眼下对 AI 引发失业的担忧正不断升温，官方这波动作相当于直接找来造 AI 的巨头「交底」。",
-      "reads": "9.2万",
-      "ago": "3 小时前",
+      "title": "Anthropic前安全主管宣誓揭老底：安全靠发夹胶带拼凑，警告只换来一个赞",
+      "summary": "安全防线被 CEO 内部形容为「用发夹和胶带勉强拼凑」，警告备忘录只换来高层在 Slack 回的一个赞。Anthropic 前安全防护研究主管 Mrinank Sharma 在针对公司的诉讼中提交 24 页宣誓证词，指控其为发 Claude Opus 4 放宽规则、危及生命。不过也有质疑称他 2 月已离职，证词过时且无实际事故。",
+      "reads": "12万",
+      "ago": "4 小时前",
       "category": "政策与安全",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "证词转述 Dario Amodei 内部文件称，公司靠「朝更容易达标的方向」解读标准才勉强过关 ASL-3 安全；他在 Slack 称 Sam Altman…",
+        "据转述，Claude Opus 4 发布前测试已现协助制造 CBRN（化生放核）武器的越狱漏洞，但高层拒绝给数周修复期并靠「感觉」拍板上线；发布数月后，一家…",
+        "另有帖文援引证词称，Opus 4 发布前约 8 天，Anthropic 悄悄修改脚注，将「高深内部人员」和「被国家渗透的内部人员」排除在 ASL-3 防护外…",
+        "证词描述内部风险讨论一度从「降低 100–1000 倍超额风险」退让到「4 倍即可」；员工被告知加入不是找工作而是「志愿参战」，私下却吐槽「房间里没有成年人…"
+      ],
       "quote": {
-        "who": "unusual_whales",
+        "who": "Max For AI",
         "role": "",
-        "said": "突发：随着对 AI 导致失业的担忧加剧，特朗普政府已开始追踪 AI 如何改变美国就业。 劳工部正从 OpenAI、Google ($GOOGL)、Meta ($META) 和 Amazon ($AMZN) 获取数据，以追踪 AI 对招聘的影响。"
+        "said": "🚨Anthropic前安全防护研究负责人正式站出来指控老东家，称这家公司既不诚实，也不值得信任。。。 还记得今年2月，那个从 @AnthropicAI 辞职，说自己想去读诗歌学位的AI安全研究员吗？ 时隔十个月，他终于把当初没能公开说的事情讲了出来。 @MrinankSharma ，Anthropic前安全防护研究团队负责人，今天公开了自己在一起针对 $ANT 的诉讼中提交的宣誓证词。 他直言，Anthropic并不…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 9.2万 · 政策与安全] 特朗普政府盯上AI抢饭碗！美国劳工部找OpenAI等四巨头要招聘数据"
+      "line": "[榜第13位 · 12万 · 政策与安全] Anthropic前安全主管宣誓揭老底：安全靠发夹胶带拼凑，警告只换来一个赞"
     },
     {
-      "title": "OpenAI传2月公开IPO申请、春季上市，扩信用额度却让银行犯难",
-      "summary": "OpenAI一边筹备春季上市，一边却在IPO前夕接连碰壁：找银行商讨扩大循环信贷额度引来担忧，还和Anthropic、Meta一起被美国四个州起诉要求停止所有训练。据The Information报道，OpenAI曾讨论在2月公开IPO申请文件；路透社则披露了银行端的顾虑，同日国会民主党人也接连抛出AI监管新动作。",
-      "reads": "6.4万",
-      "ago": "2 小时前",
-      "category": "资本与算力",
+      "title": "把橙子说成红苹果，谷歌全双工模型Gemini Live当场纠错",
+      "summary": "谷歌推出 Gemini Live 1 与全双工模型 Gemini Live Duplex 1，后者能同时看、听、说。谷歌研究员 Logan Kilpatrick 晒出演示，用户把橙子误叫成红苹果，模型立刻出声纠错并聊起先吃哪个。支持 70 种语言、2000 种声音的 Gemini Live 1 现已生产就绪。",
+      "reads": "18万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "The Information执行主编Amir Efrati转发消息称，OpenAI曾讨论在2月公开IPO申请文件，另有转述提到其计划2月提交申请并于春季上…",
-        "路透社报道，OpenAI近几周接触多家银行商讨在IPO前扩大循环信贷额度，但部分银行对此表达了担忧",
-        "罗德岛、新墨西哥、肯塔基和新罕布什尔四个州起诉OpenAI、Anthropic和Meta，要求三家公司停止所有训练",
-        "Hakeem Jeffries发布了民主党的《AI权利法案》"
+        "Logan Kilpatrick 透露，谷歌实时模型的使用量近期增长非常快。",
+        "演示画面包含用户视频、用户音频与 Gemini Live Duplex 1 音频三条实时轨，模型纠错后还能结合葡萄「拿起来就能吃」的特点给出建议，并在用户改…",
+        "KOL Chubby♨️ 评论称，谷歌目前在语音转语音指数（speech-to-speech index）中排名第一。"
       ],
       "quote": {
-        "who": "Andrew Curran",
+        "who": "Chubby♨️",
         "role": "",
-        "said": "AI 联合委员会的最新进展。"
+        "said": "Google 没有停下脚步。他们现在旨在每个领域都登顶。他们目前在语音到语音指数中排名第一，拥有最佳的实时模型。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 6.4万 · 资本与算力] OpenAI传2月公开IPO申请、春季上市，扩信用额度却让银行犯难"
+      "line": "[榜第14位 · 18万 · 模型与能力] 把橙子说成红苹果，谷歌全双工模型Gemini Live当场纠错"
     },
     {
-      "title": "谷歌Gemini Notebook把音频做成纪录片了，支持10人同台配音效",
-      "summary": "Gemini Notebook 音频概览累计生成量已突破 2.5 亿条，谷歌顺势推出 Beta 版「沉浸式音频概览」。这回不光能加音乐和音效，还能自由调整口音、语气与主持人角色，直接定制成纪录片、调查报告或新闻简报等节目。",
-      "reads": "6.2万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
+      "title": "Claude封号误伤正常用户，Anthropic回应：别开新号直接申诉",
+      "summary": "最近 Claude 封号潮连正常账号也未能幸免。Anthropic 的 Claude Code 技术团队成员 Lydia Hallie 公开回应，承认确实有正常账号被误伤，封号激增源于官方正加大力度打击倒卖账号农场、大规模蒸馏与网络攻击。她呼吁疑似被误封的用户别去注册新号，直接登录被封账号走申诉通道。",
+      "reads": "12万",
+      "ago": "4 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "单期音频最多支持 10 位讲者同台对话，覆盖 80 多种语言。",
-        "生成时可直接选用推荐节目模板，也能按个人学习风格完全自定义。",
-        "该功能目前处于 Beta 测试阶段，正面向用户逐步推送。"
+        "Lydia Hallie 指出，倒卖 Claude 访问权限的账号农场不仅违规，还会让使用者的数据面临风险。",
+        "除了账号农场、蒸馏和网络攻击，官方也在重点封禁来自未支持地区的访问，以及为绕过封禁而新建的账号。",
+        "已有用户反馈自己的封禁已被解除，并称赞沟通的 Anthropic 员工态度友好，但也担忧没有发声渠道的普通人是否能顺利纠偏。",
+        "针对评论区网友的地区疑问，Lydia Hallie 明确回复澳大利亚属于支持地区，并主动索要对方账号 ID 进行排查。"
       ],
       "quote": {
-        "who": "Google",
+        "who": "Lydia Hallie ✨",
         "role": "",
-        "said": "自 @Gemini_Notebook 首次上线以来，用户已创建了超过 2.5 亿个音频概览。现在，我们正推出一种新格式：沉浸式音频概览，处于 Beta 阶段。 你可以通过以下方式让音频体验更贴合你的学习风格： 🎵 添加音乐和音效 🗣️ 调整口音、语气、语言，以及主持人的角色 🎬 定制成符合你口味的节目形式，如纪录片、调查报告、新闻简报等"
+        "said": "@StevenHuang0x 澳大利亚地区已支持，能私信发一下你的账号 ID 吗？我们查一下。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 6.2万 · 产品与生态] 谷歌Gemini Notebook把音频做成纪录片了，支持10人同台配音效"
+      "line": "[榜第15位 · 12万 · 政策与安全] Claude封号误伤正常用户，Anthropic回应：别开新号直接申诉"
     },
     {
-      "title": "Windows版Gemini上新，按Alt+G随时呼出迷你窗，还能直接改本地文件",
-      "summary": "Windows 电脑上用 Gemini 终于不用来回切页面了，按下 Alt+G 就能在任何应用上方呼出轻量级悬浮聊天窗。它还能直接共享当前打开的窗口获取即时帮助，甚至连上本地文件夹直接在电脑上整理和编辑文件。",
-      "reads": "8.4万",
+      "title": "量化交易从20%飙至71%！GPT-6.3 Astra单任务烧118美元",
+      "summary": "GPT-6.3 Astra在专家级经济任务上直接跳涨10个百分点，量化交易得分更从20%飙升至71%，但单任务平均成本也从47美元涨到了118美元。据SemiAnalysis发布的GDPx基准测试，该模型以29.3%的总分在6大领域领先全部28款参测模型，OpenAI总裁Greg Brockman也转发称赞其经济实用任务表现极佳。",
+      "reads": "6.1万",
       "ago": "3 小时前",
-      "category": "产品与生态",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "迷你聊天和窗口共享功能正在全球范围内逐步推出，Workspace 账户同样可用。",
-        "连接本地文件夹功能目前仅向 18 岁以上的个人账户开放，暂不支持欧洲经济区、英国、瑞士和尼日利亚。",
-        "Google Gemini 团队表示，暂未开放的地区正在加紧推进支持，后续还将陆续为 Windows 版带来更多桌面端能力。"
+        "比前代领跑者GPT-6.2 Astra高出10分，创下GDPx基准测试史上最大单次飞跃，但顶尖模型在专家级任务上总分仍未突破30%。",
+        "领先全部28个模型的6大领域分别为量化交易、硬件设计、材料科学、软件工程、芯片设计和递归自我改进，其中金融、法律和网络安全得分无变化，对齐度反而下降。",
+        "芯片设计得分从15.3%跃升至29.4%（第二名仅15.6%），硬件设计从24.4%升至44.1%；OpenAI本周还将自研Jalapeño芯片提交至Age…",
+        "在备受关注的递归自我改进（端到端训练、评估并改进模型）上，OpenAI最佳得分从GPT-6 Astra的24.9%、6.2 Astra的33.2%一路升至3…"
       ],
       "quote": {
-        "who": "Google Gemini",
+        "who": "Greg Brockman",
         "role": "",
-        "said": "Windows 用户，这条是给你们看的。 现在在 Windows 版 Gemini 应用中，你可以按 Alt+G 在任何应用上唤起迷你聊天窗口，分享窗口以获取即时帮助，还能连接本地文件夹，直接在 PC 上整理和编辑文件。 更多桌面功能将陆续在 Windows 上发布。立即下载应用体验： 迷你聊天和窗口分享功能正在全球范围内推出，包括 Workspace 账户。连接文件夹功能适用于个人账户（18+），但不包括欧洲经济区…"
+        "said": "gpt-6.3 astra 在处理具有经济价值的任务上表现极其出色"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 8.4万 · 产品与生态] Windows版Gemini上新，按Alt+G随时呼出迷你窗，还能直接改本地文件"
+      "line": "[榜第16位 · 6.1万 · 模型与能力] 量化交易从20%飙至71%！GPT-6.3 Astra单任务烧118美元"
     }
   ],
   "board_count": 16,
