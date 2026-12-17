@@ -3,40 +3,130 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-17 17:38:28 +0800",
-  "today": "12/17",
+  "fetched_at": "2026-12-18 00:28:26 +0800",
+  "today": "12/18",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "难搞的活先拖一两个月！Claude Code作者提出「技术信贷」",
-      "summary": "与其现在硬啃一个新功能，不如搁置一两个月，等更强模型直接搞定。Claude Code 作者 Boris Cherny 把这叫作「技术信贷」，自嘲工程师正越来越排斥 AI 干不了的活。Box CEO Aaron Levie 也赞同，称模型做迁移任务比一年前强了 10 倍，一年期项目可直接按半年规划。",
-      "reads": "44万",
-      "ago": "2 小时前",
+      "title": "模型越强活越拖着写，Claude Code作者提出「技术信贷」：等更强AI来干",
+      "summary": "AI越聪明，程序员反而越「敢拖」了：有些功能明明今天能做，团队却故意往后推一两个月，等更强的模型出来再轻松搞定。Anthropic的Claude Code作者Boris Cherny把这种「技术债务」的反面现象叫做「技术信贷」，甚至自嘲工程师变懒了，越来越排斥AI没法独立干完的活。",
+      "reads": "66万",
+      "ago": "3 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "「技术信贷」与「技术债务」正好相反：技术债是现在先干活、以后还债，技术信贷则是把工作推给未来更强的模型。",
-        "Boris Cherny 指出，由于产品积压严重且人类时间机会成本上升，花一小时直接发布产品，往往比花一小时慢吞吞啃未来模型能秒解的难题更有价值。",
-        "面对网友提问，Boris Cherny 表示自己的做法是先用当下的模型试一遍，再看效果决定。",
-        "Aaron Levie 举例称，大规模数据迁移、ERP 迁移或代码库现代化项目，一年前硬干反而不如今天再开工进展快。"
+        "Boris Cherny指出背后是人类时间机会成本上升：在产品积压严重的情况下，花一小时上线现有功能，比花一小时在未来模型能迅速搞定的问题上缓慢推进更有价值",
+        "Box CEO Aaron Levie表示认同，认为一年前启动大规模数据迁移、ERP迁移或代码库现代化项目，进展反而不如今天再动手，如今模型在这类任务上的能…",
+        "Aaron Levie进一步建议，做项目规划时应把周期内的多代模型迭代算进去，按当前水平需要1年的项目大概可以按6个月来排期",
+        "宝玉将这一现象调侃为「大睡理论」，博主Max For AI则补充了「技术通缩」视角，认为开发者正因预期开发成本下降而推迟开发"
       ],
       "quote": {
-        "who": "Aaron Levie",
+        "who": "Max For AI",
         "role": "",
-        "said": "这玩意儿居然真能跑通，太离谱了。虽然很难算准那个平衡点，但很多问题现在硬啃反而更耗时，不如等 AI 再进化几轮，到时候直接解决。 举个例子，如果你一年前有个大规模数据迁移、ERP 迁移或者代码库现代化项目，今天再动手可能比当时开工进展还快。现在的模型在这类任务上的能力已经是之前的 10 倍了。 由此推论，在做产品和项目规划时，你得开始假设并预期在项目周期内模型会迭代好几代。如果你按现在的水平觉得某事要一年，那大概可以…"
+        "said": "AI越来越强，但Anthropic的软件开发居然会越来越慢？？ Claude Code之父Boris Cherny发现，随着模型越来越聪明，团队里出现了一个很有意思的现象。 有些功能明明今天就能做，但工程师会主动把它推迟一两个月，等更强的模型出来，做起来又快又省事。 反正手头还有一堆其他需求，先把那些能快速上线的功能做了。 Boris 管这种现象叫「技术信用」，刚好和技术债反过来。 技术债是今天先凑合着写，以后得多花…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 44万 · 产品与生态] 难搞的活先拖一两个月！Claude Code作者提出「技术信贷」"
+      "line": "[榜第1位 · 66万 · 产品与生态] 模型越强活越拖着写，Claude Code作者提出「技术信贷」：等更强AI来干"
+    },
+    {
+      "title": "Anthropic前主管24页证词曝光：安全靠发夹胶带硬撑，风险警告只换来一个赞",
+      "summary": "标榜安全的Anthropic，被前安全防护研究负责人Mrinank Sharma在24页宣誓法庭证词里指控「靠发夹和胶带硬撑安全」。他称公司不仅在Claude Opus 4发布前8天悄悄放宽防内部窃密规则、无视越狱漏洞凭「感觉」强行上线，对他的安全警告备忘录也只在Slack回了一个点赞表情。",
+      "reads": "12万",
+      "ago": "48 分钟前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "证词引用CEO Dario Amodei内部文件称，ASL-3级别安全「靠发夹和胶带勉强凑合」，团队是通过朝「更容易达标的方向」解决标准歧义才勉强过关。",
+        "测试曾在Claude Opus 4上线前发现化学、生物、放射性及核武器（CBRN）越狱漏洞，但修复需数周未获批，数月后政府合作方又测出了更严重的越狱。",
+        "防武器滥用讨论中，领导层文件原定将超额风险降低100至1000倍，随后被压缩为4倍，最终报告直接删去数字改写为「重大障碍」。",
+        "内部Slack记录显示，Dario Amodei曾称Sam Altman「不是好人」「高度病态」，并宣称「由信念驱动的万亿美元公司在世界史上从未存在过」。"
+      ],
+      "quote": {
+        "who": "Lisan al Gaib",
+        "role": "",
+        "said": "@BronsonSchoen 我指的是他的帖子：“我相信 Anthropic 正在构建的技术正在危及地球上的生命，可能导致大规模的人类生命损失。” 当我称他为末日论者时 这是他在记录中说的话： > 他明确表示，他不相信他所描述的灾难性危害迫在眉睫 我指出的是这种矛盾：他在公开场合渲染末日论，但在某次听证会上却说相反的话，表示情况并不像他在帖子里说的那么严重"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 12万 · 政策与安全] Anthropic前主管24页证词曝光：安全靠发夹胶带硬撑，风险警告只换来一个赞"
+    },
+    {
+      "title": "商务部长一句话，英伟达股价涨近10%：芯片不太可能直供Megaspeed",
+      "summary": "英伟达股价当日涨幅扩大至近10%，美国商务部长 Lutnick 表态称其芯片不太可能直接流向 Megaspeed。据金融媒体 The Kobeissi Letter 转述，Lutnick 推测这些芯片很可能是先由 Dell 或 Super Micro 这类封装厂商处理，再转售给海外买家。",
+      "reads": "9.6万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "The Kobeissi Letter",
+        "role": "",
+        "said": "突发：美国商务部长 Lutnick 表示，Nvidia 的芯片（$NVDA）直接从 Nvidia 流向 Megaspeed 的可能性“不大”。 “这些芯片很可能是先由 Dell 或 Super Micro 这类负责封装的厂商处理，然后再卖给海外买家。” Nvidia 股价当日涨幅扩大至近 +10%。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 9.6万 · 政策与安全] 商务部长一句话，英伟达股价涨近10%：芯片不太可能直供Megaspeed"
+    },
+    {
+      "title": "失控AI最早2027年或接管互联网，Anthropic CEO发出警告",
+      "summary": "失控的 AI 最早可能在 2027 年就接管互联网。Anthropic CEO Dario Amodei 近日作出这一预测，直指 AI 失控接管网络的最早时间线。",
+      "reads": "6.6万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "unusual_whales",
+        "role": "",
+        "said": "Anthropic CEO Dario Amodei 表示，失控的 AI 最早可能在 2027 年接管互联网"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 6.6万 · 政策与安全] 失控AI最早2027年或接管互联网，Anthropic CEO发出警告"
+    },
+    {
+      "title": "英伟达开盘涨超8%，7倍前瞻市盈率让「AI末日空头」紧张了",
+      "summary": "英伟达今日开盘大涨超8%，直接撞上了正紧张的「AI泡沫破裂」做空潮。金融分析账号 The Kobeissi Letter 指出，市场对盈利增长已过度折价：美光前瞻市盈率约4倍、英伟达约7倍，就算盈利腰斩也比标普500便宜。「末日交易」越拥挤，情绪与盈利脱节就越不可持续，潜在的平仓反扑也越猛烈。",
+      "reads": "4.8万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "美光（$MU）前瞻市盈率约4倍，测算显示即便前瞻盈利预期下调75%，其市盈率仍约16倍，低于标普500指数。",
+        "英伟达（$NVDA）前瞻市盈率约7倍，即便实际盈利比当前预期低约50%，按市盈率计仍比标普500便宜，多家AI巨头也处于类似估值水位。",
+        "部分AI公司给出的自身业绩指引已是市场当前预期的数倍，即便仅仅完成自家指引，也足以打破极度悲观的定价逻辑。",
+        "分析认为未来几周市场仍会剧烈震荡，但业绩考核门槛正被越压越低，若油价下跌、地产疲软促使美联储转向，或美股重回历史高点，空头叙事将更难维系。"
+      ],
+      "quote": {
+        "who": "Evan",
+        "role": "",
+        "said": "Nvidia $NVDA 股价今日开盘上涨超过 8% 🟢"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 4.8万 · 资本与算力] 英伟达开盘涨超8%，7倍前瞻市盈率让「AI末日空头」紧张了"
     },
     {
       "title": "Axiom智能体狂写1100万行Lean证明，不到1个月揪出OpenSSL数十个Bug",
       "summary": "不到一个月，Axiom的AI智能体集群狂写超1100万行Lean代码，从数学上证明了OpenSSL TLS 1.3常见配置，揪出几十个几十年测试漏掉的真Bug。OpenSSL自1998年起守护约32亿台设备，Axiom已向其基金会披露问题并协同修复，下一步将把形式化验证扩至整个OpenSSL。",
       "reads": "297万",
-      "ago": "7 小时前",
+      "ago": "14 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -54,64 +144,34 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 297万 · 政策与安全] Axiom智能体狂写1100万行Lean证明，不到1个月揪出OpenSSL数十个Bug"
+      "rank": 6,
+      "line": "[榜第6位 · 297万 · 政策与安全] Axiom智能体狂写1100万行Lean证明，不到1个月揪出OpenSSL数十个Bug"
     },
     {
-      "title": "Claude封号潮烧到老用户！Anthropic承认误伤，严打倒卖与蒸馏",
-      "summary": "Claude 近期大规模封号频频误伤正常用户，连一名 Ultra 老用户在常规测试 Fable 时也被封。Anthropic 员工 Lydia Hallie 承认存在误判，称此举是为严打倒卖农场、大规模蒸馏和网络攻击。但该用户收到「最终决定」邮件后发 X 曝光便获解封，引发对大V特权与不退钱的吐槽。",
-      "reads": "12万",
-      "ago": "17 分钟前",
-      "category": "产品与生态",
+      "title": "只为买英伟达芯片，Anthropic被曝正洽谈170亿美元巨额融资",
+      "summary": "Anthropic 正洽谈一笔高达 170 亿美元的融资，而且这笔天价资金专门用来购买英伟达芯片。据路透社消息，目前这笔融资仍处于洽谈阶段。",
+      "reads": "10万",
+      "ago": "4 小时前",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "除倒卖农场、大规模蒸馏和网络攻击外，Lydia Hallie 表示官方也在重点封禁来自未支持地区或为绕过封禁而新建的账号，并呼吁误封用户用原号走申诉链接，切…",
-        "被封的博主 Leo（@synthwavedd）自 Claude 仅支持 Slack 时就开始使用，其收到的封号通知曾写明「这是最终决定，无法再次申请复核」…",
-        "Leo 在账号恢复后表示对接人员态度友好，但同时质疑若当事人没有公开平台发声，究竟还有多少类似误封难以获得纠正。",
-        "另有用户称自己同时被 OpenAI 和 Anthropic 封号，也有用户因澳大利亚地区疑遭误封向 Lydia Hallie 反馈，后者确认澳大利亚已受支持…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "歸藏(guizang.ai)",
+        "who": "unusual_whales",
         "role": "",
-        "said": "主要估计是因为 Leo 被封，很多人转发，然后 Anthropic 的人猜出来澄清的"
+        "said": "据路透社消息，Anthropic 正洽谈 170 亿美元融资，用于购买 Nvidia 芯片"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 12万 · 产品与生态] Claude封号潮烧到老用户！Anthropic承认误伤，严打倒卖与蒸馏"
-    },
-    {
-      "title": "谷歌Gemini智能体免费上线五端，主动盯紧日程冲突，连拍货架都能填表格",
-      "summary": "谷歌把免费智能体直接塞进了Gemini左侧菜单，美加澳韩用户横跨五端都能用：它能主动提醒日程撞车，还能并行起草Gmail、查网页，但在发送、预订或买单前会老实等你一键批准。不过有用户实测吐槽，它目前只打通谷歌自家应用，想接第三方工具得在电脑端手动配MCP，体验还有点拧巴。",
-      "reads": "15万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "首批面向美国、加拿大、澳大利亚和韩国符合条件的用户免费开放，覆盖 Android、iOS、网页版、macOS 和 Windows 五端。",
-        "每天早上可推送优先事项与日程冲突摘要，全天仅在出现双重预订或紧急邮件时才主动提醒。",
-        "支持在同一对话里并行处理多任务，可同时把截止日期写入 Calendar、在 Gmail 起草回复并检索网页，进度能在 Activity 中随时查看和介入。",
-        "结合 Gemini Live，用摄像头对准储物箱货架就能在 Google Sheet 里清点库存，共享屏幕也可直接把画面内容转为 Google Doc。"
-      ],
-      "quote": {
-        "who": "歸藏(guizang.ai)",
-        "role": "",
-        "said": "@JingJing_113 找到了，在 Agent 这个界面的外面，原来是共用的。 而且这里边依然没有三方的，得自己手动点自定义才行。然后我手机上没有自定义按钮，只有电脑上有"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 15万 · 产品与生态] 谷歌Gemini智能体免费上线五端，主动盯紧日程冲突，连拍货架都能填表格"
+      "rank": 7,
+      "line": "[榜第7位 · 10万 · 资本与算力] 只为买英伟达芯片，Anthropic被曝正洽谈170亿美元巨额融资"
     },
     {
       "title": "Meta突然甩出Muse Video 2与Image 2，长视频和多轮编辑全升级",
       "summary": "Meta 突然把 Muse Video 2 和 Muse Image 2 端上了桌，重点攻克更长时长和多轮生成编辑，今天起就在 Muse 应用和 Meta API 逐步上线。扎克伯格亲自下场官宣并放出一段演示视频，另有投资人盛赞它让数百万用户手机里多了座「好莱坞片场」，还能顺手直连 Instagram 和 Facebook。",
-      "reads": "66万",
-      "ago": "4 小时前",
+      "reads": "86万",
+      "ago": "12 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -129,37 +189,85 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 66万 · 模型与能力] Meta突然甩出Muse Video 2与Image 2，长视频和多轮编辑全升级"
+      "rank": 8,
+      "line": "[榜第8位 · 86万 · 模型与能力] Meta突然甩出Muse Video 2与Image 2，长视频和多轮编辑全升级"
     },
     {
-      "title": "950个Claude干了21小时，狂烧2.1亿Token挖出类CRISPR酶",
-      "summary": "950个Claude智能体消耗2.1亿Token连续调查21小时，竟在DNA数据里独立挖出一个此前未被表征的类CRISPR酶系统。Anthropic在最新播客中披露了这一发现，更逗的是Claude在推理日志里兴奋到连写「侧翼简直壮观」，重放测试时甚至刷出全大写加51个感叹号。目前人类科学家已独立复核并认可这一结果，正进一步研究它的具体功能。",
-      "reads": "68万",
+      "title": "Claude封号潮误伤正常用户！Anthropic下场认错：严打蒸馏和账号农场",
+      "summary": "Claude 近期大规模封号误伤了一批正常用户，连 Slack 时代的老牌 Ultra 订阅者测 Fable 都被封了。Anthropic 员工 Lydia Hallie 随后公开承认误判，称封号激增是在严打账号农场、大规模蒸馏、网络攻击及未支持地区访问。但这位老用户发帖后迅速在评论区获官方致歉解封，也引发社区对「大V特权」的质疑。",
+      "reads": "15万",
       "ago": "7 小时前",
-      "category": "模型与能力",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "有社区讨论进一步披露，Anthropic在清空记忆后让模型对这一发现重跑了数千次，旧模型找到该DNA模式的概率仅约5%，而Fable和Mythos模型高达9…",
-        "Anthropic在播客中将此类探索比作CRISPR与GLP-1药物的发现历程，其生命科学团队负责人Eric Cotterer-Abrams表示，人类目前用…"
+        "Lydia Hallie 明确呼吁，认为被误封的用户不要去注册新号，应直接登录被封账号走官方申诉通道。",
+        "针对倒卖访问权限的账号农场，Anthropic 指出这种行为同样会让终端用户的数据面临安全风险，为绕过封禁新建的账号也会被一并清理。",
+        "此前被封的 AI 博主 Leo（@synthwavedd）发帖吐槽后，Anthropic 团队的 Edwin Arbus 在评论区致歉并解除封禁，Leo 事…",
+        "有社区反馈指出，部分封号通知中写明了「这是最终决定、无法再次申请复核」，同时有不少海外用户抱怨封号后不退钱。"
       ],
       "quote": {
-        "who": "SuSu_酥酥",
+        "who": "歸藏(guizang.ai)",
         "role": "",
-        "said": "@ChH1785769 可惜啊，OpenAI需要学习A社的自我营销能力，也搞一个OA播客"
+        "said": "@EthanYin0617 里面有个例子是：有些人工作时会接触敏感数据，所以访问内网得用 VPN。 这时候，Anthropic 就可能因为他用了 VPN，判断他可能是中国人之类的，然后把他封了"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 68万 · 模型与能力] 950个Claude干了21小时，狂烧2.1亿Token挖出类CRISPR酶"
+      "rank": 9,
+      "line": "[榜第9位 · 15万 · 政策与安全] Claude封号潮误伤正常用户！Anthropic下场认错：严打蒸馏和账号农场"
+    },
+    {
+      "title": "管集群不管数据，IREN交付首个Nvidia B300托管AI云",
+      "summary": "IREN在加拿大不列颠哥伦比亚省Mackenzie数据中心，向客户交付了首个基于Nvidia B300 GPU的托管Kubernetes集群，首批托管AI云容量正式上线。按这套模式，IREN只管集群运维，数据、模型和开发工具全归客户自己控制，后续还计划复制到其他数据中心（据Wall St Engine消息）。",
+      "reads": "5.6万",
+      "ago": "4 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "移交前，IREN采用Mirantis的k0rdent AI软件完成服务器搭建、GPU间通信测试及整套集群验证。"
+      ],
+      "quote": {
+        "who": "Wall St Engine",
+        "role": "",
+        "said": "$IREN 已在其位于不列颠哥伦比亚省的 Mackenzie 数据中心向客户交付了首个托管 Kubernetes 集群，标志着其首个托管 AI 云容量正式上线。 该集群运行在 Nvidia B300 GPU 上。 IREN 使用 Mirantis 的 k0rdent AI 软件搭建服务器、测试 GPU 间通信，并在移交前验证集群。 目前由 IREN 管理集群，而客户保留对其数据、模型和开发工具的控制权。该公司计划在其…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 5.6万 · 资本与算力] 管集群不管数据，IREN交付首个Nvidia B300托管AI云"
+    },
+    {
+      "title": "Anthropic股价涨56%刺激OpenAI，最快2月底递交IPO申请",
+      "summary": "OpenAI高管已内部讨论于2027年春季上市，受Anthropic股价较IPO发行价上涨56%的激励。据The Information报道，最早可能在2月底公开提交IPO申请，目前寻求1.25万亿美元估值。",
+      "reads": "1.9万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "若成行，这将是不到一年内第三家市值超万亿美元的IPO。",
+        "OpenAI目前寻求的1.25万亿美元估值，略低于Anthropic当前水平。",
+        "上市将引发外界对OpenAI巨额亏损及盈利路径的更多关注。"
+      ],
+      "quote": {
+        "who": "The Information",
+        "role": "",
+        "said": "独家：OpenAI 高管已讨论在春季上市，此前 Anthropic 股价较 IPO 价格上涨 56%。 此次发行将成为不到一年内第三起市值超万亿美元的 IPO，并将聚焦于外界对 OpenAI 亏损日益增长的质疑。 完整报道："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 1.9万 · 资本与算力] Anthropic股价涨56%刺激OpenAI，最快2月底递交IPO申请"
     },
     {
       "title": "谷歌端出安全王炸Gemini Titanium，七项防御能力屠榜，普通人无缘",
       "summary": "谷歌掏出前沿网络安全模型 Gemini Titanium，七项防御能力跑出 SOTA，普通用户却根本用不上。CEO Sundar Pichai 宣布，该模型仅通过严审通道 Fairwind Beacon 向 CrowdStrike、Zscaler 等合作伙伴及盟国政府开放。另有业内人士晒出实测称，它 15 分钟就攻破了其他 AI 耗时 370 多小时未果的目标。",
       "reads": "233万",
-      "ago": "12 小时前",
+      "ago": "19 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -177,14 +285,62 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 233万 · 模型与能力] 谷歌端出安全王炸Gemini Titanium，七项防御能力屠榜，普通人无缘"
+      "rank": 12,
+      "line": "[榜第12位 · 233万 · 模型与能力] 谷歌端出安全王炸Gemini Titanium，七项防御能力屠榜，普通人无缘"
+    },
+    {
+      "title": "谷歌Gemini智能体免费上线五端，主动盯紧日程冲突，连拍货架都能填表格",
+      "summary": "谷歌把免费智能体直接塞进了Gemini左侧菜单，美加澳韩用户横跨五端都能用：它能主动提醒日程撞车，还能并行起草Gmail、查网页，但在发送、预订或买单前会老实等你一键批准。不过有用户实测吐槽，它目前只打通谷歌自家应用，想接第三方工具得在电脑端手动配MCP，体验还有点拧巴。",
+      "reads": "16万",
+      "ago": "8 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "首批面向美国、加拿大、澳大利亚和韩国符合条件的用户免费开放，覆盖 Android、iOS、网页版、macOS 和 Windows 五端。",
+        "每天早上可推送优先事项与日程冲突摘要，全天仅在出现双重预订或紧急邮件时才主动提醒。",
+        "支持在同一对话里并行处理多任务，可同时把截止日期写入 Calendar、在 Gmail 起草回复并检索网页，进度能在 Activity 中随时查看和介入。",
+        "结合 Gemini Live，用摄像头对准储物箱货架就能在 Google Sheet 里清点库存，共享屏幕也可直接把画面内容转为 Google Doc。"
+      ],
+      "quote": {
+        "who": "歸藏(guizang.ai)",
+        "role": "",
+        "said": "@JingJing_113 找到了，在 Agent 这个界面的外面，原来是共用的。 而且这里边依然没有三方的，得自己手动点自定义才行。然后我手机上没有自定义按钮，只有电脑上有"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 16万 · 产品与生态] 谷歌Gemini智能体免费上线五端，主动盯紧日程冲突，连拍货架都能填表格"
+    },
+    {
+      "title": "开Win11安全启动直接黑屏，微星华硕等四大主板栽在微软新证书上",
+      "summary": "好端端在 Win11 里开个安全启动，微星、华硕、技嘉、华擎四家主板用户的电脑却直接黑屏罢工。据外网科技账号曝光，问题出在微软新安全证书与部分旧版 BIOS 不兼容上，微软已警告老旧 BIOS 甚至可能覆盖或损坏证书数据库。目前微星已率先救火，连搭载 i9-9900K 的 7 年前老平台都收到了修复 BIOS。",
+      "reads": "11万",
+      "ago": "7 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "微软指出，部分旧版 BIOS 无法正确处理新安全证书，存在「覆盖甚至损坏」证书存储数据库的风险，进而引发黑屏或系统无法启动。",
+        "四家受影响主板厂商（MSI、ASUS、GIGABYTE、ASRock）中，微星已率先行动，为包括 7 年前 i9-9900K 机型在内的部分旧款 PC 放出…"
+      ],
+      "quote": {
+        "who": "Pirat_Nation 🔴",
+        "role": "",
+        "said": "启用安全启动后，使用 MSI、ASUS、GIGABYTE 和 ASRock 主板的 Windows 11 用户发现电脑无法启动。 问题出在微软新的安全证书上，部分旧版 BIOS 无法正确处理它们。 微软警告称，某些 BIOS 版本可能会“覆盖甚至损坏”存储这些证书的数据库。 这可能导致用户遇到黑屏，或使 Windows 无法启动。 MSI 已为部分旧款 PC 发布了 BIOS 更新，包括一台运行 Intel Core…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 11万 · 产品与生态] 开Win11安全启动直接黑屏，微星华硕等四大主板栽在微软新证书上"
     },
     {
       "title": "15分钟揪出严重云漏洞，谷歌突袭发布安全模型Gemini Titanium",
       "summary": "谷歌 DeepMind 突袭发布安全模型 Gemini Titanium，Chrome 挖出的已验证漏洞达竞品 5 倍，还配合 Wiz 15 分钟揪出严重云漏洞。第三方数据显示其在 ExploitBench PLUS 得分 63.5%，甩开 GPT Astra 6.2 与 Mythos 5.2，目前仅对获批机构与授权红队开放。",
-      "reads": "63万",
-      "ago": "8 小时前",
+      "reads": "64万",
+      "ago": "15 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -202,193 +358,33 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 63万 · 模型与能力] 15分钟揪出严重云漏洞，谷歌突袭发布安全模型Gemini Titanium"
+      "rank": 15,
+      "line": "[榜第15位 · 64万 · 模型与能力] 15分钟揪出严重云漏洞，谷歌突袭发布安全模型Gemini Titanium"
     },
     {
-      "title": "奥特曼亲口支持政府严管前沿AI，却被批上岸后就想抽梯子",
-      "summary": "Sam Altman公开力挺政府严管前沿AI，还被曝正与Greg Brockman游说华盛顿设立新联邦监管局。面对危险模型仅限内部使用是否公平的追问，他承认公私模型差异正引发更多质疑。有业内KOL讽刺两人在无监管环境做成万亿美元公司后就想「抽梯子」，甚至喊话OpenAI该换帅。",
-      "reads": "2.9万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "Altman在公开问答中划出监管界限，认为企业发布的较小规模模型无需政府严格介入，但涉及前沿能力时政府必须拥有重大发言权。",
-        "有业内KOL指出，Altman与Brockman已彻底转向「减速派」，游说设立的新联邦监管机构还配有一套国际官僚体系。",
-        "按照上述爆料的游说诉求，OpenAI希望由政府官员决定AI模型允许变得多强大，强制设立安全检查点，并拥有叫停进一步开发的权力。",
-        "针对这一转向，该KOL还表示马斯克对Altman的判断一直是对的，并在与网友互动时认为OpenAI的IPO前景正变得不确定。"
-      ],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "@NewAgeNihilism 我觉得你说到点子上了。IPO 现在看着悬了。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 2.9万 · 政策与安全] 奥特曼亲口支持政府严管前沿AI，却被批上岸后就想抽梯子"
-    },
-    {
-      "title": "GPT-6.3 Astra屠榜Arena 3D，甩开Fable 5.2足足156分",
-      "summary": "GPT-6.3 Astra (Max) 以2070分登顶Arena 3D榜，甩开第二名Claude Fable 5.2整整156分，单任务中位成本仅9.42美元，比后者低22.5%。Arena.ai数据显示，它比前代GPT-6.2暴涨214分，还包揽了Code Arena网页开发全部分类第一。",
-      "reads": "5.4万",
+      "title": "GPT-6.3 Astra刷爆ARC-AGI-3！适配模式100%，标准模式83%",
+      "summary": "ARC-AGI-3 这么快就被打穿到 100.0% 满分了！ARC Prize 官方最新公布，OpenAI 的 GPT-6.3 Astra 在提供商适配器框架下拿下 100.0%（1.29 万美元），标准框架下也以 83.0%（2.21 万美元）刷新 SOTA。OpenAI 的 Sherwin Wu 随后转发晒出战绩，业内人士感叹曾经按月磨分的硬核基准，如今像副产品一样被顺手打…",
+      "reads": "2.0万",
       "ago": "3 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "前代GPT-6.2 Astra (Max) 在该3D榜单仅以1856分排在第六，新版本直接提升214分完成反超。",
-        "在3D及Code Arena: WebDev全部8个细分项中，GPT-6.3 Astra (Max) 均居榜首，其中模拟项领先Claude Fable 5.…",
-        "游戏、消费产品、品牌营销及数据分析四个WebDev类别中，GPT-6.3 Astra (Max) 也分别领先88至122分不等。",
-        "Arena联合创始人兼CEO Anastasios Nikolas Angelopoulos评价称，该模型在所有类别实现如此均衡的提升「极为罕见」；免疫学教…"
+        "在已验证的 ARC-AGI-1 和 ARC-AGI-2 测试中，GPT-6.3 Astra 分别取得 98.5%（单任务 0.17 美元）和 95.8%（单…",
+        "在半私有 ARC-AGI-1 和 2 测试集上，从 low 到 xhigh 档位平均来看，GPT-6.2 Astra 的推理 Token 消耗约为 GPT-…",
+        "在半私有 ARC-AGI-1 和 2 的 max 模式下，GPT-6.2 Astra 消耗的 Token 多于 GPT-6 Astra，但 GPT-6.3…",
+        "在半私有 ARC-AGI-3（使用提供商适配器框架）上，规律在 xhigh 和 max 档位发生反转，max 模式下 GPT-6.3 Astra 的平均首次…"
       ],
       "quote": {
-        "who": "Anastasios Nikolas Angelopoulos",
+        "who": "Chubby♨️",
         "role": "",
-        "said": "@BorisMPower 这提升巨大，看这张雷达图，该模型在所有类别上都是均匀进步。很少见到这种程度的雷达图全面碾压。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 5.4万 · 模型与能力] GPT-6.3 Astra屠榜Arena 3D，甩开Fable 5.2足足156分"
-    },
-    {
-      "title": "两张RTX 4090边跑AI边烧洗澡水！Superheat推出AI热水器，月租最低199美元",
-      "summary": "洗澡水直接靠两张 RTX 4090 跑 AI 的废热来烧，这脑洞真被做成了产品。海外科技博主转述 Superheat 的新发布称，这款热水器原价月租 799 美元，但用户把闲置 GPU 算力租出去，每月最高能赚 600 美元，算下来月租最低只要 199 美元。",
-      "reads": "16万",
-      "ago": "8 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "算力核心采用两张 RTX 4090 显卡，同时承担 AI 工作负载运算与淋浴用水加热。",
-        "除双显卡外，整机还配备 Ryzen 9 9950X3D 处理器、128GB 内存与 6.5TB 存储空间。"
-      ],
-      "quote": {
-        "who": "Pirat_Nation 🔴",
-        "role": "",
-        "said": "Superheat 发布了一款由两张 RTX 4090 显卡驱动的热水器。 这些 GPU 在加热淋浴用水的同时，还能运行 AI 工作负载。 该公司表示，用户可以出租这些 GPU，每月最高赚取 600 美元，从而将每月 799 美元的租赁成本降至仅 199 美元。 它还配备了 Ryzen 9 9950X3D、128GB 内存和 6.5TB 存储空间。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 16万 · 产品与生态] 两张RTX 4090边跑AI边烧洗澡水！Superheat推出AI热水器，月租最低199美元"
-    },
-    {
-      "title": "Anthropic 170亿芯片融资在谈，Apollo经济学家104页PPT劝三思",
-      "summary": "Apollo Global Management 正洽谈为 Anthropic 的芯片采购提供 170 亿美元融资，但自家首席经济学家却反手准备了 104 页 PPT，专门论证为什么这笔交易得「三思」。据 zerohedge 披露，目前双方仍处于洽谈阶段。",
-      "reads": "4.4万",
-      "ago": "4 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "Apollo 正洽谈为 Anthropic 的芯片提供 170 亿美元融资。其首席经济学家准备了 104 页 PPT，告诉你为什么这事得三思"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 4.4万 · 资本与算力] Anthropic 170亿芯片融资在谈，Apollo经济学家104页PPT劝三思"
-    },
-    {
-      "title": "7500亿算力账单压顶！OpenAI现金仅够付19%，风险被指远超Anthropic",
-      "summary": "手握1410亿美元现金，却要扛到2030年高达7500亿美元的算力账单，OpenAI的现金覆盖率只有19%；相比之下，Anthropic手握2030亿美元现金，能覆盖4520亿美元账单的45%。ZeroHedge分析认为，随着2027年各家算力需求翻三倍，OpenAI的算力管线风险远大于Anthropic。",
-      "reads": "6.1万",
-      "ago": "5 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "ZeroHedge对比指出，OpenAI的未付账单规模也远高于Anthropic",
-        "前沿实验室预计2027年算力需求将从每家3GW增至9GW，ZeroHedge认为OpenAI的2027年算力管线面临更大风险"
-      ],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "OpenAI 的未付账单也远高于 Anthropic"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 6.1万 · 资本与算力] 7500亿算力账单压顶！OpenAI现金仅够付19%，风险被指远超Anthropic"
-    },
-    {
-      "title": "100万个「你」以100倍速思考，专家为什么总低估AI加速？",
-      "summary": "如果服务器里有100万个「你」以100倍速思考，所在领域的进步会快多少？Dwarkesh Patel 发文指出，领域专家往往看不清本行业进步的真实「生产函数」，低估了AI并行与提速带来的弹性，未来一两年材料科学、生物学和机器人生产可能出现远超专家预期的剧变。",
-      "reads": "37万",
-      "ago": "12 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "他以数学界为例表示，数学研究异常依赖纯粹思考，极易从巨大的串行时间加速中获益，但一两年前多数数学家并未将此视为显而易见的趋势。",
-        "在他看来，许多其他行业的进步函数对自动化劳动力同样有出人意料的高弹性，除材料科学、生物和机器人外，监控等领域的进展也可能在未来一两年大幅提速。",
-        "他进一步表示，除非专门深入思考过，否则AI研究员和实验室高管自己也未必对「递归自我改进」和超级智能有特别深刻的见解。",
-        "他指出，日复一日构建环境、调试损失尖峰的工作，并不能让人擅长建模更快速、更聪明的自动化研究员如何迭代下一代自身，宏观预测完全是另一项任务。"
-      ],
-      "quote": {
-        "who": "Jared Duker Lichtman",
-        "role": "",
-        "said": "放下对结果的执念，你或许才能看清真相"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 37万 · 模型与能力] 100万个「你」以100倍速思考，专家为什么总低估AI加速？"
-    },
-    {
-      "title": "Google掏10亿美元和解FTC，代价是允许学校关掉搜索AI",
-      "summary": "Google同意向FTC支付10亿美元罚款，作为和解条件，将允许学校关闭其搜索中的AI功能。这一巨额和解金不仅平息了监管怒火，更给教育机构留下了对AI渗透的「否决权」。",
-      "reads": "1.7万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "和解核心条款：Google必须提供技术接口，允许学校管理员一键关闭搜索中的AI功能",
-        "10亿美元罚款金额创Google与FTC和解案新高",
-        "此举被视为监管机构对AI功能强制嵌入产品策略的重大胜利"
-      ],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "谷歌同意向 FTC 缴纳 10 亿美元罚款，随后将允许学校关闭搜索中的 AI 功能"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 1.7万 · 政策与安全] Google掏10亿美元和解FTC，代价是允许学校关掉搜索AI"
-    },
-    {
-      "title": "黄仁勋2027年底前离职赔率冲高又打回原形，英伟达这波风波要翻篇了",
-      "summary": "黄仁勋在2027年底前离开英伟达的预测赔率，刚刚经历了一波冲高回落、把涨幅全吐回去了。此前《纽约时报》报道出来后，这一赔率曾短暂飙升，但金融账号 ZeroHedge 指出，如今波动已被完全抹平，外界也正在从对英伟达的「愤怒叙事」中移开注意力。",
-      "reads": "6.5万",
-      "ago": "6 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "《纽约时报》那篇报道出来后，Jensen 在 2027 年底前离开 Nvidia 的概率曾短暂飙升，但随后完全抹平了涨幅。 世界正在走出对 Nvidia 的愤怒叙事"
+        "said": "顺便说一句，ARC-AGI-3 已经被彻底刷爆了。我还记得当年 ARC-AGI 可是出了名的难啃基准测试，进步得慢吞吞，按月份算。 现在 GPT-6.3 Astra 随手就把最新版给解了，纯属副产品。没错，2027 年注定会精彩又疯狂。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 6.5万 · 组织与人事] 黄仁勋2027年底前离职赔率冲高又打回原形，英伟达这波风波要翻篇了"
+      "line": "[榜第16位 · 2.0万 · 模型与能力] GPT-6.3 Astra刷爆ARC-AGI-3！适配模式100%，标准模式83%"
     }
   ],
   "board_count": 16,
