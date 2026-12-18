@@ -3,40 +3,65 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-19 03:41:35 +0800",
+  "fetched_at": "2026-12-19 07:36:10 +0800",
   "today": "12/19",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "能看屏幕还不加速扣额度！OpenAI端出GPT-Live-1.2，全面接管ChatGPT语音",
-      "summary": "OpenAI把全双工架构拉进视频时代，推出能同时听、说、看的GPT-Live-1.2，并直接设为ChatGPT和Codex默认语音模型。Plus及以上用户现可在手机端开摄像头或共享屏幕，且开视频不会加速消耗额度；Free和Go用户也分到了GPT-Live-1.2 Quip。",
-      "reads": "106万",
-      "ago": "35 分钟前",
+      "title": "OpenAI放出GPT-Live-1.2，能边看边聊了！开视频还不加速耗额度",
+      "summary": "OpenAI上线GPT-Live-1.2，把全双工交互直接拉进视频时代——能一边看你的摄像头或手机屏幕，一边同步听和说。ChatGPT（iOS/Android）与Codex付费用户已默认升级，开视频还不加速耗额度，免费和Go用户也分到了1.2 Quip。社区爆料其API音频每分钟0.05美元、音视频0.07美元。",
+      "reads": "183万",
+      "ago": "3 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "遇到复杂问题时，GPT-Live-1.2可将深度推理任务委托给OpenAI前沿模型处理，同时支持精细控制回答详略与何时插话的口头指令。",
-        "ChatGPT内新增15种声音并优化跨语言口音真实度，OpenAI员工Vaibhav Srivastav透露API端也新增了含印度英语在内的10种声音。",
-        "开发者现可通过OpenAI API构建具备视觉能力的语音智能体，并能利用新增的speech_eagerness参数调节智能体插话速度。",
-        "第三方爆料称其API按分钟计费，纯音频为0.05美元、音视频0.07美元、待机0.02美元，最终以官方文档为准。"
+        "推理与语音指令遵循能力增强，模型能自主判断何时插话，并将复杂推理委托给前沿模型处理，适用于组装家具、修车、烘焙及出国翻译菜单路牌等分步指导场景。",
+        "ChatGPT新增15种声音且跨语言口音更自然一致，OpenAI研究员Vaibhav Srivastav透露API同步新增10种声音，包含印度英语。",
+        "开发者可在OpenAI API中使用全双工视频能力构建语音智能体，并通过新增的speech_eagerness参数调节AI插话速度。",
+        "Plus、Pro、Business及Enterprise用户在ChatGPT、Codex以及dot语音通话中均默认使用GPT-Live-1.2。"
       ],
       "quote": {
-        "who": "Greg Brockman",
+        "who": "Tibo",
         "role": "",
-        "said": "能跟 AI 实时视频对话真的有种魔法感，在 ChatGPT 里试试："
+        "said": "实时视频和音频功能正在向 ChatGPT 所有付费套餐推送。语音质量和智能水平也有大幅提升。未来已来。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 106万 · 模型与能力] 能看屏幕还不加速扣额度！OpenAI端出GPT-Live-1.2，全面接管ChatGPT语音"
+      "line": "[榜第1位 · 183万 · 模型与能力] OpenAI放出GPT-Live-1.2，能边看边聊了！开视频还不加速耗额度"
+    },
+    {
+      "title": "Codex挑实验已成常态，OpenAI却坦言研究员常弄不清它选了啥",
+      "summary": "即便在今天，OpenAI研究员也常难以厘清Codex到底做了哪些选择，而模型决定「跑哪个实验」早在8月就已成常态。OpenAI基于内部使用数据与研究员、项目经理访谈，公开了AI辅助研究人类监督的早期发现，试图在模型深度介入研发决策时守住人类的理解力。",
+      "reads": "18万",
+      "ago": "38 分钟前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "OpenAI表示，该研究重点考察智能体如何影响研究设计决策，衡量人类对Codex会话及内部系统的理解程度，并解释模型如何协助人类做出重大决策。",
+        "OpenAI强调上述内容属于早期发现，核心目标是开发更好的方法，在模型对研究进展发挥更大作用时衡量并保留人类的理解力。",
+        "根据OpenAI披露图表的社区解读，模型决定「运行哪个实验来回答AI研发问题」（L3）已在8月成为日常操作。",
+        "同一图表经社区用户使用GPT-6.3 Astra推算显示，OpenAI模型在8月至9月首次开始做出L4级决策（确定待验证的研究假设集合），占比约0.1%，并…"
+      ],
+      "quote": {
+        "who": "ℏεsam",
+        "role": "",
+        "said": "OpenAI 的一张超级图表，展示了我们离完全 RSI 到底有多近： > AI 正在决定如何（HOW）做研究（L3） > 但很少决定研究什么（WHAT）（L4） > 或者下一步要把 AI 研究带向哪里（WHERE）（L5）"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 18万 · 政策与安全] Codex挑实验已成常态，OpenAI却坦言研究员常弄不清它选了啥"
     },
     {
       "title": "12月连发13款模型！谷歌发布Gemini Helium，马斯克赞叹模型生产线",
       "summary": "Google DeepMind 推出 Gemini Helium，刚发一个月的 Hydrogen 直接被替代，连马斯克都夸「模型生产线太强」。据 CNBC 报道，它定价比 OpenAI 和 Anthropic 同类低 25%，输出 Token 较前代少 40% 以上，已接管 Gemini 智能体默认位。",
-      "reads": "101万",
-      "ago": "43 分钟前",
+      "reads": "102万",
+      "ago": "4 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -54,14 +79,87 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 101万 · 模型与能力] 12月连发13款模型！谷歌发布Gemini Helium，马斯克赞叹模型生产线"
+      "rank": 3,
+      "line": "[榜第3位 · 102万 · 模型与能力] 12月连发13款模型！谷歌发布Gemini Helium，马斯克赞叹模型生产线"
+    },
+    {
+      "title": "才发一个多月就换代，谷歌Gemini Helium输出省40%还不涨价",
+      "summary": "Gemini 4 Hydrogen才发一个多月，谷歌就推出接替者Gemini Helium：API单价不变，默认档用少40%以上的输出Token就追平前代最高分，内部测试编码速度最高快2倍。Google CEO Sundar Pichai宣布，这款主打高负载与并行子智能体的模型即日起全面上线。",
+      "reads": "38万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Artificial Analysis智能指数v5.1中Helium最高档（xhigh）得55分领跑同类，高于Hydrogen（50）、Claude Son…",
+        "长上下文能力大幅跃升，在25.6万至100万Token里顺线索查找的GraphWalks测试中Helium得分86.8%，远高于Hydrogen的58.5%…",
+        "第三方Zapier办公自动化测试AutomationBench v1.5上，Helium最高档以52%排第三（前两名均为Neon），超过同为45%的GPT-…",
+        "Google内部评测显示其编码更克制：相比Hydrogen，未要求操作减少一半以上、编造说法少近一半，重复读文件降54%，开发者撤销或回滚率降40%，Gra…"
+      ],
+      "quote": {
+        "who": "宝玉",
+        "role": "",
+        "said": "Gemini Helium 做翻译相当不错，便宜、快、质量高。配合 Antigravity + Open Artifacts，只要把 URL 丢给它让它翻译就行。 翻译效果："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 38万 · 模型与能力] 才发一个多月就换代，谷歌Gemini Helium输出省40%还不涨价"
+    },
+    {
+      "title": "Meta突袭放出30B模型Muse Glimmer 1.5，单卡本地跑出数千亿参数性能",
+      "summary": "只需单张消费级显卡，就能在Mac或PC本地跑出过去数千亿参数模型的性能。Meta AI发布30B开放权重模型Muse Glimmer 1.5，采用Apache 2.0协议，主打智能体与编程能力。社区引用数据显示其在DeepSWE获74.1分、TerminalBench获34.9分，本地推理引擎atomic.chat也已在制作量化版。",
+      "reads": "11万",
+      "ago": "26 分钟前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "模型基于Muse Glimmer 1.0架构完全重训，Meta称其为同尺寸下最佳本地部署模型",
+        "官方表示其能以更少的工具调用完成更高效推理，且在本地硬件上运行速度更快",
+        "Meta同步推出开源本地推理包muse-inference，专为Muse Glimmer 1.5优化"
+      ],
+      "quote": {
+        "who": "atomic.chat",
+        "role": "",
+        "said": "@AIatMeta 正在发布我们的量化模型，以便在本地运行："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 11万 · 模型与能力] Meta突袭放出30B模型Muse Glimmer 1.5，单卡本地跑出数千亿参数性能"
+    },
+    {
+      "title": "谷歌Gemini Helium上线Antigravity，配额省30%",
+      "summary": "谷歌DeepMind新模型Gemini Helium登陆Antigravity全档位，对比Hydrogen单任务配额最多省30%、取消率降40%。Varun Mohan称用Neon搭配Helium跑Orchestrator效果提升明显，随后还笑称「太激动了，其实正在陆续推送中」。",
+      "reads": "12万",
+      "ago": "35 分钟前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Varun Mohan贴出的基准测试图显示，Gemini Helium在AA Index v5.1中拿到55分，GraphWalks达86.8%，SWE-s…",
+        "获得早期访问权限的开发者Ashutosh Shrivastava用它在Antigravity里耗时约3小时，做出了基于Three.js的60 FPS浏览器游…",
+        "实测反馈指出，Gemini Helium作为并行子智能体或以Swarm模式运行表现极佳，能胜任复杂日常任务，但不太适合视频类工作。"
+      ],
+      "quote": {
+        "who": "Google for Developers",
+        "role": "",
+        "said": "@ai_for_success 感谢所有早期反馈以及和我们一起构建，Ashutosh！🙌"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 12万 · 模型与能力] 谷歌Gemini Helium上线Antigravity，配额省30%"
     },
     {
       "title": "战力被指看齐Opus 5.5，谷歌却把Gemini Helium当免费小模型全球上线",
       "summary": "谷歌今日全球上线 Gemini Helium，默认下用少 40% 以上输出 Token 就追平 Gemini Hydrogen 最高智能评分，xhigh 模式编码快至 2 倍。官方已将其设为 Gemini App 新智能体默认模型。社区更有观点调侃，这个免费小模型战力已看齐 Opus 5.5。",
-      "reads": "30万",
-      "ago": "16 分钟前",
+      "reads": "54万",
+      "ago": "4 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -79,36 +177,59 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 30万 · 模型与能力] 战力被指看齐Opus 5.5，谷歌却把Gemini Helium当免费小模型全球上线"
+      "rank": 7,
+      "line": "[榜第7位 · 54万 · 模型与能力] 战力被指看齐Opus 5.5，谷歌却把Gemini Helium当免费小模型全球上线"
     },
     {
-      "title": "Siri在iPhone上真快没活干了，ChatGPT连苹果手表和闹钟都打通了",
-      "summary": "ChatGPT 现已拥有独立的 Apple Watch 应用，并打通了 iPhone 上的通讯录、HomeKit、提醒事项和闹钟。彭博科技记者 Mark Gurman 披露这一进展时直言，OpenAI 正在系统性地消除用户在苹果自家设备上使用 Siri 的理由，苹果在 2027 年面临的赌注已前所未有地高。",
-      "reads": "17万",
-      "ago": "20 分钟前",
-      "category": "产品与生态",
+      "title": "Anthropic市值首破2万亿美元，超越Meta台积电直逼SpaceX",
+      "summary": "Anthropic（$ANT）本周及当日收盘首次站上2万亿美元大关，单日收盘市值已超过博通、台积电和Meta。据The Kobeissi Letter等金融账号消息，其市值较11月25日低点上涨112%，距离超越SpaceX成为全球第六大上市公司仅差200亿美元。",
+      "reads": "14万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "Mark Gurman 随后补充称，其他 AI 应用已经支持接入 Apple Notes（苹果备忘录），如果 ChatGPT 后续也能跟进这一集成会更完善。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Mark Gurman",
+        "who": "Evan",
         "role": "",
-        "said": "要是能集成 Apple Notes 就更好了。其他 AI 应用都已经支持了。"
+        "said": "Anthropic $ANT 今日收盘市值首次突破 2 万亿美元 Anthropic 今日收盘市值已超过 Broadcom、TSMC 和 Meta"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 17万 · 产品与生态] Siri在iPhone上真快没活干了，ChatGPT连苹果手表和闹钟都打通了"
+      "rank": 8,
+      "line": "[榜第8位 · 14万 · 资本与算力] Anthropic市值首破2万亿美元，超越Meta台积电直逼SpaceX"
+    },
+    {
+      "title": "Meta连夜甩出Muse Glimmer 1.5，传编程跑分从4.4飙到74.1",
+      "summary": "Meta 放出 30B 开放模型 Muse Glimmer 1.5，Apache 2.0 协议交出权重，Mac 和单卡 PC 都能本地啃下更大编程任务。Meta 首席 AI 官 Alexandr Wang 称已配套 DFlash-2 加速与本地工具；另有消息转述其 DeepSWE v1.1 跑分从 4.4 飙至 74.1，32GB 内存或可塞进百万上下文。",
+      "reads": "14万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Muse Glimmer 1.5 沿用 Glimmer 1.0 的 30B 架构，权重已在 Meta 官网和 Hugging Face 上线，并配套开源 m…",
+        "第三方转述的基准显示，该模型在 AutomationBench-AA 从 6.8 升至 65.0，Terminal-Bench 4.1-AA 从 0.5 升…",
+        "同一转述称，它在 17 项测试中 15 项超过 Qwen 3.8-27B、Inkling 2 Mini 及原帖提及的 Qwen4-35B-A3B（未核实）。",
+        "转述还披露，在 4-bit 精度与 KV cache 压缩下，模型可在 32GB 兼容硬件容纳超 100 万 token 上下文，并减少推理长度和工具调用步…"
+      ],
+      "quote": {
+        "who": "🚨 AI News | TestingCatalog",
+        "role": "",
+        "said": "META 🔥：Meta 已在 Hugging Face 上以 Apache 2.0 许可证发布了 Muse Glimmer 1.5 权重！ 一款可本地运行的新模型 🤖 > 它保留了 Glimmer 1.0 的 30B 稠密多模态设计，并在基准测试中取得重大提升：DeepSWE v1.1 从 4.4 跃升至 74.1，AutomationBench-AA 从 6.8 升至 65.0，Terminal-Bench 4.1…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 14万 · 模型与能力] Meta连夜甩出Muse Glimmer 1.5，传编程跑分从4.4飙到74.1"
     },
     {
       "title": "马斯克自曝Grok 4.8还不是顶尖，真正冲前沿的3.6T平安夜开训",
       "summary": "下周就要上线的 Grok 4.8 居然还只是「过渡款」——1.7T 参数、正在跑强化学习，连马斯克自己都坦言它相比 4.7 虽有大提升但还不是领先模型。马斯克随后甩出完整三连发排期：采用循环架构的 1.8T 版 Grok 4.9 将于 3 至 4 周后接棒，3.6T 循环模型则定在平安夜开训，他直言「如果它还不具备前沿竞争力我会很惊讶」。",
-      "reads": "335万",
-      "ago": "7 小时前",
+      "reads": "336万",
+      "ago": "11 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -126,279 +247,149 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 335万 · 模型与能力] 马斯克自曝Grok 4.8还不是顶尖，真正冲前沿的3.6T平安夜开训"
-    },
-    {
-      "title": "谷歌发了Gemini Helium：输出Token省超40%，办公测试反超Astra",
-      "summary": "谷歌推出接替 Hydrogen 的 Gemini Helium，API 单价不变，默认档用少超 40% 的输出 Token 就追平了前代最高分。Google CEO Sundar Pichai 宣布，该模型在 AA 指数 v5.1 拿了 55 分，内部测试写代码最高快 2 倍，现已全线上线。",
-      "reads": "24万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "定价与前代持平，API 每百万 Token 输入 1.5 美元、输出 7.5 美元（缓存命中输入 0.075 美元，批量和 Flex 档半价），内部编程测试…",
-        "Google 公布的 11 项跑分中 Helium 拿下 10 项第一，AA 综合指数 v5.1 领先 Sonnet 5.5（52 分）和 GPT-6.1…",
-        "超长上下文检索提升最明显：在 25.6 万到 100 万 Token 中顺着线索来回查找的 GraphWalks 测试里，Helium 拿到 86.8%，远…",
-        "Zapier 第三方办公自动化测试 AutomationBench v1.5 中，Helium 最高档以 52% 排第三（前两名是自家 Neon 两档），力…"
-      ],
-      "quote": {
-        "who": "宝玉",
-        "role": "",
-        "said": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到 Google 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位还是 Gemini 家族里便宜、快、适合大批量调用的那一档。Google 发布时拿来比的是 Claude Sonnet 5.5 和 GPT…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 24万 · 模型与能力] 谷歌发了Gemini Helium：输出Token省超40%，办公测试反超Astra"
-    },
-    {
-      "title": "谷歌Gemini Helium用3.8美元成本，跑分追平Opus 5.5",
-      "summary": "谷歌DeepMind上线Gemini Helium，跑分55追平Claude Opus 5.5，单任务成本却只要3.80美元，不到后者11.99美元的三分之一。Artificial Analysis评测还显示它比前代Hydrogen幻觉率翻倍，DeepMind CEO哈萨比斯则转发称「这模型不错」。",
-      "reads": "9.7万",
-      "ago": "16 分钟前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "默认high档在Artificial Analysis智能指数得50分、单任务2.28美元，性能持平前代Gemini 4 Hydrogen最高档xhigh（…",
-        "在AA-Briefcase知识工作评测中，Helium（xhigh）总分1753 Elo与GPT-6.3 Astra（1751）持平但低于Opus 5.5（…",
-        "Agentic终端任务方面，Helium（xhigh）在Terminal-Bench 4.1得62%、略超Opus 5.5（59%），但不及Kimi K3.…",
-        "在AA-Omniscience评测中，Helium（xhigh）幻觉率从Hydrogen的8%翻倍升至18%，换取准确率从50%升至56%（low档幻觉率3…"
-      ],
-      "quote": {
-        "who": "Demis Hassabis",
-        "role": "",
-        "said": "这模型不错……"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 9.7万 · 模型与能力] 谷歌Gemini Helium用3.8美元成本，跑分追平Opus 5.5"
-    },
-    {
-      "title": "Claude两月挖出数百生物猜想，Anthropic掏1亿美元请科学家验证",
-      "summary": "Anthropic 推出「Claude Conjectures」计划，Claude 智能体两月扫完公开基因数据产出数万候选发现，现公开首批数百个并悬赏最高 1 亿美元资助与额度求验证。Dario Amodei 称，最新模型猜想的实验验证成功率达 75% 至 80%。目前仅少数在内部初步验证，绝大多数仍待学界实验确认。",
-      "reads": "52万",
-      "ago": "4 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "两个未发布的内部模型 Model 4 与 Model 7 每次读取 64K 碱基、共扫过约 6000 亿个原始 DNA 字符，记录下 230 万条研究线索…",
-        "候选发现包括土壤细菌中或存在第 23 种遗传编码氨基酸（2002 年以来首次）、非三联体遗传密码，以及不依赖基因直接组装蛋白质的现象。",
-        "Claude 提出的新型 RNA 引导 DNA 切割酶家族 FRIDGE，已在 Anthropic 内部实验室用两周完成初步验证，首次测试证实了 24 个版…",
-        "Anthropic 生命科学负责人 Eric Kramrs 指出，单次模型升级让每 Token 产出的高质量发现数提升 10 倍，跨 6 个版本更是飙升约…"
-      ],
-      "quote": {
-        "who": "Chayanka_42",
-        "role": "",
-        "said": "我让搭档（生物化学专家）读了这里面的各个猜想，我听到的唯一评价就是“哇”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 52万 · 模型与能力] Claude两月挖出数百生物猜想，Anthropic掏1亿美元请科学家验证"
-    },
-    {
-      "title": "专防模型被偷偷调包，Anthropic更新开源原型FlashProve提速30倍",
-      "summary": "模型提供商有没有偷偷换模型，以后靠密码学就能直接验真。Anthropic宣布升级开源可证明推理原型工具FlashProve，效率最高提升30倍，在保持模型架构私密的同时，还能证明安全措施确实已被应用。",
-      "reads": "12万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "基于成熟的密码学技术打造，官方表示其验证效率远高于此前的同类开源方案。",
-        "可用于提高攻击者劫持聊天的难度，并帮助安全评估人员确认所测模型与实际服务用户的模型一致。",
-        "目前该工具仍处于开源研究原型阶段，相关代码及完整技术报告已公开。"
-      ],
-      "quote": {
-        "who": "Anthropic",
-        "role": "",
-        "said": "开源研究原型在这里："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 12万 · 产品与生态] 专防模型被偷偷调包，Anthropic更新开源原型FlashProve提速30倍"
-    },
-    {
-      "title": "Anthropic推出自研语言Rattle：100ms编译，比Rust快10倍",
-      "summary": "Anthropic推出全新自研编程语言Rattle，支持把程序正确性一路验证到x86字节级别，从修改代码到生成二进制文件更是只要100毫秒，比Rust快了10倍。目前该语言还处于研究预览版阶段，投资人Deedy评价称，它同时在代码正确性和构建速度上取得巨大进展，有望加速AI递归自我改进（RSI）的进程。",
-      "reads": "9.8万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "底层采用证明系统AnTT，在保证程序运行性能与LLVM O3水平持平的同时，大幅降低了验证与编译延迟。",
-        "在编码模型迭代受限于正确编写、构建耗时和运行时间三大瓶颈的背景下，Deedy认为Rattle在前两项上取得了巨大进展。",
-        "仓库演示已实现比libdeflate快1.5倍的已验证zlib、完全验证的光线追踪器，并在AnTT中完成了整个Mathlib的验证。",
-        "官方还展示了一个已验证的x86模型，能够直接运行Doom、Python和GCC。"
-      ],
-      "quote": {
-        "who": "Deedy",
-        "role": "",
-        "said": "@EricForgy 一点都不丢人！这是递归自我改进。这里有个不错的入门介绍"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 9.8万 · 产品与生态] Anthropic推出自研语言Rattle：100ms编译，比Rust快10倍"
+      "line": "[榜第10位 · 336万 · 模型与能力] 马斯克自曝Grok 4.8还不是顶尖，真正冲前沿的3.6T平安夜开训"
     },
     {
-      "title": "OpenAI揭秘ChatGPT智能UI：每个回答现场写界面，Codex几天压平翻倍CPU",
-      "summary": "ChatGPT发布四年终于拆掉纯文本限制，每个回答都能当场长出交互界面，手机端还直接渲染成原生视图。早期压测时这套新引擎让服务器CPU负载翻了一倍多，最后靠Codex智能体并行排查，硬是在几天内把增量成本压进低个位数百分比。OpenAI开发者团队也借此完成了ChatGPT响应系统上线以来最大规模的重构之一。",
-      "reads": "11万",
+      "title": "「AI太快，安全研究赶不上了」谷歌可解释性主管Neel Nanda辞职",
+      "summary": "领导谷歌可解释性团队整整三年后，主管 Neel Nanda 宣布辞职，直言 AI 发展太快，领域内来不及按时解决 AI 安全或可解释性问题。他呼吁当务之急是放缓 AI 开发、加速安全研究，自己将把重心转向为人类争取时间。",
+      "reads": "8.1万",
       "ago": "1 小时前",
-      "category": "产品与生态",
+      "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "舍弃既费token又依赖WebView的内联HTML以及死板的预构建卡片，改用自研组件库打造类MDX格式，结合Markdown、JSX与JavaScript…",
-        "服务端编译器随token到达实时转译JS，JSX开始标签一完成就自动补全隐式结束标签，让客户端在子元素生成中就能提前渲染，图片搜索也能在查询标签就绪后并行触…",
-        "模型生成的JavaScript在隔离沙箱内通过受限API运行，无法触碰页面外部权限，OpenAI还使用支持Daybreak的模型进行自动化红队测试来验证隔离…",
-        "客户端内置自定义协调器同步处理模型流式更新与用户本地操作，即便界面其余部分还在持续加载，用户拖动滑块后的位置和状态也能完整保留。"
+        "研究员 Jacob Coxon 称，Neel Nanda 早在 AI 智能体出现前就同时并行推进 10 个项目，并表示其已加入 AI 安全评估机构 METR…",
+        "Anthropic 对齐负责人、前 OpenAI 超级对齐成员 Jan Leike 转发声援，称这种对安全研究进度的担忧在从事对齐和安全研究的同事中正变得越…"
       ],
       "quote": {
-        "who": "OpenAI Developers",
+        "who": "Jan Leike",
         "role": "",
-        "said": "在早期负载测试中，把编译器、运行时和渲染器加入每个 ChatGPT 请求的关键路径，导致所有工作负载的服务器 CPU 使用率翻了一倍多。 Codex 智能体并行剖析了技术栈的不同部分。我们的工程师在几天内落地了几十项优化。 到发布时，我们将增量 CPU 成本降到了个位数百分比的低端。"
+        "said": "这种观点在我从事对齐和安全研究的同事中越来越普遍"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 11万 · 产品与生态] OpenAI揭秘ChatGPT智能UI：每个回答现场写界面，Codex几天压平翻倍CPU"
+      "line": "[榜第11位 · 8.1万 · 组织与人事] 「AI太快，安全研究赶不上了」谷歌可解释性主管Neel Nanda辞职"
     },
     {
-      "title": "直接接管新智能体！谷歌Gemini Helium今天全球上线，网页桌面全覆盖",
-      "summary": "谷歌今天把最新模型 Gemini Helium 推向全球网页、移动和桌面端，并直接设为新 Gemini 智能体的默认模型。它主打更快、更有据可依的回复和更稳的多步任务执行，通话前理笔记、跨工具重做演示文稿都能从头跟到尾。通过 Auto 选择就能用，Plus、Pro 和 Ultra 订阅用户还可在菜单里直接点选。",
-      "reads": "11万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
+      "title": "Anthropic更新FlashProve原型，提速最高30倍防模型被掉包",
+      "summary": "模型厂商到底有没有暗中掉包模型，现在能靠加密技术直接验真身了。Anthropic 官方宣布更新开源可证明推理研究原型 FlashProve，效率最高提升 30 倍，既能证明安全措施已真正应用，还能全程保住模型架构不泄密。",
+      "reads": "18万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "面对研究论文观点碰撞、职业决策权衡等复杂问题，Gemini Helium 可将密集信息拆解为关键细节，通过梳理优缺点给出更完整的推理分析。",
-        "作为新 Gemini 智能体的默认模型，它支持跨工具从头到尾完成任务，并能在一个连续对话中集中处理各类时效性待办事项。",
-        "日常快响应场景除通话前将杂乱笔记转为谈话要点外，还针对节日临时找礼物等需求提供更新鲜、更有据可依的回复。"
+        "基于成熟的加密技术构建，FlashProve 允许开发者验证某条具体回复是否确实来自指定的 AI 模型，效率大幅领先此前的开源方案。",
+        "具体应用场景包括增加攻击者劫持聊天的难度，以及让安全评估人员确认自己测试的模型与向客户实际提供的模型一致。",
+        "目前 FlashProve 仍属于开源研究原型，Anthropic 已公开相关代码，由其与 Alessandro Chiesa、Ben Mayer 等多位外…"
       ],
       "quote": {
-        "who": "Google Gemini",
+        "who": "Nathan Calvin",
         "role": "",
-        "said": "Gemini Helium 今天在全球范围内向用户推出，覆盖网页、移动端和桌面端，可通过 Auto 模型选择使用，Google AI Plus、Pro 和 Ultra 订阅用户也可在模型菜单中找到。 点击博客了解更多关于 Gemini Helium 的信息："
+        "said": "看起来不错"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 11万 · 模型与能力] 直接接管新智能体！谷歌Gemini Helium今天全球上线，网页桌面全覆盖"
+      "line": "[榜第12位 · 18万 · 政策与安全] Anthropic更新FlashProve原型，提速最高30倍防模型被掉包"
     },
     {
-      "title": "谷歌未发布Gemini 4 Helium价目表被扒，实测纯代码手搓60秒短片",
-      "summary": "谷歌未发布的Gemini 4 Helium现身云端SKU，每百万Token输入1.50美元、输出7.50美元，与Hydrogen和3.8 Flash同价。有爆料者扒出这份价目表，并晒出它用纯JS和GLSL搓出60秒短片的实测，称是对Hydrogen的真正升级。",
-      "reads": "10万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
+      "title": "Siri在iPhone上真快没活干了，ChatGPT连苹果手表和闹钟都打通了",
+      "summary": "ChatGPT 现已拥有独立的 Apple Watch 应用，并打通了 iPhone 上的通讯录、HomeKit、提醒事项和闹钟。彭博科技记者 Mark Gurman 披露这一进展时直言，OpenAI 正在系统性地消除用户在苹果自家设备上使用 Siri 的理由，苹果在 2027 年面临的赌注已前所未有地高。",
+      "reads": "23万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "批量与灵活模式（batch / flex）每百万Token输入0.75美元、输出3.75美元，优先模式（priority）输入2.70美元、输出13.50美…",
-        "支持文本、图像、音频、视频输入，但仅支持文本输出，爆料者称其属于Flash模型而非Flash-Lite。",
-        "除Google Cloud SKU外，CodeMender平台也已出现Helium的SKU。",
-        "社区实测Gemini Helium xHigh搭配参考图生成任天堂GameCube手柄SVG，消耗了4k推理Token与19k响应Token。"
+        "Mark Gurman 随后补充称，其他 AI 应用已经支持接入 Apple Notes（苹果备忘录），如果 ChatGPT 后续也能跟进这一集成会更完善。"
       ],
       "quote": {
-        "who": "Chetaslua",
+        "who": "Mark Gurman",
         "role": "",
-        "said": "@DrstaOne @antigravity 这款 flash 模型真不错"
+        "said": "要是能集成 Apple Notes 就更好了。其他 AI 应用都已经支持了。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 10万 · 模型与能力] 谷歌未发布Gemini 4 Helium价目表被扒，实测纯代码手搓60秒短片"
+      "line": "[榜第13位 · 23万 · 产品与生态] Siri在iPhone上真快没活干了，ChatGPT连苹果手表和闹钟都打通了"
     },
     {
-      "title": "任务配额最高省30%，谷歌Gemini Helium开放全档位",
-      "summary": "谷歌Gemini Helium正向Antigravity全档位推送，单任务配额比Hydrogen最高省30%，取消率直降40%。Varun Mohan称用Neon搭Helium跑Orchestrator配额和质量双升，还自嘲「正在推送中，有点太激动了」。",
-      "reads": "5.3万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
+      "title": "打个电话就能让Claude Code干活！项目存储还从10GB扩到50GB",
+      "summary": "不用敲字，现在直接发起语音通话就能指挥Claude Code Projects干活，你在电话这头继续说，它在那头同步执行并把结果报给你。Anthropic官方晒出近期Projects更新汇总，Max、Ultra、Team和Enterprise版项目存储还直接翻了5倍，从10GB扩到50GB。",
+      "reads": "11万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "配图基准测试显示，Gemini Helium在AA Index v5.1得55分，SWE-sweep mini-SWE为9.1%，GraphWalks达86…",
-        "获得早期访问权限的开发者用Helium在Antigravity里花约3小时做出Three.js游戏HELIOS STATION，浏览器可跑60 FPS。",
-        "实测显示，该模型在Antigravity中作为Swarm或并行子智能体表现极佳，适合处理复杂日常任务，但不太适合视频工作负载。"
+        "Projects里的自动模式比12月初拦截得更少，但仍会检查高风险操作，线程需要授权时可在协调器里直接批准",
+        "通知信息现在会直接标明来自哪个对话线程以及具体在问什么",
+        "支持键盘快捷键导航，也能从iPhone主屏幕直接打开项目",
+        "运行在用户本地电脑上的对话线程稳定性进一步提升"
       ],
       "quote": {
-        "who": "Varun Mohan",
+        "who": "ClaudeDevs",
         "role": "",
-        "said": "@avgrocketman 正在发布中，有点太激动了 🙂"
+        "said": "通知现在会告诉你它来自哪个对话线程，以及具体在问什么。 你还可以用键盘快捷键导航，或者从 iPhone 主屏幕直接打开项目。 请继续给我们提建议，告诉我们怎么让 Projects 更好用！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 5.3万 · 模型与能力] 任务配额最高省30%，谷歌Gemini Helium开放全档位"
+      "line": "[榜第14位 · 11万 · 产品与生态] 打个电话就能让Claude Code干活！项目存储还从10GB扩到50GB"
     },
     {
-      "title": "1.25美元一任务！谷歌Gemini 4 Helium评测反超Opus 5.5，速度还快24%",
-      "summary": "单次任务只要1.25美元，谷歌Gemini 4 Helium (xHigh)跑分还反超Claude Opus 5.5 (High) 1分，耗时少24%。这是Arena.ai刚刚放出的第三方评测数据，它在Agent Arena榜以1284分排第8，拿下3.9分钟的全榜第二快速度。WebDev编程更省，单任务1.06美元的成本比Sonnet 5.5 (xHigh)便宜65%。",
-      "reads": "4.8万",
+      "title": "OpenAI自己给自己打广告，ChatGPT正式推出专属营销插件",
+      "summary": "OpenAI 旗下 ChatGPT 官方账号顺手玩了个套娃梗，直接端出全新「ChatGPT for Marketing」营销插件。它能把营销工具接进 ChatGPT，直接调用品牌指南、客户调研和过往活动数据，帮团队撰写创意简报、探索广告概念、起草邮件并分析活动表现。",
+      "reads": "7.0万",
       "ago": "1 小时前",
-      "category": "模型与能力",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "在Agent Arena Index中，Helium (xHigh) 仅落后Claude Sonnet 5.5 (Max) 6分，但每任务成本低73%（$1…",
-        "对比同规模的Gemini 4 Hydrogen (xHigh)，Helium得分高出19分、成本低17%（$1.25 vs $1.51）、速度快43%，除S…",
-        "在Code Arena: WebDev榜单中，Helium拿下1755分升至第10（较Hydrogen提升56分、前进9名），距第7名的Gemini 4 N…",
-        "Helium创下Code Arena: WebDev最短中位生成时间，单任务仅需5.8分钟，比第二名的13.8分钟快了58%。"
+        "官方配图展示了 Slack 界面中的交互示例：Marketing 提问后，AI 回复洞察称团队会将大想法缩小，以适配现有的时间、预算和人员。"
       ],
       "quote": {
-        "who": "Arena.ai",
+        "who": "ChatGPT",
         "role": "",
-        "said": "GoogleDeepMind 的 Gemini 4 Helium 来了！ 看看它在 Agent Arena Index 中的排名，以及 @petergostev 的首发体验。他刚把 Gemini 4 Helium 拿来和 Gemini 4 Neon、GPT-6.3 Astra 以及 Claude Fable 对打。 00:00 Helium 在 Gemini 4 家族中的定位 01:07 Helium 与 Hydro…"
+        "said": "这就是 ChatGPT for Marketing 带来的 ChatGPT 营销插件的营销文案。 我们新的 ChatGPT for Marketing 插件允许你将营销工具连接到 ChatGPT，并调用你的品牌指南、客户调研和过往活动数据。 撰写创意简报、探索广告概念、起草邮件以及分析活动表现。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 4.8万 · 模型与能力] 1.25美元一任务！谷歌Gemini 4 Helium评测反超Opus 5.5，速度还快24%"
+      "line": "[榜第15位 · 7.0万 · 产品与生态] OpenAI自己给自己打广告，ChatGPT正式推出专属营销插件"
     },
     {
-      "title": "谷歌放出Gemini Helium：写代码最高快2倍，比Hydrogen更强更省",
-      "summary": "谷歌全球上线Gemini Helium，相比Gemini Hydrogen性能更强、延迟和成本更低。它在Artificial Analysis智能指数领跑同类，编码回合速度最高快2倍，并担任Gemini App新智能体默认模型。目前已在Gemini App向全员开放，开发者和企业可通过API、AI Studio及Antigravity调用。",
-      "reads": "5.1万",
-      "ago": "2 小时前",
+      "title": "谷歌Gemini Helium突袭上线，3.8美元跑出Opus 5.5战力",
+      "summary": "谷歌DeepMind上线Gemini Helium接替Hydrogen，单任务3.8美元就在Intelligence Index v5.1拿到55分追平Opus 5.5（后者11.99美元）。Artificial Analysis实测其默认档即打平上代满血且成本降37%，哈萨比斯仅淡定回应「这模型不错……」。",
+      "reads": "15万",
+      "ago": "4 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "进行针对性代码修改并减少回退，擅长并行子智能体任务，既能独立工作也能与更大的前沿模型协同。",
-        "在多步业务工作流中领跑同类，可将密集、长上下文的文档转化为可靠的交付成果，并在Gemini App中提供更快速、更有依据的响应。",
-        "Google AI Pro和Ultra订阅用户可在Google搜索的AI模式中体验，部分Google Workspace功能也正陆续面向该群体及符合条件的企…"
+        "在Intelligence Index v5.1上，Helium (xhigh)得55分领先GPT-6.2 Sol (max, 54)1分，但Sol单任务成…",
+        "AA-Briefcase知识工作评测中，Helium (xhigh)拿1753 Elo并列GPT-6.3 Astra，其中PDF报告与PPT视觉排版（Pre…",
+        "智能体终端任务显著进步，Helium (xhigh)在Terminal-Bench 4.1拿下62%（领先Hydrogen 7个百分点、微超Opus 5.5…",
+        "幻觉率出现明显权衡：AA-Omniscience上Helium (xhigh)幻觉率从Hydrogen的8%翻倍多升至18%，换取准确率提升6个百分点（56…"
       ],
       "quote": {
-        "who": "Google AI",
+        "who": "Ejaaz",
         "role": "",
-        "said": "认识一下 Gemini Helium——我们 Gemini 家族的最新模型，以速度和效率带来顶尖智能，专为高负载工作流、并行子智能体和复杂的日常任务打造。 在 Gemini Hydrogen 的基础上，Helium 以更低的延迟和成本实现了更强的性能，在 Artificial Analysis 智能指数上领跑同类，既能独立工作，也能与我们更大的前沿模型协同。 它的表现如下： — 快速且严谨的编码：进行针对性修改，减少…"
+        "said": "所以 Google 最烂的模型都能达到 Opus 5.5 的水平，成本还只有三分之一……看来他们真的搞出了递归自我改进 你能想象他们在内部憋出了什么怪物吗？"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 5.1万 · 模型与能力] 谷歌放出Gemini Helium：写代码最高快2倍，比Hydrogen更强更省"
+      "line": "[榜第16位 · 15万 · 模型与能力] 谷歌Gemini Helium突袭上线，3.8美元跑出Opus 5.5战力"
     }
   ],
   "board_count": 16,
