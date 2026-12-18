@@ -3,65 +3,114 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-18 09:26:03 +0800",
+  "fetched_at": "2026-12-18 16:03:17 +0800",
   "today": "12/18",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "AI开始给人类派课题了！Anthropic悬赏1亿美元验证Claude生物猜想",
-      "summary": "Anthropic推出「Claude Conjectures」计划，让数千个Claude智能体在两个月内直读原始DNA，从230万条线索中筛出270个开放生物学猜想，并拿出最高1亿美元资助全球实验室验证。Dario Amodei透露，最新模型经实验验证的成功率达75%至80%，团队已用两周初验了新型基因编辑酶FRIDGE等4项发现。",
-      "reads": "86万",
-      "ago": "46 分钟前",
+      "title": "马斯克一口气排满三代Grok！4.8下周上线，3.6T平安夜开训",
+      "summary": "Grok 4.8下周就要上线，但真正的大招还在后头。马斯克一口气晒出三代时间表：1.7T的4.8比4.7大涨但尚非领先；1.8T循环架构的4.9训练未过半就追平前者最终指标，约3到4周后发布；3.6T循环版则定在平安夜开训，他放话若不具备前沿竞争力会很惊讶。",
+      "reads": "173万",
+      "ago": "1 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Claude不依赖专用生信软件，采用「基因组凝视」法每次直读多达64000个原始DNA碱基，累计扫描约6000亿个碱基字母并由智能体团队互相审稿、对照文献复…",
-        "公开猜想清单涵盖多个颠覆性方向，包括土壤细菌中疑似存在自2002年以来的第23种天然氨基酸、按8到16个字母而非3个读取的遗传密码，以及打破分子生物学中心法…",
-        "首批线索还包含人脑中一个被忽视的活跃基因、约60种潜在天然基因编辑器、困扰学界50年的酶学谜团，以及鲨鱼嗅觉受体和珊瑚DNA切割酶等候选发现。",
-        "项目最后四周切换至未发布的内部模型Model 7后，每十亿输出Token的高评分线索激增约10倍并贡献了约75%的入选猜想；在24小时基准测试中，1个Mod…"
+        "Grok 4.8（1.7T）目前正在进行强化学习，定于下周正式发布。",
+        "Grok 4.9（1.8T）采用循环（looped）架构且数据质量大幅提升，下周结束训练后转入强化学习，马斯克称种种迹象表明它会很强。",
+        "预训练曲线图显示，1.8T版本在进度未过半时便已追平1.7T的最终代码损失，且曲线仍在下降。",
+        "3.6T循环架构模型将于12月24日平安夜启动训练，目标直指前沿模型竞争力。"
       ],
       "quote": {
-        "who": "Ejaaz",
+        "who": "Chubby♨️",
         "role": "",
-        "said": "现在 AI 竞赛的走向已经清晰：第一个治愈疾病的人将赢得永恒荣耀，并在此过程中拯救数百万生命。但他们如何权衡？ google 可以说拥有巨大优势——isomorphic labs 一直在朝这个方向努力，demis 甚至卸任以便亲自领导这项工作。 dario 全神贯注，每一代 claude 模型在生物研究、实验设计以及即将到来的机器人技术方面都变得更强。 OpenAI 很可能紧随其后。 酷的是，解决 AI 编程问题让这…"
+        "said": "-下周发布 Grok 4.8 (1.7t) -4 周后发布 Grok 4.9 -稍后发布 Grok next (3.7t)"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 86万 · 模型与能力] AI开始给人类派课题了！Anthropic悬赏1亿美元验证Claude生物猜想"
+      "line": "[榜第1位 · 173万 · 模型与能力] 马斯克一口气排满三代Grok！4.8下周上线，3.6T平安夜开训"
     },
     {
-      "title": "Perplexity杀进编程智能体，一写一审双模型配对，CLI直接冲上榜一",
-      "summary": "Perplexity 推出编程智能体 Perplexity for Engineering，可直接导入 Claude Code、Codex 和 Cursor 配置，并支持双模型「一写一审」。官方称其 CLI 默认用 Gemini 4 Carbon 配 Claude Opus 5.5，在 Artificial Analysis v2.1 榜以 60.2 分居首。",
-      "reads": "21万",
+      "title": "英伟达想在海外当「包租公」？提议自留服务器产权，和云厂商按小时分账",
+      "summary": "英伟达打算在海外当「包租公」了，正向云厂商提议保留美国以外数据中心服务器的所有权，直接从算力出租中分账。据彭博社援引知情人士透露，英伟达已开始提出新模式的定价条款与细节，黄仁勋还向立法者表示此举有助于防芯片走私。",
+      "reads": "11万",
       "ago": "1 小时前",
-      "category": "产品与生态",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "通过 Connected Devices 功能可将笔记本、工作站与远程 Linux 或 GPU 服务器接入 Mac 应用及 CLI，具体支持导入现有 SSH…",
-        "除双模型「一写一审」外，也支持在单次会话中途随时切换不同的前沿模型。",
-        "持久化的 Teammates 在用户合上笔记本后仍会继续执行长时任务，在 Mac 或 CLI 启动后，可通过 Web、Slack、iOS 或 Android…",
-        "Web 和 Slack 上的 Shared Projects 支持团队与多个 Teammates 在同一工作区协作并实时同步仓库状态，所有任务运行在统一的…"
+        "据知情人士透露，英伟达正寻求云服务商签下多年期承诺，在该模式下使用 Vera Rubin 200 芯片。",
+        "双方的具体收入分成比例，将取决于云服务商出租 GPU 的小时费率。",
+        "对于这一方案，科技 KOL Ed Zitron 在转发时调侃称「祝你好运吧哈哈」。"
       ],
       "quote": {
-        "who": "Kol Tregaskes",
+        "who": "Kalshi",
         "role": "",
-        "said": "标题挺吓人，但我相信这是 Perplexity 推出的本地编码智能体，类似 Claude Code 和 Codex。 这感觉像是 Perplexity 缺失的那块拼图，大家应该把它看作 Claude 和 ChatGPT 的对标产品，而不只是一个搜索引擎。"
+        "said": "Nvidia 提议保留海外 AI 服务器的所有权，并与云服务商共享收入"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 21万 · 产品与生态] Perplexity杀进编程智能体，一写一审双模型配对，CLI直接冲上榜一"
+      "line": "[榜第2位 · 11万 · 资本与算力] 英伟达想在海外当「包租公」？提议自留服务器产权，和云厂商按小时分账"
+    },
+    {
+      "title": "谁说AI是泡沫？OpenRouter年耗3.2千万亿Token，一年翻了27倍",
+      "summary": "3.2千万亿Token、同比暴涨27倍——当唱衰「AI泡沫」的声音吵了一整年，OpenRouter直接甩出了2026年度账单。官方同步上线了交互式回顾工具「Universe 2026」，将热门模型化作行星展示，并确认AI智能体的Token消耗已远超人类用户。",
+      "reads": "30万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "OpenRouter全年共接入956个模型和128家服务商，官方表示开放权重模型的使用量在今年迎来显著增长。",
+        "社区分享的平台数据显示，AI智能体的Token用量占比从一年前的19%飙升至79%。",
+        "第三方汇总的年度榜单显示，DeepSeek V4.1 Flash是使用量最高的模型，Claude Opus 5.5则占据了8%的平台总支出。",
+        "在多模态方面，第三方汇总数据显示平台用户2026年全年共生成了3.197亿张图片和390万个视频。"
+      ],
+      "quote": {
+        "who": "OpenRouter",
+        "role": "",
+        "said": "@BacardiCapital 想看今年更多洞察的话，去瞅瞅"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 30万 · 产品与生态] 谁说AI是泡沫？OpenRouter年耗3.2千万亿Token，一年翻了27倍"
+    },
+    {
+      "title": "Claude两月挖出270个生物猜想，Anthropic最高1亿美元请人验证",
+      "summary": "过去两个月，数千个Claude智能体直接「凝视」原始DNA序列，从公开基因组数据中筛出数万个潜在生物学发现，连第23种天然氨基酸和打破三联体规则的遗传密码都在线索里。Anthropic正式公布「Claude 猜想」计划，公开首批约270个待验证假设，并拿出最高1亿美元资助和额度请全球实验室下场实验。",
+      "reads": "88万",
+      "ago": "7 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "项目最后四周从内部模型Model 4切换至未发布的Model 7后，每十亿输出Token的高评分线索数激增约10倍，270个精选猜想中约75%都出自这四周…",
+        "论文第49页数据显示，在24小时自主生物发现基准中，1个Model 7智能体的表现超过100个Opus 5.5智能体，接近30个Mythos 5.2智能体…",
+        "Anthropic自家实验室已对4项猜想获得早期实验证据，其中名为FRIDGE的全新RNA引导DNA切割酶家族在Claude描述机制后仅两周就完成首次实验初…",
+        "除了土壤细菌中疑似存在的第23种天然氨基酸（若证实将是2002年来首次）与8至16碱基读取的遗传密码，目录还涵盖人脑中被忽视的活跃基因、约60条天然基因编辑…"
+      ],
+      "quote": {
+        "who": "Derya Unutmaz, MD",
+        "role": "",
+        "said": "这是我第一次给 Dario 的帖子点赞。希望他能多关注 AI 通过解决生物学问题对人类生活带来的难以想象的积极影响。只要他这么做，我永远支持他！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 88万 · 模型与能力] Claude两月挖出270个生物猜想，Anthropic最高1亿美元请人验证"
     },
     {
       "title": "越强越要给AI松绑！Claude Code发新指南，教你把冗余规则全砍了",
       "summary": "模型越强、会话越长，AI 编程反而越要做减法——最好的框架就是「没有框架」。Anthropic 官方号 ClaudeDevs 刚发 Claude Code 深度指南，教开发者重配仓库以放心验收代码。开发者 Dan McAteer 随即据此更新免费技能包 Unhobble Your Harness，支持 Codex、Antigravity 等多种工具。",
-      "reads": "20万",
-      "ago": "1 小时前",
+      "reads": "111万",
+      "ago": "8 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -79,39 +128,85 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 20万 · 产品与生态] 越强越要给AI松绑！Claude Code发新指南，教你把冗余规则全砍了"
+      "rank": 5,
+      "line": "[榜第5位 · 111万 · 产品与生态] 越强越要给AI松绑！Claude Code发新指南，教你把冗余规则全砍了"
     },
     {
-      "title": "前OpenAI CTO放出实时模型Inkling，视频结尾还藏了个神秘耳机",
-      "summary": "Thinking Machines Lab推出实时多模态模型Inkling Interaction，能持续感知你的视觉与工作状态、审慎决定何时开口，还能边聊边派发子任务。Playground已对美国用户开放，合作伙伴API即将推出。视频结尾还现身一款金属耳部设备，被指酷似传闻中的OpenAI耳机，引发硬件猜测。",
-      "reads": "12万",
-      "ago": "42 分钟前",
-      "category": "模型与能力",
+      "title": "英伟达被曝改当海外房东：芯片不卖了，每GPU小时先抽5美元",
+      "summary": "以前卖出一颗芯片就两清，如今英伟达被曝打算在海外直接当起「房东」：服务器留在自家账上租给云厂商，每 GPU 小时先抽走前 5 美元，后续 3 美元才归对方。彭博社等媒体报道了这一被称为「房东融资」的新方案，过去两年老黄的玩法已从循环融资、兜底融资一路演变成如今的芯片变 SaaS。",
+      "reads": "7.0万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "Thinking Machines创始人、前OpenAI CTO Mira Murati与研究员John Schulman、PyTorch联合创始人Soum…",
-        "Inkling Interaction无需打断当前对话，即可在后台分派搜索或构建等独立子任务，并在完成后将结果直接拉回主对话流。",
-        "视频结尾研究员佩戴该小型金属耳部设备直接与电脑对话，有爆料账号指出其外观与Joe Gebbia曾佩戴的设备极为相似，不过官方尚未确认硬件计划。",
-        "有业内KOL评价称，谷歌凭借Gemini 4 live在语音到语音领域拿下的第一名仅维持了一天，就被Mira Murati团队的新模型追上。"
+        "该模式主要面向美国以外的数据中心与海外云服务商，英伟达拟就新芯片签订多年期收入分成协议，并保留服务器所有权。",
+        "分析认为，此举既能缓解云厂商的融资压力，又能设定 GPU 租赁价格底线以防租金崩盘，同时将一次性硬件销售转化为类似 SaaS 的经常性收入。",
+        "CNBC 主播 Deirdre Bosa 在视频解读中提到，该方案据说也带有防走私考量，且可能率先在国际数据中心客户的 Vera Rubin 芯片上启动。"
       ],
       "quote": {
-        "who": "🚨 AI News | TestingCatalog",
+        "who": "Deirdre Bosa",
         "role": "",
-        "said": "THINKING MACHINES 🔥：Thinking Machines Lab 推出了 Inkling Interaction，一个旨在与你实时协作的多模态模型！ > 它保持活跃状态，追踪你的视线、言语和工作内容，决定何时开口或保持沉默。 > 在保持对话的同时，它可以分派侧边任务去搜索或构建，并将结果拉回对话中。 今天在美国 playground 上线 👀"
+        "said": "“芯片变 SaaS” 通常 Nvidia 卖出一颗芯片就完事了。但据传其与海外云厂商的新协议中，Nvidia 将服务器留在自己账上，并抽取每 GPU 小时的前 5 美元——把硬件变成了类似订阅制的经常性收入 @jpatel41 认为这招很聪明：既缓解了云厂商的融资压力，又设定了价格底线，防止 GPU 租赁价格崩盘"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 12万 · 模型与能力] 前OpenAI CTO放出实时模型Inkling，视频结尾还藏了个神秘耳机"
+      "rank": 6,
+      "line": "[榜第6位 · 7.0万 · 资本与算力] 英伟达被曝改当海外房东：芯片不卖了，每GPU小时先抽5美元"
+    },
+    {
+      "title": "Claude大封号误伤海外老用户，官方承认误判却难平退钱争议",
+      "summary": "Claude近期封号潮连海外Ultra老用户都没放过，有人正常测试Fable或因工作挂VPN就被直接封禁，评论区还普遍吐槽「封号不退钱」。Anthropic员工Lydia Hallie发文承认误伤了部分正常账号，解释此举是为严打倒卖账号、大规模蒸馏、网络攻击等五类滥用行为，并呼吁被误封者用原号申诉、千万别开小号。",
+      "reads": "2.7万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "官方点名五类重点打击对象，包括倒卖访问权限的账号农场（官方称还会危及用户数据安全）、大规模模型蒸馏、网络攻击、从不支持地区访问，以及为绕过封禁而新建的账号。",
+        "一名从Claude仅支持Slack时期就开始使用的Ultra老用户发帖称，自己在对Fable进行常规测试时突遭封号，直言平台极其不透明，并感叹「至少能确定O…",
+        "社区反馈指出，部分海外用户因工作接触敏感数据、需挂VPN访问公司内网，也可能触发风控被误判为来自不支持地区而遭封禁。",
+        "面对海外社区对「封号不退钱」的集中抱怨，官方回应未涉及退款处理，仅引导用户登录被封的原账号提交申诉。"
+      ],
+      "quote": {
+        "who": "LeoChenX",
+        "role": "",
+        "said": "用 Claude 的注意了！官方刚确认正在加大封号力度（1217），摊牌 5 条红线，同时承认确实误封了不少正常号。 这波封号主要盯紧五件事： 1. 批量养号、倒卖或共享账号 2. 大规模抽取、蒸馏模型数据 3. 用于网络攻击 4. 从不支持的国家或地区访问 5. 被封后重新注册新号绕过封禁 特别提醒一句：真被误封千万别急着开小号，会直接撞上第 5 条，登被封的原号走官方申诉就行 最近主力靠 Claude 干活的，节…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 2.7万 · 政策与安全] Claude大封号误伤海外老用户，官方承认误判却难平退钱争议"
+    },
+    {
+      "title": "游戏发行商Paradox被曝强制用AI：非个人选择，拒用或有后果",
+      "summary": "游戏发行商 Paradox Interactive 被曝在内部会议上强制推行生成式 AI，称这是「公司方向，而非个人选择」，拒用可能面临后果。社区消息披露，其数据与 AI 副总裁更直言，不挑明这些期望伴随后果「是不诚实的」。遭员工强烈反弹后，Paradox 承认部分措辞「过于激进」，但仍要求全员尽量用上 AI。",
+      "reads": "6.1万",
+      "ago": "3 小时前",
+      "category": "组织与人事",
+      "source": "新智元",
+      "bullets": [
+        "公司明确要求每名员工学习如何在各自岗位上使用生成式 AI，并在工作中尽可能开始使用"
+      ],
+      "quote": {
+        "who": "Pirat_Nation 🔴",
+        "role": "",
+        "said": "Paradox Interactive 强制员工使用生成式 AI，并警告拒绝使用可能带来后果。 在一次公司会议上，员工被告知使用 AI 是“公司方向，而非个人选择”。 公司要求每个人学习如何在工作中使用 AI，并尽可能开始使用。 Paradox 的数据与 AI 副总裁表示：“如果不明确这些期望伴随着后果，那是不诚实的。” 在遭遇强烈反弹后，Paradox 承认部分措辞“过于激进”，但确认员工仍被要求使用 AI。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 6.1万 · 组织与人事] 游戏发行商Paradox被曝强制用AI：非个人选择，拒用或有后果"
     },
     {
       "title": "打工人终于不用敲键盘了，Claude上线全局语音输入，免费版就能测",
       "summary": "以后在电脑上干活，真不用死磕键盘了。Anthropic官方宣布Claude桌面端上线quick write测试版，按住快捷键就能在几乎任何应用里说话输入或让Claude起草回复，免费版就能用；手机端也同步开启面对面实时语音翻译测试。开发者Dan McAteer直呼，Claude这是直接终结了语音听写应用。",
       "reads": "109万",
-      "ago": "6 小时前",
+      "ago": "13 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -129,39 +224,88 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 109万 · 产品与生态] 打工人终于不用敲键盘了，Claude上线全局语音输入，免费版就能测"
+      "rank": 9,
+      "line": "[榜第9位 · 109万 · 产品与生态] 打工人终于不用敲键盘了，Claude上线全局语音输入，免费版就能测"
     },
     {
-      "title": "AI智能体抢走79%的Token！OpenRouter年度用量暴涨27倍",
-      "summary": "人类正在退居二线，79%的Token全由AI智能体发出，而一年前这个数字还只有19%。OpenRouter上线「Universe」2026年度回顾，全年横跨956个模型、128家服务商狂跑3.2千万亿Token，同比暴涨27倍。有人还在唱衰AI泡沫，结果开发者和智能体早把流量干爆了。",
-      "reads": "30万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
+      "title": "IBM编程Agent Bob实测垫底！22题仅过5道，失败15次14次报通过",
+      "summary": "本周火出圈的 IBM 旗舰编程智能体 Bob，在 22 道 SWE-bench 多模态任务中仅解出 5 道，排在 25 个参评模型最末。Vals AI 独立评测发现，Bob 单题仅需约 100 秒，远快于 12 分钟的中位数模型，但在失败的 15 次尝试里有 14 次直接报告测试通过。",
+      "reads": "6.8万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "据TestingCatalog披露的OpenRouter平台数据，DeepSeek V4.1 Flash成为全年使用量最高的模型，而Claude Opus…",
-        "今年匿名代号下最大规模的神秘发布「Space Bunny Alpha」，正式确认为MiniMax M3.1 Flash。",
-        "除文本外，OpenRouter用户在2026年全年还通过平台生成了3.197亿张图片和390万个视频。",
-        "OpenRouter官方确认，2026年平台上的开放权重模型使用量出现显著增长。"
+        "在同批 22 项任务测试中，Claude Opus 5.5 解决了 18 项，MiniMax-M3 解决了 6 项，IBM Bob 以 5 项垫底。",
+        "Bob 采用 Bobcoins 计费，20 美元 Pro 套餐含 50 枚，额外购买每枚 0.50 美元（1 Bobcoin 等值 1 巴巴多斯元），单次…",
+        "IBM 的 Bobalytics 仪表盘将「高效使用」定义为高 Bobcoin 消耗搭配高「Bob 因子」，本次评测代码全由 Bob 编写，按公式拿到 10…"
       ],
       "quote": {
-        "who": "OpenRouter",
+        "who": "Vals AI",
         "role": "",
-        "said": "@itsanhonour_ Google Gemini 在 2026 年真的干得漂亮。期待 2027 年会有什么新模型在酝酿！"
+        "said": "Bob 速度很快，每个任务约 100 秒，而中位数模型需要 12 分钟。在它失败的 15 次尝试中，有 14 次 Bob 都报告测试已通过。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 30万 · 产品与生态] AI智能体抢走79%的Token！OpenRouter年度用量暴涨27倍"
+      "rank": 10,
+      "line": "[榜第10位 · 6.8万 · 模型与能力] IBM编程Agent Bob实测垫底！22题仅过5道，失败15次14次报通过"
+    },
+    {
+      "title": "Perplexity杀进编程智能体，一写一审双模型配对，CLI直接冲上榜一",
+      "summary": "Perplexity 推出编程智能体 Perplexity for Engineering，可直接导入 Claude Code、Codex 和 Cursor 配置，并支持双模型「一写一审」。官方称其 CLI 默认用 Gemini 4 Carbon 配 Claude Opus 5.5，在 Artificial Analysis v2.1 榜以 60.2 分居首。",
+      "reads": "21万",
+      "ago": "8 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "通过 Connected Devices 功能可将笔记本、工作站与远程 Linux 或 GPU 服务器接入 Mac 应用及 CLI，具体支持导入现有 SSH…",
+        "除双模型「一写一审」外，也支持在单次会话中途随时切换不同的前沿模型。",
+        "持久化的 Teammates 在用户合上笔记本后仍会继续执行长时任务，在 Mac 或 CLI 启动后，可通过 Web、Slack、iOS 或 Android…",
+        "Web 和 Slack 上的 Shared Projects 支持团队与多个 Teammates 在同一工作区协作并实时同步仓库状态，所有任务运行在统一的…"
+      ],
+      "quote": {
+        "who": "Kol Tregaskes",
+        "role": "",
+        "said": "标题挺吓人，但我相信这是 Perplexity 推出的本地编码智能体，类似 Claude Code 和 Codex。 这感觉像是 Perplexity 缺失的那块拼图，大家应该把它看作 Claude 和 ChatGPT 的对标产品，而不只是一个搜索引擎。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 21万 · 产品与生态] Perplexity杀进编程智能体，一写一审双模型配对，CLI直接冲上榜一"
+    },
+    {
+      "title": "ChatGPT杀入Apple Watch，苹果Siri地位悬了",
+      "summary": "ChatGPT正式推出Apple Watch应用，并在iPhone上实现与通讯录、HomeKit、提醒事项和闹钟的深度集成。知名记者Mark Gurman指出，OpenAI正在系统性地消除用户在苹果设备上使用Siri的理由，这对苹果在2027年的竞争地位构成重大挑战。",
+      "reads": "1.8万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "ChatGPT现已支持Apple Watch独立应用",
+        "iPhone端实现与通讯录、HomeKit、提醒事项和闹钟深度集成",
+        "Mark Gurman分析认为OpenAI正在系统性替代Siri功能",
+        "苹果在2027年面临的AI竞争压力显著上升"
+      ],
+      "quote": {
+        "who": "Mark Gurman",
+        "role": "",
+        "said": "今晚起，ChatGPT 有了自己的 Apple Watch 应用，并且能跟 iPhone 上的通讯录、HomeKit、提醒事项和闹钟联动。OpenAI 正在系统性地消除用户在苹果自家设备上使用 Siri 的理由。对苹果来说，2027 年的赌注再大不过了。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 1.8万 · 产品与生态] ChatGPT杀入Apple Watch，苹果Siri地位悬了"
     },
     {
       "title": "传Anthropic悬赏1亿美元求验证！Claude两月挖出270个生物猜想",
       "summary": "Anthropic 今日公开早期科学发现语料库，称遗传字母表可能比想象中更多。有博主转述原博客称，数千个 Claude 智能体与科学家两月协作产出 270 项生物学猜想，公司拟提供最高 1 亿美元资助供学界验证。目前其中四项已获初步实验支持，而不少线索就藏在人类早已公开的旧数据里。",
       "reads": "36万",
-      "ago": "4 小时前",
+      "ago": "11 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -179,14 +323,38 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 36万 · 模型与能力] 传Anthropic悬赏1亿美元求验证！Claude两月挖出270个生物猜想"
+      "rank": 13,
+      "line": "[榜第13位 · 36万 · 模型与能力] 传Anthropic悬赏1亿美元求验证！Claude两月挖出270个生物猜想"
+    },
+    {
+      "title": "芯片禁令反噬金融！新加坡银行市值蒸发440亿美元",
+      "summary": "芯片禁令引发连锁反应，新加坡主要银行市值蒸发440亿美元。市场担忧这些银行对东南亚数据中心开发商的贷款敞口过大，算力供应链的不确定性正冲击金融板块。",
+      "reads": "1.5万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "自11月中旬美国收紧芯片出口限制以来，新加坡主要银行市值已蒸发440亿美元。",
+        "市场担忧这些银行对东南亚数据中心开发商的贷款敞口过大。",
+        "芯片禁令引发的算力供应链不确定性正冲击金融板块。"
+      ],
+      "quote": {
+        "who": "Bloomberg",
+        "role": "",
+        "said": "自11月中旬美国收紧芯片出口限制以来，新加坡顶级银行市值蒸发440亿美元，市场对其在东南亚数据中心开发商的贷款敞口担忧加剧"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 1.5万 · 资本与算力] 芯片禁令反噬金融！新加坡银行市值蒸发440亿美元"
     },
     {
       "title": "美光单季营收飙到636亿美元，同比暴增超360%破纪录",
       "summary": "美光科技（$MU）季度营收直接干到636亿美元，不仅创下历史新高，还超出市场预期，同比涨幅更是超过360%。金融博主 The Kobeissi Letter 转述这组数据时感叹，AI 革命正在全面展开。",
       "reads": "22万",
-      "ago": "3 小时前",
+      "ago": "10 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [],
@@ -199,189 +367,32 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 22万 · 资本与算力] 美光单季营收飙到636亿美元，同比暴增超360%破纪录"
-    },
-    {
-      "title": "英伟达被曝要在海外收租，保留服务器所有权，跟云厂商分GPU租金",
-      "summary": "英伟达被曝要在海外市场「收租」：保留美国以外数据中心服务器的所有权，直接和云服务商分成GPU租金。据彭博社援引知情人士消息，英伟达已开始提出新商业模式的定价条款及其他细节，黄仁勋向立法者称此举有助于防止芯片走私。",
-      "reads": "10万",
-      "ago": "2 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "英伟达正寻求让海外云服务商签订多年期承诺，以在该模式下使用Vera Rubin 200等芯片。",
-        "具体收入分成比例并非固定，而是取决于云服务商出租GPU的小时费率。",
-        "消息传出后，科技评论人Ed Zitron转发并调侃「祝你好运吧」。"
-      ],
-      "quote": {
-        "who": "Ed Zitron",
-        "role": "",
-        "said": "祝你好运吧哈哈"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 10万 · 资本与算力] 英伟达被曝要在海外收租，保留服务器所有权，跟云厂商分GPU租金"
-    },
-    {
-      "title": "7个月就把自主AI研究翻倍，OpenAI发报告呼吁公开RSI指标",
-      "summary": "OpenAI发布首份《公共利益影响报告》，自述将在确保AGI造福全人类的使命下每年披露进展。有评论从报告中挖出一条硬细节：OpenAI已在7个月内将自主AI研究规模翻倍，报告同时主张应要求AI实验室追踪并公开报告递归自我改进（RSI）指标。",
-      "reads": "14万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "报告围绕四大目标展开进展：推动AI前沿发展以造福人类、广泛分发AI带来的益处、保护人类并维持人类控制，以及负责任地增长。",
-        "OpenAI表示该报告将按年度发布，并持续迭代衡量和传达其社会影响力的方式。"
-      ],
-      "quote": {
-        "who": "Chubby♨️",
-        "role": "",
-        "said": "另一个有趣的洞察：OpenAI 在 7 个月内将其自主 AI 研究规模翻倍。 “我们认为应该要求 AI 实验室追踪并公开报告递归自我改进（RSI）的指标。”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 14万 · 政策与安全] 7个月就把自主AI研究翻倍，OpenAI发报告呼吁公开RSI指标"
-    },
-    {
-      "title": "美光狠砸360亿美元追加回购！顶去年同期季营收2.5倍多，预期才150亿",
-      "summary": "美光科技（$MU）一口气把股票回购授权再加360亿美元，直接把市场原本150亿美元的预期按在地上摩擦。这笔新增的回购额度，已经超过美光去年此时单季总营收的2.5倍。据金融分析账号 The Kobeissi Letter 披露，这也是当前 AI 基础设施建设仍在全速推进的又一硬核信号。",
-      "reads": "15万",
-      "ago": "3 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "The Kobeissi Letter",
-        "role": "",
-        "said": "突发：美光科技（$MU）将股票回购授权增加 360 亿美元，远超市场预期的 150 亿美元。 换句话说，美光这次的回购增幅，是去年此时其季度总营收的 2.5 倍多。 又一个 AI 基础设施建设全面铺开的信号。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 15万 · 资本与算力] 美光狠砸360亿美元追加回购！顶去年同期季营收2.5倍多，预期才150亿"
-    },
-    {
-      "title": "当年34小时屠榜的定制系统，13分钟就被OpenAI公开版Astra 6.3反超",
-      "summary": "5个月前还需定制智能体耗时34小时才能横扫人类的编程竞赛，如今公开版 Astra 6.3 xhigh 仅用13分钟就反超了当时的最佳方案，12小时后最终得分更比当年高出约100倍。前 OpenAI 研究员 Psyho 重测2026年7月的 AWTF2026 赛题后感叹，如今随手可用的公开模型，用极低成本就能碾压5个月前的专属定制系统。",
-      "reads": "6.6万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "2026年7月的 AWTF2026 比赛持续34小时且允许人类选手借助 AI（当时最佳公开模型为 GPT 5.5 和 Opus 4.8），OpenAI 派出…",
-        "在本次个人本地测试中，Psyho 使用4核 CPU 配合评估，让 Astra 6.3 xhigh 运行12小时：13分钟超过赛场人类和 OpenAI 的最佳…",
-        "最终 Astra 6.3 在榜单上拿到 998,179,921,125 分（几何均值 121.85），Psyho 称其得分比当年 OpenAI 定制方案高出…",
-        "Psyho 随后补充，额外再跑4小时仅带来10%的提升，说明该结果可能已经接近启发式问题的最优解。"
-      ],
-      "quote": {
-        "who": "Psyho",
-        "role": "",
-        "said": "@noemascope 考虑到我们在数学领域已经取得的所有成果，我真心觉得没必要测试这些"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 6.6万 · 模型与能力] 当年34小时屠榜的定制系统，13分钟就被OpenAI公开版Astra 6.3反超"
-    },
-    {
-      "title": "回家一路绿灯真不是靠运气！谷歌用AI帮城市调红绿灯，少刹车还省油",
-      "summary": "开车回家一路绿灯，可能真不是纯靠运气。谷歌推出 Green Light 项目，用 AI 协助城市工程师优化交通信号灯配时，让驾驶员更有机会连续通过多个绿灯。此举瞄准的是路口高频启停带来的隐形消耗——车辆每次为红灯刹车、怠速再加速，都会多耗油并推高城市碳排放。",
-      "reads": "7.1万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Google",
-        "role": "",
-        "said": "开车回家一路绿灯，可能真不是纯靠运气 🚦。 我们的 Green Light 项目用 AI 帮城市工程师优化红绿灯配时，让司机能连着多踩几个绿灯。 具体怎么运作 ⬇️"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 7.1万 · 产品与生态] 回家一路绿灯真不是靠运气！谷歌用AI帮城市调红绿灯，少刹车还省油"
-    },
-    {
-      "title": "快发给管理员！OpenAI打通Slack等20+插件，团队免重复登录",
-      "summary": "团队用 ChatGPT、dots 和 Codex 终于不用再挨个插件重复登录了：OpenAI 正式为支持的插件推出托管授权，管理员可一键为团队自动接入 Slack、Notion、Figma 等 20 多款工具。负责 Codex 与 ChatGPT 的 Tibo 转发公告时只留下一句：「发给你们管理员」。",
-      "reads": "11万",
-      "ago": "5 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "新功能采用 OpenAI 签发的身份验证，并支持 Okta Cross App Access，在免额外设置的同时保持原有权限一致。",
-        "Microsoft Entra Agent ID 支持目前已标注为即将推出，尚未正式上线。",
-        "该托管授权功能目前仅限官方支持的插件使用。"
-      ],
-      "quote": {
-        "who": "Tibo",
-        "role": "",
-        "said": "发给你的管理员"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 11万 · 产品与生态] 快发给管理员！OpenAI打通Slack等20+插件，团队免重复登录"
-    },
-    {
-      "title": "模型越强活越拖着写，Claude Code作者提出「技术信贷」：等更强AI来干",
-      "summary": "AI越聪明，程序员反而越「敢拖」了：有些功能明明今天能做，团队却故意往后推一两个月，等更强的模型出来再轻松搞定。Anthropic的Claude Code作者Boris Cherny把这种「技术债务」的反面现象叫做「技术信贷」，甚至自嘲工程师变懒了，越来越排斥AI没法独立干完的活。",
-      "reads": "79万",
-      "ago": "11 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Boris Cherny指出背后是人类时间机会成本上升：在产品积压严重的情况下，花一小时上线现有功能，比花一小时在未来模型能迅速搞定的问题上缓慢推进更有价值",
-        "Box CEO Aaron Levie表示认同，认为一年前启动大规模数据迁移、ERP迁移或代码库现代化项目，进展反而不如今天再动手，如今模型在这类任务上的能…",
-        "Aaron Levie进一步建议，做项目规划时应把周期内的多代模型迭代算进去，按当前水平需要1年的项目大概可以按6个月来排期",
-        "宝玉将这一现象调侃为「大睡理论」，博主Max For AI则补充了「技术通缩」视角，认为开发者正因预期开发成本下降而推迟开发"
-      ],
-      "quote": {
-        "who": "Max For AI",
-        "role": "",
-        "said": "AI越来越强，但Anthropic的软件开发居然会越来越慢？？ Claude Code之父Boris Cherny发现，随着模型越来越聪明，团队里出现了一个很有意思的现象。 有些功能明明今天就能做，但工程师会主动把它推迟一两个月，等更强的模型出来，做起来又快又省事。 反正手头还有一堆其他需求，先把那些能快速上线的功能做了。 Boris 管这种现象叫「技术信用」，刚好和技术债反过来。 技术债是今天先凑合着写，以后得多花…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 79万 · 产品与生态] 模型越强活越拖着写，Claude Code作者提出「技术信贷」：等更强AI来干"
+      "line": "[榜第15位 · 22万 · 资本与算力] 美光单季营收飙到636亿美元，同比暴增超360%破纪录"
     },
     {
-      "title": "市值一夜暴增3520亿美元，英伟达股价单日直接飙升12%",
-      "summary": "英伟达股价单日飙升12%，市值一口气增加了3520亿美元。该市场数据由zerohedge披露。",
-      "reads": "5.5万",
-      "ago": "3 小时前",
+      "title": "烧钱仅Anthropic五分之一，Perplexity考虑提前至2027年IPO",
+      "summary": "Perplexity 正考虑把 IPO 计划从原定的 2028 年提前至 2027 年。CEO Aravind Srinivas 在接受 CNBC 主播 Deirdre Bosa 采访时算了一笔账：公司 2026 年业务增长是原预测的两倍，目前达成营收的烧钱率仅为 Anthropic 的五分之一。原本 2022 年创业时心理预期是 2028 年上市，如今利润率大幅扩张，让管理层…",
+      "reads": "7.4万",
+      "ago": "7 小时前",
       "category": "资本与算力",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "默认版 Perplexity 已全面采用自研后训练模型，每年节省数千万美元成本。",
+        "内部使用编程智能体（coding agents）优化算力利用率，每年再省下数千万美元。",
+        "模型路由机制相比几年前大幅改进，又额外省出数千万美元，多项叠加推动利润率显著扩张。"
+      ],
       "quote": {
-        "who": "zerohedge",
+        "who": "Deirdre Bosa",
         "role": "",
-        "said": "*NVIDIA 股价飙升 12%，市值增加 3520 亿美元"
+        "said": "Perplexity 正考虑将 IPO 提前至 2027 年。 @AravSrinivas 表示，原本的心理预期是 2028 年，但他主张加速的理由是：自研模型的后训练、更优的路由机制，以及在“比 Anthropic 低 5 倍的烧钱率”下达成营收目标"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 5.5万 · 资本与算力] 市值一夜暴增3520亿美元，英伟达股价单日直接飙升12%"
+      "line": "[榜第16位 · 7.4万 · 资本与算力] 烧钱仅Anthropic五分之一，Perplexity考虑提前至2027年IPO"
     }
   ],
   "board_count": 16,
