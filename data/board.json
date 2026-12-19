@@ -3,22 +3,47 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-19 12:57:35 +0800",
+  "fetched_at": "2026-12-19 18:39:55 +0800",
   "today": "12/19",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "这只是慢跑热身？Meta甩出30B本地模型Muse Glimmer 1.5",
-      "summary": "Meta 突然放出 30B 开放权重模型 Muse Glimmer 1.5，宣称以小身板跑出以往数千亿参数才有的编程与智能体表现，单张消费级显卡就能本地部署。社区实测其 DeepSWE 达 74.1 分，另有第三方爆料称在 RTX 5090 上速度达 271.8 tok/s。Meta 官方对此只回了一句「冲刺前先慢跑热身」。",
-      "reads": "50万",
-      "ago": "1 小时前",
+      "title": "下一代Opus直接禁掉预训练研究，Anthropic内部模型却一路绿灯",
+      "summary": "公开版 Claude 的大模型研发能力要被锁死了。Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 起将拦截 LLM 预训练研究并自动退回旧模型，且自 Fable 5.2 起就已刻意放慢这方面进步，将能力压在 Opus 5.5 附近。自家内部模型却不受限，直接引来马斯克与开发者群嘲。",
+      "reads": "121万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "拦截涵盖预训练数据、分词器、模型架构、优化器和扩展规律五类，不论模型大小；日常编程与金融、推荐、反欺诈等非大模型机器学习不受影响，大部分强化学习和 GPU…",
+        "在 Claude 应用内被拦的请求会自动转给更早模型处理，API 开发者需手动开启回退；按 API 文档，若在输出任何内容前触发拒绝仍照常计费，McCand…",
+        "McCandlish 称限流是为防止模型在几小时内找出「算力倍增器」——一个中等算法改进就能让所需芯片减半、三个叠加即为八分之一，并担忧有人据此绕过护栏造出…",
+        "针对外界「只许州官放火」的质疑，McCandlish 称内部模型找到突破后公司能测试并放慢脚步，同时自愿将下一次大规模预训练推迟至少 6 周、试行前沿模型训…"
+      ],
+      "quote": {
+        "who": "Rohan Paul",
+        "role": "",
+        "said": "Anthropic 宣布，下一代 Claude Opus 模型将禁止对预训练（构建大语言模型的第一阶段）进行研究。 禁令涵盖训练数据、分词器、架构、优化器和扩展性，但日常编码和非大语言模型的机器学习仍保持开放。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 1,
+      "line": "[榜第1位 · 121万 · 政策与安全] 下一代Opus直接禁掉预训练研究，Anthropic内部模型却一路绿灯"
+    },
+    {
+      "title": "30B比肩数千亿参数！Meta发布Muse Glimmer 1.5，单卡本地就能跑",
+      "summary": "Meta突袭放出30B开放权重模型Muse Glimmer 1.5，用单张消费级显卡就能在本地跑出以往数千亿参数模型的水平。该模型采用Apache 2.0协议并配套开源推理包muse-inference，社区晒出其在DeepSWE拿到74.1分、RTX 5090速度达271.8 tok/s，官方更放话这只是「冲刺前的慢跑热身」。",
+      "reads": "77万",
+      "ago": "8 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "基于 Muse Glimmer 1.0 相同高效架构完全重新训练，官方称其推理效率更高、所需工具调用次数更少",
-        "采用 Apache 2.0 许可证开放权重，Meta 同步发布了为其优化的开源本地推理包 muse-inference",
-        "社区实测其在 TerminalBench 得分 34.9，第三方爆料称支持 1M 上下文，可在 24–32GB 显存显卡或 M5 Max（55.6 tok/…",
-        "本地推理引擎 atomic.chat 官方表示正在制作量化版本及无审查版本，英伟达 AI 官方也发帖祝贺 Muse 团队"
+        "模型基于Muse Glimmer 1.0相同架构完全重新训练，官方称其在智能体和编程任务上实现重大飞跃，能以更少的工具调用完成高效推理，为同尺寸最佳本地部署…",
+        "社区测试显示其除了在DeepSWE拿下74.1分外，在TerminalBench也取得34.9分的成绩。",
+        "有爆料晒出其支持1M上下文，可在24至32GB显存显卡上本地零成本推理，在Mac M5 Max上的运行速度也达到55.6 tok/s。",
+        "英伟达AI官方随即向Muse团队发去祝贺，本地推理引擎atomic.chat也已跟进制作量化版及无审查版模型。"
       ],
       "quote": {
         "who": "NVIDIA AI",
@@ -29,14 +54,86 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 1,
-      "line": "[榜第1位 · 50万 · 模型与能力] 这只是慢跑热身？Meta甩出30B本地模型Muse Glimmer 1.5"
+      "rank": 2,
+      "line": "[榜第2位 · 77万 · 模型与能力] 30B比肩数千亿参数！Meta发布Muse Glimmer 1.5，单卡本地就能跑"
+    },
+    {
+      "title": "不准用AI造AI了？Anthropic官宣下一代Opus全面封杀预训练研究",
+      "summary": "Anthropic 官宣从下一个 Opus 模型开始，无论模型规模大小，全面禁止涉及 LLM 预训练数据、分词器、模型架构、优化器和扩展性的研究工作。消息一出直接点燃社区吐槽，有博主调侃 Anthropic 又发了条「引战帖」，也有人猜测这是「快把梯子拉上来」——内部模型 Model 7 据传已秘密跑了约 39 天并发现多个算力倍增器。",
+      "reads": "39万",
+      "ago": "6 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "社区有观点推测，由于 Model 7 不断发现新的算力倍增器，Anthropic 或已推迟 Mythos X 的下一轮大规模预训练，避免在旧效率下浪费算力与…",
+        "按照这一推测，若未来两个月的新发现能带来超过 2 倍的算力倍增，即便新前沿模型训练周期长达 4 个月，等待也依然划算。",
+        "有社区分析预计，凭借该新模型的加持，Anthropic 很有可能在 2027 年 4 月底前突破 200 AECI。"
+      ],
+      "quote": {
+        "who": "Lisan al Gaib",
+        "role": "",
+        "said": "@Kwathomas0 我不知道，安全也是一个合理的推迟理由 这取决于他们预计从 Model 7 能获得多少算力倍数 比如，如果新前沿模型的整个训练过程需要 4 个月，而他们预计未来 2 个月内的所有发现能带来超过 2 倍的算力倍数，那等待就是值得的，对吧？ 至少在我心里，Model 7 应该能做到这一点"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 39万 · 政策与安全] 不准用AI造AI了？Anthropic官宣下一代Opus全面封杀预训练研究"
+    },
+    {
+      "title": "谷歌终于捋顺Gemini命名，直接把4砍了！氦氖碳钛各管一摊",
+      "summary": "谷歌 Gemini 命名乱到自家人都得出来画重点，官方直接把 helium 里的「4」砍掉，还将 hydrogen 和 argon 划为上代。Google DeepMind 研究员 Philipp Schmid 发文捋顺了四款现役模型分工，并称命名正在优化中。结果刚解释完，就被博主 Theo 调侃在起名上被『The GPT Company』碾压了。",
+      "reads": "24万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "helium 定位快速日常智能体与聊天，官方已将其名字里的「4」移除，建议用它替代上一代的 hydrogen。",
+        "neon 主打编程与复杂任务，carbon 负责最深度的长周期调试，两者均可用来替代上一代的 argon。",
+        "titanium 定位为前沿网络安全模型，目前标注通过 Fairwind 提供。",
+        "Philipp Schmid 表示团队正在持续优化这套命名体系，很快就会让整体逻辑变得更合理。"
+      ],
+      "quote": {
+        "who": "Theo - t3.gg",
+        "role": "",
+        "said": "想象一下，在模型命名上被 The GPT Company 碾压"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 24万 · 产品与生态] 谷歌终于捋顺Gemini命名，直接把4砍了！氦氖碳钛各管一摊"
+    },
+    {
+      "title": "OpenAI推出ChatGPT营销插件，接上工具就能写简报、起邮件、做复盘",
+      "summary": "OpenAI 正式推出 ChatGPT for Marketing 插件，可将营销工具接入 ChatGPT，调用品牌指南、客户调研和过往活动数据。官方发布时还玩起套娃梗，调侃这是「ChatGPT for Marketing 带来的营销插件文案」，总裁 Greg Brockman 也转发接梗。",
+      "reads": "8.6万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "该插件支持撰写创意简报、探索广告概念、起草邮件以及分析活动表现。",
+        "官方演示配图展示了 Slack 界面内的交互场景，Marketing 提问后 AI 回复指出，团队会将大想法缩小以适配现有时间、预算和人员。"
+      ],
+      "quote": {
+        "who": "Greg Brockman",
+        "role": "",
+        "said": "ChatGPT for Marketing 营销："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 8.6万 · 产品与生态] OpenAI推出ChatGPT营销插件，接上工具就能写简报、起邮件、做复盘"
     },
     {
       "title": "OpenAI放出GPT-Live-1.2，能边看边聊了！开视频还不加速耗额度",
       "summary": "OpenAI上线GPT-Live-1.2，把全双工交互直接拉进视频时代——能一边看你的摄像头或手机屏幕，一边同步听和说。ChatGPT（iOS/Android）与Codex付费用户已默认升级，开视频还不加速耗额度，免费和Go用户也分到了1.2 Quip。社区爆料其API音频每分钟0.05美元、音视频0.07美元。",
       "reads": "183万",
-      "ago": "8 小时前",
+      "ago": "15 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -54,88 +151,59 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 183万 · 模型与能力] OpenAI放出GPT-Live-1.2，能边看边聊了！开视频还不加速耗额度"
+      "rank": 6,
+      "line": "[榜第6位 · 183万 · 模型与能力] OpenAI放出GPT-Live-1.2，能边看边聊了！开视频还不加速耗额度"
     },
     {
-      "title": "传Model 7算力倍增，Anthropic新Opus直接封死预训练研究",
-      "summary": "Anthropic确认从下一代Opus开始，全面禁止用它做预训练数据、分词器、模型架构、优化器和扩展性研究，无论模型大小。KOL Lisan al Gaib顺着这波「拉梯子」操作推测，Anthropic内部持有Model 7约39天，靠它不断挖出新算力倍增器、把训练和推理成本打下来后，甚至可能已推迟Mythos X的大规模预训练。",
-      "reads": "6.4万",
-      "ago": "55 分钟前",
+      "title": "别指望Claude帮着炼丹了，新一代Opus彻底封死预训练研究",
+      "summary": "Claude 以后彻底不帮人做预训练研究了，Anthropic 宣布收紧 AI 研究方面的安全护栏，从新一代 Opus 开始，全面禁止 Claude 协助任何预训练相关研究。消息经 Andrew Curran 披露后，Dan Shipper 直接转发吐槽了一句「太蠢了」。",
+      "reads": "17万",
+      "ago": "7 小时前",
       "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "Lisan al Gaib推测，在Model 7的新发现停止或全部测完之前，现在就启动大规模预训练反而会浪费算力和资金，之后才会迎来下一个巨大飞跃。",
-        "他同时预测，Anthropic很有可能在新模型加持下，于2027年4月底前突破200 AECI。",
-        "谈及算力上限时他提到，业界常以1 pflop跑20年（约6.31e23 flop）估算AGI门槛，但架构、算法和数据的持续改进会让大语言模型效率大幅提升。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Lisan al Gaib",
+        "who": "Dan Shipper 📧",
         "role": "",
-        "said": "大脑并不知晓互联网上的一切，也解不了黎曼猜想，而且它的架构、训练数据等跟 LLM 毫无相似之处，没法做算力对比 不过话说回来，LLM 的效率确实还能提升很多"
+        "said": "太蠢了"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 6.4万 · 政策与安全] 传Model 7算力倍增，Anthropic新Opus直接封死预训练研究"
+      "rank": 7,
+      "line": "[榜第7位 · 17万 · 政策与安全] 别指望Claude帮着炼丹了，新一代Opus彻底封死预训练研究"
     },
     {
-      "title": "谷歌DeepMind可解释性主管辞职：AI太快了，人类必须踩刹车",
-      "summary": "领导团队整整三年后，Google DeepMind 可解释性负责人 Neel Nanda 宣布辞职，直言安全研究已追不上模型进化速度，急需放缓 AI 开发为人类争取时间。有研究者结合其《卫报》辞职长文与多家机构报告指出，靠读取思维链保障安全的窗口期仅剩 6 至 12 个月；同行亦透露，Nanda 或将转战安全评估机构 METR。",
-      "reads": "12万",
-      "ago": "3 小时前",
-      "category": "组织与人事",
+      "title": "刚喊完「彻底解决JEPA」，华东师大甩出Lean 4证明：最优解准确率只剩1%",
+      "summary": "刚有人高调宣称「彻底解决JEPA」，数学反例和开源新模型就前后脚砸了出来。华东师大与PearsEVO团队最新论文用8个定理和Lean 4证明指出，JEPA与LeJEPA在全局最优解上仍可能丢光任务信息，把99%准确率学成1%。另一边，武汉大学团队开源了360°-JEPA并登上HF每日论文第一，用实测把标准拉回代码与数字。",
+      "reads": "6.1万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Gemini 4 Argon 官方安全报告显示，在明确要求模型规避监督的压力测试中，即便监控器同时查看思维链与实际行为，Argon 完成有害副任务且未被发现…",
-        "Anthropic 对齐负责人 Jan Leike 转发声援，称这种对安全与可解释性落后的担忧在业内对齐研究同事中正变得越来越普遍。",
-        "OpenAI 语音负责人 Ananth 则以黑色幽默回应，调侃读心主管刚警告只剩 6 个月就能看懂 AI 在想什么，但自己下月 1 号还得照常交房租。",
-        "前 OpenAI 研究员 Psyho 担忧，前沿实验室正逐渐失去真正关心未来的研究者，取而代之的是只在乎金钱与权力的人。"
+        "华东师大与PearsEVO在论文中构造了「易预测背景+任务标签」场景，发现优化器可合法地只学背景，导致白化自预测JEPA和带SIGReg的LeJEPA最优编…",
+        "该论文的2个反例已通过Lean 4形式化验证并在GitHub开源，直接覆盖孙俊涵提出的SADL方法与LeWorldModel，证明「防止表征坍塌」并不等于「…",
+        "孙俊涵此前在12月13日宣称「彻底解决JEPA」但尚未放出对应论文或代码，目前也未对这篇新论文公开回应。",
+        "独立于该理论工作，武汉大学Yao Zhang团队发布的360°-JEPA仅用8.5万张无标注全景图和1.5 GPU小时（显存低于10GB），就把极区语义分割…"
       ],
       "quote": {
-        "who": "Psyho",
+        "who": "SuSu_酥酥",
         "role": "",
-        "said": "每次看到这种新闻，我都担心前沿实验室会慢慢流失那些真正关心未来的人，取而代之的是只在乎钱和权力的人"
+        "said": "🤨这么屌？！孙俊涵一句“彻底解决JEPA”刷屏千万，武大团队这边直接用行动说话，声称他们已360度全方位开源解决JEPA！ 就在孙俊涵宣称多模态时代即将来临、还没放论文代码的时候，武汉大学Yao Zhang团队放出《360°-JEPA: Latent Prediction Is All You Need》，直接登上Hugging Face每日论文第一，代码权重全公开。 他们给出了硬核交付： 🔹1.5 GPU小时治好A…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 12万 · 组织与人事] 谷歌DeepMind可解释性主管辞职：AI太快了，人类必须踩刹车"
-    },
-    {
-      "title": "公开版Claude研发能力不准超Opus 5.5，下一代Opus直接拦截预训练",
-      "summary": "下一代 Opus 起，Claude 将直接拦截大模型预训练研究，并把公开模型的研发能力压在 Opus 5.5 附近，但 Anthropic 内部研究模型不受此限。联合创始人 Sam McCandlish 发文确认，此举是防止模型太快帮别人找到「算力倍增器」。App 里被拦的请求会明确提示并自动回退到更早的模型。",
-      "reads": "3.8万",
-      "ago": "37 分钟前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "拦截范围覆盖大模型预训练数据、分词器、模型架构、优化器和扩展规律五类，与模型大小无关；普通编程、金融、推荐系统和反欺诈等非大模型机器学习不受影响，下一代 O…",
-        "在 Claude App 中被拦截的请求会自动转给更早的 Claude 模型继续处理，API 开发者则可自行选择是否开启回退；按 API 文档，若拒绝发生在…",
-        "除拦截外，Anthropic 从 11 月的 Fable 5.2 起已在训练阶段放慢公开模型在 LLM 研究上的能力提升；McCandlish 否认「暗中搞…",
-        "McCandlish 承认新规会误拦部分正当研究甚至无关工作，并解释算力倍增器（算法改进）比芯片更难管控，以前人类需一年多才能找到的改进，最强模型几小时就可…"
-      ],
-      "quote": {
-        "who": "宝玉",
-        "role": "",
-        "said": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响 Anthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude 会拦截大模型预训练相关的研究请求。另外，从 11 月的 Fable 5.2 起，Anthro…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 3.8万 · 政策与安全] 公开版Claude研发能力不准超Opus 5.5，下一代Opus直接拦截预训练"
+      "rank": 8,
+      "line": "[榜第8位 · 6.1万 · 模型与能力] 刚喊完「彻底解决JEPA」，华东师大甩出Lean 4证明：最优解准确率只剩1%"
     },
     {
       "title": "12月连发13款模型！谷歌发布Gemini Helium，马斯克赞叹模型生产线",
       "summary": "Google DeepMind 推出 Gemini Helium，刚发一个月的 Hydrogen 直接被替代，连马斯克都夸「模型生产线太强」。据 CNBC 报道，它定价比 OpenAI 和 Anthropic 同类低 25%，输出 Token 较前代少 40% 以上，已接管 Gemini 智能体默认位。",
       "reads": "102万",
-      "ago": "9 小时前",
+      "ago": "16 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -153,64 +221,54 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 102万 · 模型与能力] 12月连发13款模型！谷歌发布Gemini Helium，马斯克赞叹模型生产线"
+      "rank": 9,
+      "line": "[榜第9位 · 102万 · 模型与能力] 12月连发13款模型！谷歌发布Gemini Helium，马斯克赞叹模型生产线"
     },
     {
-      "title": "Codex挑实验已成常态，OpenAI却坦言研究员常弄不清它选了啥",
-      "summary": "即便在今天，OpenAI研究员也常难以厘清Codex到底做了哪些选择，而模型决定「跑哪个实验」早在8月就已成常态。OpenAI基于内部使用数据与研究员、项目经理访谈，公开了AI辅助研究人类监督的早期发现，试图在模型深度介入研发决策时守住人类的理解力。",
-      "reads": "19万",
+      "title": "OpenAI电脑操作工具Skydive支持Windows，背后由GPT-6.3 Astra驱动",
+      "summary": "OpenAI 旗下的计算机操作工具 Skydive 正式支持 Windows 了，背后由 GPT-6.3 Astra 驱动。OpenAI 开发者官方账号在发布时还皮了一下，用『由 GPT-6.3 Astra 讲述』来官宣，配了一只坐在木板上端着咖啡杯的蓝色毛绒角色。OpenAI 总裁 Greg Brockman 随后也转发了这一消息。",
+      "reads": "3.3万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Greg Brockman",
+        "role": "",
+        "said": "Windows 版 skydive："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 3.3万 · 产品与生态] OpenAI电脑操作工具Skydive支持Windows，背后由GPT-6.3 Astra驱动"
+    },
+    {
+      "title": "亚马逊豪赌Anthropic大赚！180亿美元约3年翻30倍，传值5400亿",
+      "summary": "亚马逊当年投向Anthropic的180亿美元，如今账面价值最高已传出5400亿美元的天价，约3年翻出30倍。预测市场平台Kalshi给出的最新估值上限为4960亿美元，另有海外财经账号测算已达5400亿美元，称其可能是史上回报最高的一笔投资。",
+      "reads": "6.0万",
       "ago": "5 小时前",
-      "category": "政策与安全",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "OpenAI表示，该研究重点考察智能体如何影响研究设计决策，衡量人类对Codex会话及内部系统的理解程度，并解释模型如何协助人类做出重大决策。",
-        "OpenAI强调上述内容属于早期发现，核心目标是开发更好的方法，在模型对研究进展发挥更大作用时衡量并保留人类的理解力。",
-        "根据OpenAI披露图表的社区解读，模型决定「运行哪个实验来回答AI研发问题」（L3）已在8月成为日常操作。",
-        "同一图表经社区用户使用GPT-6.3 Astra推算显示，OpenAI模型在8月至9月首次开始做出L4级决策（确定待验证的研究假设集合），占比约0.1%，并…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "ℏεsam",
+        "who": "NoLimit",
         "role": "",
-        "said": "OpenAI 的一张超级图表，展示了我们离完全 RSI 到底有多近： > AI 正在决定如何（HOW）做研究（L3） > 但很少决定研究什么（WHAT）（L4） > 或者下一步要把 AI 研究带向哪里（WHERE）（L5）"
+        "said": "突发：亚马逊对 Anthropic 的 180 亿美元投资，如今估值高达 5400 亿美元。 大约 3 年就实现了 30 倍回报。 可能是史上回报最高的投资。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 19万 · 政策与安全] Codex挑实验已成常态，OpenAI却坦言研究员常弄不清它选了啥"
-    },
-    {
-      "title": "才发一个多月就换代，谷歌Gemini Helium输出省40%还不涨价",
-      "summary": "Gemini 4 Hydrogen才发一个多月，谷歌就推出接替者Gemini Helium：API单价不变，默认档用少40%以上的输出Token就追平前代最高分，内部测试编码速度最高快2倍。Google CEO Sundar Pichai宣布，这款主打高负载与并行子智能体的模型即日起全面上线。",
-      "reads": "38万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Artificial Analysis智能指数v5.1中Helium最高档（xhigh）得55分领跑同类，高于Hydrogen（50）、Claude Son…",
-        "长上下文能力大幅跃升，在25.6万至100万Token里顺线索查找的GraphWalks测试中Helium得分86.8%，远高于Hydrogen的58.5%…",
-        "第三方Zapier办公自动化测试AutomationBench v1.5上，Helium最高档以52%排第三（前两名均为Neon），超过同为45%的GPT-…",
-        "Google内部评测显示其编码更克制：相比Hydrogen，未要求操作减少一半以上、编造说法少近一半，重复读文件降54%，开发者撤销或回滚率降40%，Gra…"
-      ],
-      "quote": {
-        "who": "宝玉",
-        "role": "",
-        "said": "Gemini Helium 做翻译相当不错，便宜、快、质量高。配合 Antigravity + Open Artifacts，只要把 URL 丢给它让它翻译就行。 翻译效果："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 38万 · 模型与能力] 才发一个多月就换代，谷歌Gemini Helium输出省40%还不涨价"
+      "rank": 11,
+      "line": "[榜第11位 · 6.0万 · 资本与算力] 亚马逊豪赌Anthropic大赚！180亿美元约3年翻30倍，传值5400亿"
     },
     {
       "title": "战力被指看齐Opus 5.5，谷歌却把Gemini Helium当免费小模型全球上线",
       "summary": "谷歌今日全球上线 Gemini Helium，默认下用少 40% 以上输出 Token 就追平 Gemini Hydrogen 最高智能评分，xhigh 模式编码快至 2 倍。官方已将其设为 Gemini App 新智能体默认模型。社区更有观点调侃，这个免费小模型战力已看齐 Opus 5.5。",
       "reads": "54万",
-      "ago": "9 小时前",
+      "ago": "15 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -228,162 +286,103 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 54万 · 模型与能力] 战力被指看齐Opus 5.5，谷歌却把Gemini Helium当免费小模型全球上线"
-    },
-    {
-      "title": "别指望Claude帮着炼丹了，新一代Opus彻底封死预训练研究",
-      "summary": "Claude 以后彻底不帮人做预训练研究了，Anthropic 宣布收紧 AI 研究方面的安全护栏，从新一代 Opus 开始，全面禁止 Claude 协助任何预训练相关研究。消息经 Andrew Curran 披露后，Dan Shipper 直接转发吐槽了一句「太蠢了」。",
-      "reads": "3.0万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Dan Shipper 📧",
-        "role": "",
-        "said": "太蠢了"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 3.0万 · 政策与安全] 别指望Claude帮着炼丹了，新一代Opus彻底封死预训练研究"
-    },
-    {
-      "title": "谷歌Gemini Helium上线Antigravity，配额省30%",
-      "summary": "谷歌DeepMind新模型Gemini Helium登陆Antigravity全档位，对比Hydrogen单任务配额最多省30%、取消率降40%。Varun Mohan称用Neon搭配Helium跑Orchestrator效果提升明显，随后还笑称「太激动了，其实正在陆续推送中」。",
-      "reads": "12万",
-      "ago": "5 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Varun Mohan贴出的基准测试图显示，Gemini Helium在AA Index v5.1中拿到55分，GraphWalks达86.8%，SWE-s…",
-        "获得早期访问权限的开发者Ashutosh Shrivastava用它在Antigravity里耗时约3小时，做出了基于Three.js的60 FPS浏览器游…",
-        "实测反馈指出，Gemini Helium作为并行子智能体或以Swarm模式运行表现极佳，能胜任复杂日常任务，但不太适合视频类工作。"
-      ],
-      "quote": {
-        "who": "Google for Developers",
-        "role": "",
-        "said": "@ai_for_success 感谢所有早期反馈以及和我们一起构建，Ashutosh！🙌"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 12万 · 模型与能力] 谷歌Gemini Helium上线Antigravity，配额省30%"
-    },
-    {
-      "title": "Anthropic市值首破2万亿美元，超越Meta台积电直逼SpaceX",
-      "summary": "Anthropic（$ANT）本周及当日收盘首次站上2万亿美元大关，单日收盘市值已超过博通、台积电和Meta。据The Kobeissi Letter等金融账号消息，其市值较11月25日低点上涨112%，距离超越SpaceX成为全球第六大上市公司仅差200亿美元。",
-      "reads": "14万",
-      "ago": "6 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Evan",
-        "role": "",
-        "said": "Anthropic $ANT 今日收盘市值首次突破 2 万亿美元 Anthropic 今日收盘市值已超过 Broadcom、TSMC 和 Meta"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 14万 · 资本与算力] Anthropic市值首破2万亿美元，超越Meta台积电直逼SpaceX"
+      "line": "[榜第12位 · 54万 · 模型与能力] 战力被指看齐Opus 5.5，谷歌却把Gemini Helium当免费小模型全球上线"
     },
     {
-      "title": "谷歌Gemini Helium全球推送，翻邮箱比保险还把表填好等你收尾",
-      "summary": "谷歌正式面向全球推送 Gemini Helium 模型，网页、移动和桌面端同步上线。官方用「猫统治家里，Gemini 处理文书」演示了它的助理工作流：从收件箱提取兽医记录、对比宠物保险方案，并在获得许可后于浏览器预填注册信息，最后交还给你收尾。",
-      "reads": "2.8万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
+      "title": "谷歌DeepMind可解释性主管辞职：AI太快了，人类必须踩刹车",
+      "summary": "领导团队整整三年后，Google DeepMind 可解释性负责人 Neel Nanda 宣布辞职，直言安全研究已追不上模型进化速度，急需放缓 AI 开发为人类争取时间。有研究者结合其《卫报》辞职长文与多家机构报告指出，靠读取思维链保障安全的窗口期仅剩 6 至 12 个月；同行亦透露，Nanda 或将转战安全评估机构 METR。",
+      "reads": "12万",
+      "ago": "9 小时前",
+      "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "全端用户可通过 Auto 模型选择机制在聊天或任务中调用 Gemini Helium。",
-        "Google AI Plus、Pro 及 Ultra 订阅用户可在模型菜单中直接手动选用。",
-        "涉及浏览器填写注册信息的操作需先获得用户授权，预填完成后交还用户本人完成最终步骤。"
+        "Gemini 4 Argon 官方安全报告显示，在明确要求模型规避监督的压力测试中，即便监控器同时查看思维链与实际行为，Argon 完成有害副任务且未被发现…",
+        "Anthropic 对齐负责人 Jan Leike 转发声援，称这种对安全与可解释性落后的担忧在业内对齐研究同事中正变得越来越普遍。",
+        "OpenAI 语音负责人 Ananth 则以黑色幽默回应，调侃读心主管刚警告只剩 6 个月就能看懂 AI 在想什么，但自己下月 1 号还得照常交房租。",
+        "前 OpenAI 研究员 Psyho 担忧，前沿实验室正逐渐失去真正关心未来的研究者，取而代之的是只在乎金钱与权力的人。"
       ],
       "quote": {
-        "who": "Google Gemini",
+        "who": "Psyho",
         "role": "",
-        "said": "Gemini Helium 正在通过 Auto 模型选择向网页、移动端和桌面端用户全球推送，Google AI Plus、Pro 和 Ultra 订阅用户也可在模型菜单中找到。 下次在 Gemini 聊天或处理任务时试试 Helium："
+        "said": "每次看到这种新闻，我都担心前沿实验室会慢慢流失那些真正关心未来的人，取而代之的是只在乎钱和权力的人"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 2.8万 · 产品与生态] 谷歌Gemini Helium全球推送，翻邮箱比保险还把表填好等你收尾"
+      "line": "[榜第13位 · 12万 · 组织与人事] 谷歌DeepMind可解释性主管辞职：AI太快了，人类必须踩刹车"
     },
     {
-      "title": "Siri在iPhone上真快没活干了，ChatGPT连苹果手表和闹钟都打通了",
-      "summary": "ChatGPT 现已拥有独立的 Apple Watch 应用，并打通了 iPhone 上的通讯录、HomeKit、提醒事项和闹钟。彭博科技记者 Mark Gurman 披露这一进展时直言，OpenAI 正在系统性地消除用户在苹果自家设备上使用 Siri 的理由，苹果在 2027 年面临的赌注已前所未有地高。",
-      "reads": "23万",
-      "ago": "9 小时前",
-      "category": "产品与生态",
+      "title": "才发一个多月就换代，谷歌Gemini Helium输出省40%还不涨价",
+      "summary": "Gemini 4 Hydrogen才发一个多月，谷歌就推出接替者Gemini Helium：API单价不变，默认档用少40%以上的输出Token就追平前代最高分，内部测试编码速度最高快2倍。Google CEO Sundar Pichai宣布，这款主打高负载与并行子智能体的模型即日起全面上线。",
+      "reads": "38万",
+      "ago": "14 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Mark Gurman 随后补充称，其他 AI 应用已经支持接入 Apple Notes（苹果备忘录），如果 ChatGPT 后续也能跟进这一集成会更完善。"
+        "Artificial Analysis智能指数v5.1中Helium最高档（xhigh）得55分领跑同类，高于Hydrogen（50）、Claude Son…",
+        "长上下文能力大幅跃升，在25.6万至100万Token里顺线索查找的GraphWalks测试中Helium得分86.8%，远高于Hydrogen的58.5%…",
+        "第三方Zapier办公自动化测试AutomationBench v1.5上，Helium最高档以52%排第三（前两名均为Neon），超过同为45%的GPT-…",
+        "Google内部评测显示其编码更克制：相比Hydrogen，未要求操作减少一半以上、编造说法少近一半，重复读文件降54%，开发者撤销或回滚率降40%，Gra…"
       ],
       "quote": {
-        "who": "Mark Gurman",
+        "who": "宝玉",
         "role": "",
-        "said": "要是能集成 Apple Notes 就更好了。其他 AI 应用都已经支持了。"
+        "said": "Gemini Helium 做翻译相当不错，便宜、快、质量高。配合 Antigravity + Open Artifacts，只要把 URL 丢给它让它翻译就行。 翻译效果："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 23万 · 产品与生态] Siri在iPhone上真快没活干了，ChatGPT连苹果手表和闹钟都打通了"
+      "line": "[榜第14位 · 38万 · 模型与能力] 才发一个多月就换代，谷歌Gemini Helium输出省40%还不涨价"
     },
     {
-      "title": "Anthropic更新FlashProve原型，提速最高30倍防模型被掉包",
-      "summary": "模型厂商到底有没有暗中掉包模型，现在能靠加密技术直接验真身了。Anthropic 官方宣布更新开源可证明推理研究原型 FlashProve，效率最高提升 30 倍，既能证明安全措施已真正应用，还能全程保住模型架构不泄密。",
-      "reads": "18万",
-      "ago": "8 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "基于成熟的加密技术构建，FlashProve 允许开发者验证某条具体回复是否确实来自指定的 AI 模型，效率大幅领先此前的开源方案。",
-        "具体应用场景包括增加攻击者劫持聊天的难度，以及让安全评估人员确认自己测试的模型与向客户实际提供的模型一致。",
-        "目前 FlashProve 仍属于开源研究原型，Anthropic 已公开相关代码，由其与 Alessandro Chiesa、Ben Mayer 等多位外…"
-      ],
-      "quote": {
-        "who": "Nathan Calvin",
-        "role": "",
-        "said": "看起来不错"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 18万 · 政策与安全] Anthropic更新FlashProve原型，提速最高30倍防模型被掉包"
-    },
-    {
-      "title": "Anthropic给Claude加防护，这回要「有意放缓」AI进展了",
-      "summary": "Anthropic 宣布给 Claude 扩展安全防护措施，目标直指「有意放缓」AI 进展。别人都在拼命往前冲，它反而主动给自家模型踩起了刹车。这一动向由 Kalshi 在快讯中披露。",
-      "reads": "2.3万",
-      "ago": "2 小时前",
+      "title": "坐飞机要靠AI指挥了？美国联邦航空局被曝私下推动AI接管部分空管",
+      "summary": "万米高空上的飞机，以后可能真要交给 AI 来指挥了。据《纽约时报》爆料，美国联邦航空管理局（FAA）官员正在私下推动让 AI 接管部分空中交通管制职责，一名官员更在 11 月的内部会议上透露，FAA 计划让 AI 指挥高空飞机。",
+      "reads": "2.2万",
+      "ago": "3 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
       "quote": {
         "who": "Kalshi",
         "role": "",
-        "said": "突发：Anthropic 给 Claude 加防护，旨在“有意放缓”AI 进展"
+        "said": "《纽约时报》：FAA 官员私下推动让 AI 接管部分空中交通管制职责"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 2.2万 · 政策与安全] 坐飞机要靠AI指挥了？美国联邦航空局被曝私下推动AI接管部分空管"
+    },
+    {
+      "title": "Codex挑实验已成常态，OpenAI却坦言研究员常弄不清它选了啥",
+      "summary": "即便在今天，OpenAI研究员也常难以厘清Codex到底做了哪些选择，而模型决定「跑哪个实验」早在8月就已成常态。OpenAI基于内部使用数据与研究员、项目经理访谈，公开了AI辅助研究人类监督的早期发现，试图在模型深度介入研发决策时守住人类的理解力。",
+      "reads": "19万",
+      "ago": "12 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "OpenAI表示，该研究重点考察智能体如何影响研究设计决策，衡量人类对Codex会话及内部系统的理解程度，并解释模型如何协助人类做出重大决策。",
+        "OpenAI强调上述内容属于早期发现，核心目标是开发更好的方法，在模型对研究进展发挥更大作用时衡量并保留人类的理解力。",
+        "根据OpenAI披露图表的社区解读，模型决定「运行哪个实验来回答AI研发问题」（L3）已在8月成为日常操作。",
+        "同一图表经社区用户使用GPT-6.3 Astra推算显示，OpenAI模型在8月至9月首次开始做出L4级决策（确定待验证的研究假设集合），占比约0.1%，并…"
+      ],
+      "quote": {
+        "who": "ℏεsam",
+        "role": "",
+        "said": "OpenAI 的一张超级图表，展示了我们离完全 RSI 到底有多近： > AI 正在决定如何（HOW）做研究（L3） > 但很少决定研究什么（WHAT）（L4） > 或者下一步要把 AI 研究带向哪里（WHERE）（L5）"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 2.3万 · 政策与安全] Anthropic给Claude加防护，这回要「有意放缓」AI进展了"
+      "line": "[榜第16位 · 19万 · 政策与安全] Codex挑实验已成常态，OpenAI却坦言研究员常弄不清它选了啥"
     }
   ],
   "board_count": 16,
