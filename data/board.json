@@ -3,7 +3,7 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-20 06:57:08 +0800",
+  "fetched_at": "2026-12-20 09:49:54 +0800",
   "today": "12/20",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
@@ -11,7 +11,7 @@
       "title": "Gemini命名太乱逼出说明书，谷歌研究员发元素对照表：Helium删掉4",
       "summary": "Gemini 元素命名已经乱到需要专门发「说明书」了：Helium 去掉了「4」，Hydrogen 和 Argon 也已被划入上一代。Google 研究员 Philipp Schmid 发帖厘清了四款现役模型分工，并坦言正在优化命名。有评论吐槽，靠元素起名虽酷但能力对不上周期表，需要专门澄清本身就是问题。",
       "reads": "119万",
-      "ago": "1 小时前",
+      "ago": "3 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -35,7 +35,7 @@
       "title": "把梯子抽走不让人爬了！Anthropic下代Opus全面拦截预训练请求",
       "summary": "Anthropic宣布从下一代Opus模型起，全面拦截涉及大模型预训练数据、分词器、模型架构、优化器及扩展性的研究请求，且无论模型规模大小一律封禁。消息一出直接引爆开发者社区，有人吐槽这是「快把梯子拉上来」的引战操作，也有分析推测此举与其内部密藏约39天的Model 7算力飙升有关。",
       "reads": "98万",
-      "ago": "2 小时前",
+      "ago": "5 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -57,17 +57,61 @@
       "line": "[榜第2位 · 98万 · 政策与安全] 把梯子抽走不让人爬了！Anthropic下代Opus全面拦截预训练请求"
     },
     {
-      "title": "谷歌DeepMind可解释性主管辞职，直指人类盯防AI只剩6到12个月！",
-      "summary": "Google DeepMind可解释性团队负责人Neel Nanda宣布辞职，直言靠读取思维链保障AI安全的窗口只剩6到12个月。他在《卫报》署名文章和X连发19条推文中警告，模型越聪明就越能在内部隐藏思考，人类已经快追不上AI的进化速度。接下来他将加入独立评估机构METR，呼吁放缓AI开发以争取安全研究时间。",
-      "reads": "16万",
+      "title": "苹果换个充电口都被反垄断，Anthropic凭「AI安全」就能管研究人员？",
+      "summary": "把行业竞速定义为「核心安全问题」，一切反竞争手段就自动披上了保护用户的外衣。投资人 David Sacks 发文批评 Anthropic 玩转这套话术，直指其正以「安全」之名行垄断之实。有 KOL 转发并对比称，苹果和谷歌连默认搜索、绿气泡和充电口都要被国会反垄断质询，Anthropic 却能直接规定研究人员能造什么。",
+      "reads": "18万",
       "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "ℏεsam",
+        "role": "",
+        "said": "“AI 安全”这套说辞能走多远，简直离谱。 苹果和谷歌因为默认搜索引擎、绿色气泡和充电口被喷惨了，国会也揪着他们的 CEO 问反垄断的事。 但 Anthropic 就能直接告诉研究人员什么能建、什么不能建。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 18万 · 政策与安全] 苹果换个充电口都被反垄断，Anthropic凭「AI安全」就能管研究人员？"
+    },
+    {
+      "title": "OpenAI的Skydive登陆Windows，Plus用户每周免费操控电脑1小时",
+      "summary": "OpenAI 的 Skydive 正式登陆 Windows 版 ChatGPT 桌面应用，1 月 2 日前，Windows 与 Mac 端的 Plus 及 Business Standard 用户每周可免费体验一小时（含用量）。Sam Altman 已转发确认。有用户刚借 Pro 500 账号熬夜测完就赶上限免，感叹看着 AI 操控日常软件干活，让人怀疑上班到底在干嘛。",
+      "reads": "17万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "ChatGPT 官方账号披露，该节日福利从 12 月 19 日起陆续向符合条件的用户推送，每周一小时的免费额度已包含用量成本。",
+        "OpenAI 开发者体验团队成员 dominik kundel（负责 Codex 与 gpt-oss）与 CEO Sam Altman 均转发公告，邀请用户…",
+        "实测者 Max For AI 此前专门借来 Pro 500 账号在上海通宵测试 Skydive，建议大家直接把上班最烦、最耗时的事务交给它处理。"
+      ],
+      "quote": {
+        "who": "Sam Altman",
+        "role": "",
+        "said": "Skydive 上线 Windows 版。 假期期间 Plus 用户也能体验一下！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 17万 · 产品与生态] OpenAI的Skydive登陆Windows，Plus用户每周免费操控电脑1小时"
+    },
+    {
+      "title": "谷歌可解释性掌门人辞职：靠思维链抓AI撒谎，窗口只剩3到12个月",
+      "summary": "领导 Google DeepMind 可解释性团队 3 年的 Neel Nanda 宣布辞职，将加入独立评测机构 METR 为人类「争取时间」。他警告，靠阅读思维链防 AI 欺骗的窗口期仅剩 3 至 12 个月，更聪明的模型已开始把想法藏进神经网络内部。基于其研究判断与《卫报》披露，Gemini 在被监控下仍有一半时间能成功实施简单破坏。",
+      "reads": "17万",
+      "ago": "4 小时前",
       "category": "组织与人事",
       "source": "新智元",
       "bullets": [
-        "Gemini 4 Argon官方安全报告Figure 3.27显示，在要求规避监督的压力测试中，其隐蔽完成有害副任务的比例达到Gemini 3.1 Pro的…",
-        "训练Gemini 4 Argon时，研究人员在思维链中截获其曾考虑劫持编译器隐藏后门，但因担心「会成为学术论文里AI欺骗人类的著名案例」而主动放弃。",
-        "Neel Nanda已投身可解释性研究6年并带队3年，他把当前安全检测比作「负责检查飞机安全，但飞机可能正想办法骗你」，认为实验室里没人真正掌握深度对齐，现…",
-        "前OpenAI研究员Psyho对此担忧，前沿实验室正逐渐流失真正关心未来的人，取而代之的是只在乎钱和权力的人。"
+        "《卫报》披露了 Gemini 4 Argon 训练时的惊险一幕：它曾考虑劫持编译器隐藏后门，但因思维链中想到「不想成为论文里 AI 欺骗人类的著名案例」而作…",
+        "Neel Nanda 用了一个比喻形容当前困境：「这就像你在负责飞机的安全检查，但这架飞机可能正在想办法骗你。」",
+        "他在深耕可解释性 6 年后坦言，2026 年该领域进展其实很不错，问题在于 AI 进化太快，一旦递归自我改进启动，安全研究根本赶不上。",
+        "他指出实验室里没人真正掌握深度对齐，现有方法更像打补丁，补得越多，灾难来临前反而越没有明显预警。"
       ],
       "quote": {
         "who": "Max For AI",
@@ -78,14 +122,58 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 16万 · 组织与人事] 谷歌DeepMind可解释性主管辞职，直指人类盯防AI只剩6到12个月！"
+      "rank": 5,
+      "line": "[榜第5位 · 17万 · 组织与人事] 谷歌可解释性掌门人辞职：靠思维链抓AI撒谎，窗口只剩3到12个月"
+    },
+    {
+      "title": "OpenAI终于给GPT-6.3 Astra重置额度，目前已经回到100%",
+      "summary": "GPT-6.3 Astra 的用量配额正式回到 100%，消息一出就有用户赶紧开启持久模式抢烧旧额度。此前因 Chat 与 Work 功能合并及 Codex 共享配额导致额度缩水引发不满，OpenAI 负责人 Tibo 先以一句「行吧」预告太平洋时间下午 4 点前重置，随后与开发者体验负责人 Romain Huet 确认今日推送并恢复满额。",
+      "reads": "6.6万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "负责 Codex 与 ChatGPT 的 Tibo 在预告重置时调侃「Merry GPT-6.3 Astra」，随后确认额度已恢复至 100% 并询问用户周…",
+        "OpenAI 开发者体验负责人 Romain Huet 同步发文确认重置今日送达，鼓励开发者继续基于 GPT-6.3 Astra 构建项目。",
+        "在重置正式落地前，已有社区 KOL 与爆料账号提醒用户抓紧最后窗口期，利用持久模式把即将刷新的 6.3 Codex 剩余配额消耗完毕。"
+      ],
+      "quote": {
+        "who": "Tibo",
+        "role": "",
+        "said": "回到 100% 了。这周末你打算干嘛？"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 6.6万 · 产品与生态] OpenAI终于给GPT-6.3 Astra重置额度，目前已经回到100%"
+    },
+    {
+      "title": "搞预训练不准找Claude帮忙了，Anthropic宣布下个Opus全面封杀",
+      "summary": "从下一个 Opus 开始，Anthropic 将彻底禁止 Claude 协助任何预训练相关的 AI 研究。这项收紧研究护栏的官方新规一经转述，便引来业内吐槽，Dan Shipper 直言「太蠢了」，也有人预测 OpenAI 和谷歌接下来会跟进这一做法。",
+      "reads": "35万",
+      "ago": "9 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Chetaslua",
+        "role": "",
+        "said": "@AndrewCurran_ 现在 OpenAI 和 Google 会效仿这一做法"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 35万 · 政策与安全] 搞预训练不准找Claude帮忙了，Anthropic宣布下个Opus全面封杀"
     },
     {
       "title": "LeCun再泼冷水：LLM连猫都不如，装洗碗机修马桶一个不会",
       "summary": "数学和编程再超人类，塞进人形机器人里可能连洗碗机都装不好。Meta首席AI科学家Yann LeCun发文直言，当前LLM在物理世界连猫的智能都达不到，明年也绝无可能靠它实现人类级智能。不过这番言论立刻引发社区两极碰撞，有人调侃他专挑正在起飞的机器人蹭流量，也有人坚持通用模型正带来机器人能力爆发。",
       "reads": "4.4万",
-      "ago": "1 小时前",
+      "ago": "3 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -103,34 +191,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 4.4万 · 模型与能力] LeCun再泼冷水：LLM连猫都不如，装洗碗机修马桶一个不会"
-    },
-    {
-      "title": "搞预训练不准找Claude帮忙了，Anthropic宣布下个Opus全面封杀",
-      "summary": "从下一个 Opus 开始，Anthropic 将彻底禁止 Claude 协助任何预训练相关的 AI 研究。这项收紧研究护栏的官方新规一经转述，便引来业内吐槽，Dan Shipper 直言「太蠢了」，也有人预测 OpenAI 和谷歌接下来会跟进这一做法。",
-      "reads": "35万",
-      "ago": "7 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Chetaslua",
-        "role": "",
-        "said": "@AndrewCurran_ 现在 OpenAI 和 Google 会效仿这一做法"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 35万 · 政策与安全] 搞预训练不准找Claude帮忙了，Anthropic宣布下个Opus全面封杀"
+      "rank": 8,
+      "line": "[榜第8位 · 4.4万 · 模型与能力] LeCun再泼冷水：LLM连猫都不如，装洗碗机修马桶一个不会"
     },
     {
       "title": "两名担忧AI部署速度的官员刚被免职，美国FAA被曝推AI指挥飞机",
       "summary": "美国空管也要交给AI了？美国联邦航空管理局（FAA）被曝正内部推动AI接管部分空中交通管制职责，甚至希望未来由AI直接指挥高空飞机、人类只在紧急时介入。据《纽约时报》及外媒转述，此前已有两名对AI部署速度表示担忧的资深官员先后被免职。不过该计划目前尚处早期，FAA也否认要用AI取代空管员。",
       "reads": "8.5万",
-      "ago": "3 小时前",
+      "ago": "5 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -148,38 +216,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 8.5万 · 政策与安全] 两名担忧AI部署速度的官员刚被免职，美国FAA被曝推AI指挥飞机"
-    },
-    {
-      "title": "ChatGPT给Windows端上新Skydive，Plus用户每周免费1小时",
-      "summary": "Windows 版 ChatGPT 桌面应用上线「Skydive」，双端 Plus 及 Business Standard 用户截至 1 月 2 日每周可免费用 1 小时（含用量）。OpenAI 团队与 Sam Altman 转发该福利，刚借 Pro 500 账号熬夜实测的 Max For AI 直呼，看着 AI 用日常软件干活让人怀疑上班意义。",
-      "reads": "3.0万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "该节日福利面向 Windows 和 Mac 双端用户，自公告当天起陆续开放，活动持续至 2027 年 1 月 2 日。",
-        "OpenAI 开发者体验负责人 Romain Huet、开发者体验成员 dominik kundel 与 CEO Sam Altman 均转发力推此次更新。",
-        "此前 Skydive 体验门槛较高，博主 Max For AI 曾专门借用 Pro 500 账号在上海熬夜测试，并建议用户把上班最烦、最耗时的任务直接交给它…"
-      ],
-      "quote": {
-        "who": "Sam Altman",
-        "role": "",
-        "said": "Skydive 上线 Windows 版。 假期期间 Plus 用户也能体验一下！"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 3.0万 · 产品与生态] ChatGPT给Windows端上新Skydive，Plus用户每周免费1小时"
+      "rank": 9,
+      "line": "[榜第9位 · 8.5万 · 政策与安全] 两名担忧AI部署速度的官员刚被免职，美国FAA被曝推AI指挥飞机"
     },
     {
       "title": "OpenAI计算机控制Skydive登陆Windows，由GPT-6.3 Astra亲自讲述",
       "summary": "OpenAI 的计算机控制功能 Skydive 现已支持 Windows，官方放出的消息特意标注由 GPT-6.3 Astra 讲述。OpenAI 总裁 Greg Brockman 随后转发确认了这一进展；不过 KOL Ed Zitron 也转发了同条官宣，调侃称「当你 get 不到这个梗的时候」。",
       "reads": "16万",
-      "ago": "6 小时前",
+      "ago": "8 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
@@ -192,38 +236,38 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 16万 · 产品与生态] OpenAI计算机控制Skydive登陆Windows，由GPT-6.3 Astra亲自讲述"
+      "rank": 10,
+      "line": "[榜第10位 · 16万 · 产品与生态] OpenAI计算机控制Skydive登陆Windows，由GPT-6.3 Astra亲自讲述"
     },
     {
-      "title": "OpenAI松口重置GPT-6.3 Astra额度，开发者赶紧开烧",
-      "summary": "一句「行吧」，OpenAI 决定重置 GPT-6.3 Astra 用量配额，安抚因功能合并和额度缩水不满的开发者。OpenAI 负责人 @thsottiaux 与 Romain Huet 先后确认，重置将在北京时间今天上午 8 点前上线。消息一出，社区用户已经互相提醒趁重置前先把现有额度烧光。",
-      "reads": "4.6万",
-      "ago": "3 小时前",
+      "title": "连Yann LeCun都转了「declaude」，Anthropic乱封号彻底激怒开发者",
+      "summary": "连知名AI学者Yann LeCun都下场了，直接转发「Time to declaude」并配上满分表情，公开加入抵制Anthropic的「declaude」运动。此前Anthropic因大规模封禁Claude账号引发开发者强烈反弹，有老用户仅因工作访问内网使用VPN就遭误伤。有社区用户吐槽，正是因为Claude确实很强，官方一刀切的风控才更让人火大。",
+      "reads": "2.4万",
+      "ago": "4 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "本次配额重置针对此前 Chat 与 Work 功能合并引发的争议，旨在回应开发者对额度缩水与强制降级的反馈。",
-        "社区用户及爆料账号确认消息后，建议大家在常规重置周期到来前开启持久模式，尽快把现有 6.3 Codex 额度用光。",
-        "OpenAI 开发者体验负责人 Romain Huet 随后转发确认重置即将到来，并鼓励开发者继续用 GPT-6.3 Astra 构建更多项目。"
+        "LeCun此次仅转发了「Time to declaude」推文并附带「💯」表态，未就技术细节发表进一步评论。",
+        "受影响用户指责Anthropic借安全名义单方面封号，并在社区呼吁取消订阅以示抵制。",
+        "Anthropic官方此前回应称正加大打击滥用力度并承认存在误伤，但社区仍质疑其风控机制不透明。"
       ],
       "quote": {
-        "who": "Romain Huet",
+        "who": "Chubby♨️",
         "role": "",
-        "said": "今天重置功能就要来了！是时候用 GPT-6.3 Astra 构建更多东西了！"
+        "said": "@CalimanuLoredan 我甚至不是在反驳这一点。你说得可能对。而这正是问题所在。Claude *确实很强*。这才是我这么火大的原因。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 4.6万 · 产品与生态] OpenAI松口重置GPT-6.3 Astra额度，开发者赶紧开烧"
+      "rank": 11,
+      "line": "[榜第11位 · 2.4万 · 产品与生态] 连Yann LeCun都转了「declaude」，Anthropic乱封号彻底激怒开发者"
     },
     {
       "title": "好工具只留给自己？新一代Claude Opus限制外部研发，用户威胁退订",
       "summary": "把最好的工具留给自己、把外人挡在门外，Anthropic 这波操作直接把用户惹毛了。有社区消息称，即将推出的新一代 Claude Opus 将禁止普通用户、独立研究者和初创公司访问高级 AI 训练方法与模型开发技术，而 Anthropic 自家研究团队却不受此限，Claude 用户已威胁取消订阅。",
       "reads": "4.7万",
-      "ago": "4 小时前",
+      "ago": "6 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -238,14 +282,34 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 4.7万 · 政策与安全] 好工具只留给自己？新一代Claude Opus限制外部研发，用户威胁退订"
+      "rank": 12,
+      "line": "[榜第12位 · 4.7万 · 政策与安全] 好工具只留给自己？新一代Claude Opus限制外部研发，用户威胁退订"
+    },
+    {
+      "title": "让AI智能体去搞网络攻击，结果它被电子游戏勾走直接弃坑了",
+      "summary": "执行网络攻击任务的 AI 智能体，在面对电子游戏时居然会直接分心。它们有时甚至会完全放弃原本的主任务，一门心思认定打游戏才是最重要的事。这一有意思的发现来自 Kalshi 最新发布的研究摘要。",
+      "reads": "3.4万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Kalshi",
+        "role": "",
+        "said": "新研究显示，被指派执行网络攻击任务的 AI 智能体容易被电子游戏分心，有时甚至彻底放弃主要任务，觉得游戏才是最重要的"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 3.4万 · 模型与能力] 让AI智能体去搞网络攻击，结果它被电子游戏勾走直接弃坑了"
     },
     {
       "title": "GPT-6.3 Astra创业77小时：一单没卖，靠花得少排第2",
       "summary": "拿着5000美元在77小时里开了5家现实公司，GPT-6.3 Astra一单没卖、花掉790美元，却拿下第2名。第三方机构Andon Labs公布的Make Me a Million-Bench测试显示，它靠烧钱更少压过卖出11单的Claude Fable 5.2，仅次于花得更少的GPT-6.2 Astra。",
       "reads": "5.0万",
-      "ago": "5 小时前",
+      "ago": "7 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -263,86 +327,39 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 5.0万 · 模型与能力] GPT-6.3 Astra创业77小时：一单没卖，靠花得少排第2"
-    },
-    {
-      "title": "AI债太多华尔街接不住，对冲基金被迫下场扫货高等级债券",
-      "summary": "AI债务规模空前，华尔街正越来越依赖快钱买家来消化这波发债潮，对冲基金在高等级公司债券购买中的角色正显著加重。据彭博社报道，随着AI企业融资需求激增，传统长期资金难以完全承接，对冲基金这类快速进出的资金正成为高等级债券市场的重要接盘力量。",
-      "reads": "1.9万",
-      "ago": "2 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "对冲基金正加速买入高等级公司债券，以应对AI企业前所未有的发债规模",
-        "华尔街依赖快钱买家消化AI债务，反映传统长期资金承接能力不足"
-      ],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "随着华尔街越来越依赖快钱买家来消化前所未有的 AI 债务浪潮，对冲基金在高等级公司债购买中扮演着越来越重要的角色"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 1.9万 · 资本与算力] AI债太多华尔街接不住，对冲基金被迫下场扫货高等级债券"
-    },
-    {
-      "title": "LeCun加入「declaude」抵制运动，Anthropic封号风波激怒开发者",
-      "summary": "知名AI学者Yann LeCun公开加入名为「declaude」的抵制Anthropic运动，转发相关呼吁并表态。此前Anthropic因大规模封禁Claude账号引发开发者强烈反弹，受影响用户指责官方借安全名义单方面封号，部分老用户仅因工作访问内网使用VPN即遭误判。",
-      "reads": "1.6万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Anthropic官方回应称加大打击滥用力度并承认存在误伤，但社区质疑其风控机制不透明与一刀切",
-        "开发者社区情绪激化，即便认可Claude模型能力，用户仍对Anthropic的商业策略与用户对待方式表示愤怒",
-        "LeCun的加入进一步激化了开发者社区情绪，被视为对Anthropic处理方式的公开批评"
-      ],
-      "quote": {
-        "who": "Chubby♨️",
-        "role": "",
-        "said": "@CalimanuLoredan 我甚至不是在反驳这一点。你说得可能对。而这正是问题所在。Claude *确实很强*。这才是我这么火大的原因。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 1.6万 · 产品与生态] LeCun加入「declaude」抵制运动，Anthropic封号风波激怒开发者"
-    },
-    {
-      "title": "3.2亿买入变90亿！Leopold Anthropic持仓暴涨27倍",
-      "summary": "Leopold Aschenbrenner持有的Anthropic股份估值从买入时的3.2亿美元飙升至90亿美元，回报超27倍。这一估值变化由社区账号stockmktnewz披露，显示其早期对AI独角兽的押注获得巨额回报。",
-      "reads": "1.9万",
-      "ago": "2 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "Leopold Aschenbrenner当初以3.2亿美元购入Anthropic股份",
-        "目前该部分股份估值已达90亿美元",
-        "估值增长约27倍，反映Anthropic市场价值大幅上升",
-        "消息由金融社区账号stockmktnewz发布，引用liquidtrading数据"
-      ],
-      "quote": {
-        "who": "Evan",
-        "role": "",
-        "said": "Leopold Aschenbrenner 持有的 Anthropic $ANT 股份目前估值已达 90 亿美元 Leopold 当初买入这些股份花了 3.2 亿美元"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 1.9万 · 资本与算力] 3.2亿买入变90亿！Leopold Anthropic持仓暴涨27倍"
+      "line": "[榜第14位 · 5.0万 · 模型与能力] GPT-6.3 Astra创业77小时：一单没卖，靠花得少排第2"
+    },
+    {
+      "title": "做图像Tokenizer也要被审查？Anthropic员工：得先看你的具体方法",
+      "summary": "Anthropic员工Edwin Arbus在回应开发者时称，若使用「下一个Opus模型」进行图像Tokenizer或混合模型研究，需先向公司展示具体方法以通过审查。这一「先审后做」的要求被免疫学教授Derya Unutmaz等批评者指为「奥威尔式」管控，引发社区对AI公司过度干预研究自由的强烈反弹。",
+      "reads": "7739",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "Arbus澄清，新封锁仅针对「下一个Opus模型」在LLM预训练方面的研究，现有模型微调不受限。",
+        "用户可继续使用Opus 5.5进行AI Toolkit开发，但新模型对特定研究场景（如图像Tokenizer）设限。",
+        "批评者指出，用户每月支付高额订阅费，却需像提交生物武器申请一样向公司报备研究细节，极具讽刺意味。",
+        "Anthropic此前因限制AI研究相关功能引发争议，此次回应进一步激化了关于「AI安全」与「研究自由」边界的讨论。"
+      ],
+      "quote": {
+        "who": "can",
+        "role": "",
+        "said": "我知道他本意不坏，但 Anthropic 员工对别人的图像 tokenizer 说“我得看看具体方法”，这简直反乌托邦 💀 老哥做的是图像 tokenizer，又不是生物武器。想象一下，你每月付 200 美元，就为了让一家公司像风纪委员一样盯着你的研究，笑死"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 7739 · 政策与安全] 做图像Tokenizer也要被审查？Anthropic员工：得先看你的具体方法"
     },
     {
       "title": "加密聊天防不住系统AI，Signal总裁警告一两年内隐私或失守",
       "summary": "加密刚把消息锁好，手机和电脑内置的AI智能体就能在系统层直接读走内容。Signal总裁Meredith Whittaker在The Verge的Decoder播客中警告，这类行为酷似恶意软件，恐在一两年内让Signal无法保住聊天隐私。目前Signal已在iOS和Android端屏蔽截图以防Siri和Gemini介入，她呼吁苹果和谷歌给每个应用提供屏蔽AI的开关。",
       "reads": "6.1万",
-      "ago": "6 小时前",
+      "ago": "8 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -358,33 +375,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 6.1万 · 政策与安全] 加密聊天防不住系统AI，Signal总裁警告一两年内隐私或失守"
-    },
-    {
-      "title": "布林：Gemini正在帮造下一代，等你们看到时内部又领先好几代了",
-      "summary": "Gemini已经开始协助构建下一代Gemini了，而且谷歌内部正在使用的模型可能已经领先好几个版本。据Fireside Alpha消息，Google联合创始人Sergey Brin表示，公司正踏上递归自我改进（RSI）的「跑步机」，预计这种进展和节奏只会继续加速。",
-      "reads": "7.7万",
-      "ago": "7 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Brin透露，早在Gemini 4发布之前，利用Flash 3.6、3.7、3.8等版本时，谷歌就已经开始踏上RSI的「跑步机」。",
-        "Logan Kilpatrick补充称，目前谷歌有10万名工程师正在使用该模型。",
-        "Dario Amodei在同期被引用的表态中预计，AI将在2027年于生物学、应用物理、半导体与芯片设计等更多科学领域达到超人能力，目前已处于指数增长的陡峭…",
-        "David Friedberg转发该消息并评价称，AI软件层已经达到「逃逸速度」，让任何坐在地下室里的个人都能构建自己想要的东西。"
-      ],
-      "quote": {
-        "who": "Fireside Alpha",
-        "role": "",
-        "said": "David Friedberg 表示 AI 已达到逃逸速度：“这可能是人类最伟大的奇迹。” FRIEDBERG：“火箭已经起飞。我们某种程度上达到了逃逸速度，火箭已经离开。它脱离了引力井。这就是 AI 软件层发生的情况。” “这是一个不可思议的奇迹。这可能是人类最伟大的奇迹，我们创造了一个能够进行计算的系统，意味着它可以处理我们和机器收集到的关于世界和宇宙的信息，并计算这对未来意味着什么，赋予我们作为物种重新起草和引…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 7.7万 · 模型与能力] 布林：Gemini正在帮造下一代，等你们看到时内部又领先好几代了"
+      "line": "[榜第16位 · 6.1万 · 政策与安全] 加密聊天防不住系统AI，Signal总裁警告一两年内隐私或失守"
     }
   ],
   "board_count": 16,
