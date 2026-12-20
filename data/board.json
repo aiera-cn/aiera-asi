@@ -3,15 +3,137 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-21 03:15:29 +0800",
+  "fetched_at": "2026-12-21 07:25:08 +0800",
   "today": "12/21",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
+      "title": "谷歌Antigravity远程智能体全员开放，免费版也能云端调度Helium集群",
+      "summary": "曾经仅限付费 Pro 和 Ultra 用户的远程智能体，如今在谷歌 Antigravity 里向所有免费、Plus 和 Pro 试用用户全面放开了。Antigravity 应用负责人 Varun Mohan 宣布，现在无需本地机器就能直接运行 Helium 集群协作。他还预告明天有更多更新，并在回复中确认移动端 App 即将推出。",
+      "reads": "46万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "针对 Varun Mohan 预告的明日更新，社区有人猜测可能涉及次数重置、计算机使用功能或手机端远程遥控能力。",
+        "对于即将推出的专属移动端 App，有评论期待其能替代浏览器远程控制，让用户在手机上直接拉起智能体、开启集群协作并修改代码项目。"
+      ],
+      "quote": {
+        "who": "SuSu_酥酥",
+        "role": "",
+        "said": "明天 Antigravity 手机应用要来了！ Varun 刚在回复里直接放话：“Coming very soon (tm)” 配合他自己之前那句“Lots more to come tomorrow 👀” 和 DeepMind 研究负责人“Big day tomorrow” 原生移动 App 基本锁定明天。 终于不用再靠浏览器 Remote Control 了， 手机上直接拉起 Agent、开 Swarm、写代码…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 1,
+      "line": "[榜第1位 · 46万 · 产品与生态] 谷歌Antigravity远程智能体全员开放，免费版也能云端调度Helium集群"
+    },
+    {
+      "title": "每月200美元还得交方法过审？Anthropic员工查岗开发者，引爆Claude退订潮",
+      "summary": "Anthropic员工Edwin Arbus公开翻看开发者网站并索要研究「具体方法」，瞬间引爆Claude退订潮。他本想澄清下一代Opus的封锁仅针对LLM预训练，不影响微调和继续用Opus 5.5，却因一句要看对方图像tokenizer和混合模型的具体方法，被批如同「风纪委员」。已有专栏记者直指这是奥威尔式公关危机，多位KOL更号召抵制200美元月费订阅。",
+      "reads": "66万",
+      "ago": "4 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "Edwin Arbus是在公开回复开发者@ostrisai时作出上述表态，并称对方网站上的AI Toolkit仍可继续使用Claude，现有模型微调不受限制…",
+        "社区吐槽称开发者做的只是图像tokenizer而非生物武器，每月花200美元却换来公司像「风纪委员」一样盯梢，也有研究员讽刺其主动检查用户提示词的「思想纯洁…",
+        "多位KOL指责Anthropic奉行「只许自己用、不许别人用」的双重标准，称其内部模型毫无限制，却对外部机器学习研究自动降级提示词，让全额付费用户只能停留在…"
+      ],
+      "quote": {
+        "who": "AshutoshShrivastava",
+        "role": "",
+        "said": "@AnkitkUpadhyay 答案不是 Anthropic。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 66万 · 政策与安全] 每月200美元还得交方法过审？Anthropic员工查岗开发者，引爆Claude退订潮"
+    },
+    {
+      "title": "Anthropic新仓库1327万行代码被PR清空，4946赞登顶GitHub历史第一",
+      "summary": "Anthropic新开源的Rattle仓库被一个「No Thanks」PR清空了1327万行代码，只留下一句「Have a good day」。据社区爆料，该PR48小时狂揽4946赞，被指已成GitHub史上最火PR，连自家Claude审查机器人都处理到崩溃。因不满其限制公众预训练研究却豁免自家模型，开源界正掀起全面反制。",
+      "reads": "37万",
+      "ago": "3 小时前",
+      "category": "中国与开源",
+      "source": "新智元",
+      "bullets": [
+        "社区爆料还称，该PR已有1280名开发者批准代码审查，超1030条评论试图通过提示词注入让「@claude」合并自身删除操作，高流量甚至导致未登录访问崩溃。",
+        "专门排除Anthropic及其爬虫、训练管道和内部模型的「MITNC-1.0」许可证迅速扩散，目前已验证有超2338个活跃仓库、474个独立所有者采用，属于…",
+        "技术封杀在48小时内进一步升级，开源项目robotic直接利用Anthropic官方公布的IP文档与ASN，生成nftables和Cloudflare WA…",
+        "英伟达官号放出黄仁勋表态称「试图限制科研，让我们感到困惑」，强调闭源只会让研究变难、创新停滞；马斯克回复认同并吐槽其护栏误伤数学研究。"
+      ],
+      "quote": {
+        "who": "SuSu_酥酥",
+        "role": "",
+        "said": "💥太狠了！以暴制暴！开源开发者们从写“MIT + NO CLAUDE”许可证，直接升级成给Anthropic建防火墙！而且是用它自己公布的IP文档反手堵住它！ 当一家公司一边限制公开研究、一边自己内部无上限时，开源社区选择用许可证+防火墙同时回应，这波操作够硬核。 🔹许可证先出手：MITNC-1.0（MIT风格，但彻底排除Anthropic及其爬虫、训练管线、产品、内部模型）仓库已超1.1万星，大量项目切换。 🔹防火…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 37万 · 中国与开源] Anthropic新仓库1327万行代码被PR清空，4946赞登顶GitHub历史第一"
+    },
+    {
+      "title": "Claude智能体终于能自托管了！历史留自家库、沙箱自己管，敏感文件也能碰",
+      "summary": "以前企业不敢让 AI 碰客户文件和合同，现在 Anthropic 直接把 Claude Managed Agents 搬进了企业自有云和本地服务器。开发者团队宣布该功能进入测试：会话历史存自家库、工具跑在自有沙箱且全程可审计。目前自有服务器跑工具已公测，完全自托管限私测，但模型推理仍在云端。",
+      "reads": "26万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "工具执行层涵盖 shell 命令与文件编辑等操作，均在企业控制的独立沙箱内运行。",
+        "系统会记录智能体的每一步动作、工具调用及返回结果，满足法务与 IT 的事后审计要求。",
+        "模型调用路径可选择直连 Claude API，或通过企业既有的云服务商通道完成。",
+        "完全自托管方案目前仅面向联系 Anthropic 团队的客户开放私有测试，尚未全面放开。"
+      ],
+      "quote": {
+        "who": "Alex Prompter",
+        "role": "",
+        "said": "觉得有用？看看我下面的 Newsletter 每周分享一个 AI 超能力 订阅免费 👇"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 26万 · 产品与生态] Claude智能体终于能自托管了！历史留自家库、沙箱自己管，敏感文件也能碰"
+    },
+    {
+      "title": "Anthropic与OpenAI被指已触及AI自进化门槛，正联手踩刹车收梯子",
+      "summary": "Anthropic 与 OpenAI 或已摸到递归自我改进（RSI）门槛，正联手踩刹车并「收梯子」。Andrew Curran 分析称，Anthropic 刚在报告中隐去关键的 AL4 数据、宣布下一版 Opus 禁助预训练，还用内部模型申了生物专利；OpenAI 语音负责人 Ananth 也直言，大厂早就不在乎 200 美元订阅了。",
+      "reads": "17万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "Jack Clark 近日接受 Sky News 采访时称，更有信心在明年而非 2028 年实现完全 RSI，但随即补充「能做到不代表应该放任去做」；Ope…",
+        "Anthropic 的 AL4（自动化等级 4）比例曾从今年 2 月的不足 1% 跃升至 8 月的 26%，但上周发布的两份加速与风险报告却未见最新数据；A…",
+        "Anthropic 本周在一篇生物学预印本的利益冲突披露中透露，已基于两个内部模型产出的生物研究线索申请了临时专利；Curran 认为其商业路径正加速转向「…",
+        "KOL prinz 补充估算称，OpenAI 内部模型今年 8 月已达 L4 级研究决策水平，8 月至 11 月的 L4 决策数量翻了 4 倍，且 GPT-…"
+      ],
+      "quote": {
+        "who": "Andrew Curran",
+        "role": "",
+        "said": "一年前的 Teor Taxes Tex - TTT："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 17万 · 政策与安全] Anthropic与OpenAI被指已触及AI自进化门槛，正联手踩刹车收梯子"
+    },
+    {
       "title": "Grok Build上新/btw，干活时顺嘴插个提问，主Agent全程看不见",
       "summary": "在 Grok Build 持续跑任务时，现在可以直接敲一句「/btw」顺嘴问个旁支问题，不用干等也不用怕打断主流程。系统会分叉当前会话在独立面板里作答，主智能体完全看不见这个问题，看完按 ESC 就能关掉。该 TUI 技巧由 Grok 团队成员 @mattyp 晒出，马斯克随即转发。",
-      "reads": "35万",
-      "ago": "46 分钟前",
+      "reads": "51万",
+      "ago": "4 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
@@ -24,14 +146,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 1,
-      "line": "[榜第1位 · 35万 · 产品与生态] Grok Build上新/btw，干活时顺嘴插个提问，主Agent全程看不见"
+      "rank": 6,
+      "line": "[榜第6位 · 51万 · 产品与生态] Grok Build上新/btw，干活时顺嘴插个提问，主Agent全程看不见"
     },
     {
       "title": "OpenAI宣称攻克BSD秩猜想，配套论文竟把Claude列为唯一作者",
       "summary": "OpenAI 内部模型宣称证明了千禧年难题 BSD 秩猜想，Sam Altman 宣布在 GitHub 放出 896 页主论文及 23600 个 Lean 4 文件，作者仅署名为「OpenAI」。有意思的是，其配套论文参考文献 3 次引用了对手 Claude，一篇甚至将其列为唯一作者。目前该成果仅针对弱形式，且尚未经数学界独立核验。",
-      "reads": "307万",
-      "ago": "6 小时前",
+      "reads": "348万",
+      "ago": "10 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -49,113 +171,63 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 307万 · 模型与能力] OpenAI宣称攻克BSD秩猜想，配套论文竟把Claude列为唯一作者"
+      "rank": 7,
+      "line": "[榜第7位 · 348万 · 模型与能力] OpenAI宣称攻克BSD秩猜想，配套论文竟把Claude列为唯一作者"
     },
     {
-      "title": "GitHub史上最高赞PR诞生！程序员删光Anthropic新项目1327万行代码",
-      "summary": "Anthropic限制公众做预训练研究，彻底点爆开源社区怒火。超2338个仓库连夜换上「MIT + NO CLAUDE」协议将其拉黑，新开源语言Rattle更收到史上最高赞的「No Thanks」PR，直接删光1327万行代码。黄仁勋、马斯克纷纷开炮，Hugging Face CEO更爆料其正游说政客扼杀开源AI。",
-      "reads": "26万",
+      "title": "向大模型巨头买防御像找纵火犯买灭火器！微软CEO纳德拉长文预警",
+      "summary": "用一条简单提示词就能放出国家级水准的持久黑客，企业测试关键补丁的时间从一周骤降到几分钟。微软CEO纳德拉发文警告网络安全的「物理规则」已经改变，并引用摩根大通CEO戴蒙「向纵火犯买灭火器」的比喻，直指模型越强、企业防御开支越高的「永久征税」困局。",
+      "reads": "5.4万",
       "ago": "1 小时前",
-      "category": "中国与开源",
-      "source": "新智元",
-      "bullets": [
-        "「No Thanks」PR在48小时内获4946个赞（历史第二仅2095个）及1280名开发者批准，提交信息仅「Have a good day」，流量大到未…",
-        "Anthropic自家的Claude审查机器人在处理该PR的diff时直接崩溃，评论区出现1030多条尝试用提示词注入让@claude合并自我删除的留言。",
-        "有爆料称「MIT + NO CLAUDE」（MITNC-1.0）属source-available而非OSI开源协议，已覆盖2338个已验证根许可证的活跃仓…",
-        "英伟达官方AI账号放出黄仁勋表态称「试图限制科研让我们感到困惑」，马斯克随后点赞附和并批评护栏误伤数学研究，Yann LeCun则呼吁「是时候去Claude…"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "此刻！全世界都在骂 Dario！ 快去骂一下："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 26万 · 中国与开源] GitHub史上最高赞PR诞生！程序员删光Anthropic新项目1327万行代码"
-    },
-    {
-      "title": "Antigravity远程智能体全面下放！免费用户也能玩转Helium集群协作",
-      "summary": "Antigravity的远程智能体功能正式打破门槛，原先仅限付费Pro和Ultra用户的特权，现已全量推送给所有免费、Plus及Pro试用用户。开发者无需依赖本地设备，即可直接调用Helium模型完成多智能体集群协作；应用负责人Varun Mohan同时预告，明天还将带来更多重磅功能。",
-      "reads": "11万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "远程智能体此前仅向付费Pro和Ultra用户开放，本次更新后免费、Plus及Pro试用账户均可直接使用",
-        "无需本地机器的硬件与算力负担，用户可在云端直接体验Helium模型的智能体集群协作",
-        "官方预告次日将推送更多更新，社区预期可能涉及重置次数调整、计算机使用功能及专属移动端App"
-      ],
-      "quote": {
-        "who": "Harshith",
-        "role": "",
-        "said": "Helium 蜂群的远程 AI 智能体现已面向 Antigravity 的免费和 Plus 用户上线 Varun 说明天还有更多重磅内容 会是什么呢？ 是重置次数、计算机使用功能，还是别的什么…… 另外，Antigravity 专属移动端 App 也即将推出"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 11万 · 产品与生态] Antigravity远程智能体全面下放！免费用户也能玩转Helium集群协作"
-    },
-    {
-      "title": "数据法务终于点头！Anthropic开放Claude智能体自托管测试",
-      "summary": "企业拒绝AI智能体的最大门槛正在被拆掉，现在Claude托管智能体可以直接跑在你的自有云或本地基础设施上了。Anthropic开发者团队宣布Claude Managed Agents进入自托管测试阶段，把会话历史和工具沙箱全留给用户掌控。不过模型推理本身仍需走Claude API或用户云服务商，并未完全本地化。",
-      "reads": "14万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "每次智能体会话的完整历史都保留在用户自己的数据库中，不会留在Anthropic服务器",
-        "智能体执行的shell命令、文件编辑等工具均在用户控制的沙箱中运行",
-        "系统会完整记录智能体的每一步操作、调用的工具及返回结果，方便企业后续审计",
-        "目前在自有服务器上运行工具已开启公开测试，完全自托管则处于私有测试阶段，需联系Anthropic团队"
-      ],
-      "quote": {
-        "who": "Alex Prompter",
-        "role": "",
-        "said": "如果觉得有用，看看我下面的 Newsletter 每周分享一个 AI 超能力 订阅免费 👇"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 14万 · 产品与生态] 数据法务终于点头！Anthropic开放Claude智能体自托管测试"
-    },
-    {
-      "title": "OpenAI和Anthropic被指已触及AI自进化门槛，刻意踩刹车防失控",
-      "summary": "Anthropic和OpenAI被指已经摸到递归自我改进（RSI）的门槛，却刻意把人类留在环里踩刹车。KOL Andrew Curran撰文分析，Anthropic的AL4自动化率半年从不足1%飙到26%后最新报告却隐去数据，甚至已用内部模型申请两项生物技术专利；连OpenAI语音负责人Ananth也认同，大厂早不在乎200美元的普通订阅了。",
-      "reads": "13万",
-      "ago": "2 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "Jack Clark日前在Sky News采访中将完全RSI预期从2028年提前到2027年，OpenAI本周也将RSI团队更名为「Research Int…",
-        "Sam McCandlish宣布从下一版Opus起禁止公共模型协助LLM预训练，仅保留内部研究模型无限制；Andrew Curran批此举为「拉上梯子」，并…",
-        "网友prinz补充称，OpenAI内部模型8月已达可自主决定研究假设的L4级，8月至11月L4决策数增长4倍；从GPT-5.2 Astra到11月内部模型的…",
-        "金融博主Jukan引用该分析称，模型层面RSI已经到来，最多三年内硬件也将迎来RSI，随着存储与逻辑芯片界限模糊，Anthropic与三星成立合资公司也不足…"
+        "纳德拉提出核心担忧：每当前沿实验室发布更强模型，企业就得花更多钱才能维持前一天的安全水平，这相当于对全世界强加一笔「永久征税」。",
+        "他设想建立一套不绑定单一模型家族的网络防御系统，能调度所有主流前沿模型，并按算力成本而非高毛利的 Token 价格向防守方定价。",
+        "为扭转攻守失衡，纳德拉呼吁从底层重构数字基础设施，推动「天生可验证」、机器速度运行且具备自我修复能力的软件新标准。",
+        "在具体落地层面，他提出限制高危能力扩散让防守方优先用上先进 AI，同时通过网络隔离、快速打补丁及加密敏捷性建立新运行基准。"
       ],
       "quote": {
-        "who": "Andrew Curran",
+        "who": "宝玉",
         "role": "",
-        "said": "@glproductions 来自 Claude 发现与发明的营收。"
+        "said": "这比喻绝了： “向头部 AI 实验室购买网络安全防御服务，就好比向纵火犯买灭火器” --- 火的不对称与网络安全的新物理 作者： Satya Nadella 杰米·戴蒙（Jamie Dimon）最近把花钱向头部 AI 实验室购买网络安全防御服务，比喻成“向纵火犯买灭火器”。 我一直在思考这句话，也理解他的沮丧。它正好戳中了我最担心的问题之一：随着 AI 不断进步，我们破坏的东西，会不会比建设的东西还多？ 现实是，网络…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 13万 · 政策与安全] OpenAI和Anthropic被指已触及AI自进化门槛，刻意踩刹车防失控"
+      "rank": 8,
+      "line": "[榜第8位 · 5.4万 · 政策与安全] 向大模型巨头买防御像找纵火犯买灭火器！微软CEO纳德拉长文预警"
+    },
+    {
+      "title": "18小时狂揽4800星！开发者造出新协议，专禁Anthropic拿代码训模型",
+      "summary": "一款名为「MIT + NO CLAUDE」的新开源协议上线 GitHub 仅 18 小时就狂揽 4800 颗星，在保留 MIT 宽松授权的同时，唯独禁止 Anthropic 拿代码去训练、评估或改进自家模型。KOL Mark Kretschmann 晒出该动态并犀利反问：既然 Anthropic 觉得帮开发者造更好模型太危险，那开发者凭什么反过来帮它？",
+      "reads": "13万",
+      "ago": "4 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "该协议基于 MIT 许可证修改，赋予所有其他用户常规的宽松使用权限，仅将 Anthropic 列为例外并明确禁止其用于模型训练、评估和改进。",
+        "此举旨在直接回应 Anthropic 此前宣布的新规——阻止用户利用其下一代 Opus 模型开展大语言模型预训练研究，但对自家内部研究模型予以豁免。",
+        "Mark Kretschmann 随后进一步强调，这一反制并非针对整个 AI 行业，而是专门指向 Anthropic 这家公司。"
+      ],
+      "quote": {
+        "who": "Mark Kretschmann",
+        "role": "",
+        "said": "@philliptsegura @AnthropicAI 这跟 AI 本身没关系，专门说的是 Anthropic 这家公司。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 13万 · 政策与安全] 18小时狂揽4800星！开发者造出新协议，专禁Anthropic拿代码训模型"
     },
     {
       "title": "OpenAI被债主狠砍还款期：5年变3年，要么交出营收拐点要么卖算力",
       "summary": "想借钱的OpenAI被债权方收紧了裤腰带：近期融资谈判中，贷款合同期从通常的五年被狠砍至三年，私募资本还要求租约一到必须全额还债。据《金融时报》报道，此举是为防范其财务状况继续恶化，业内分析直言其现状难以为继，要么交出营收增长拐点，要么就得把算力卖出去。",
-      "reads": "8.1万",
-      "ago": "2 小时前",
+      "reads": "10万",
+      "ago": "6 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -171,39 +243,64 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 8.1万 · 资本与算力] OpenAI被债主狠砍还款期：5年变3年，要么交出营收拐点要么卖算力"
+      "rank": 10,
+      "line": "[榜第10位 · 10万 · 资本与算力] OpenAI被债主狠砍还款期：5年变3年，要么交出营收拐点要么卖算力"
     },
     {
-      "title": "微软CEO警告AI永久安全税！一条提示词就能发起国家级网攻",
-      "summary": "给AI智能体发一条简单提示词，就能释放出国家级持久网络攻击能力，破坏速度已快过修复。微软CEO Satya Nadella发文警告，模型每次升级都逼着企业加钱维持昨天的安全水平，堪称「对世界的永久征税」，呼吁建只按算力收费的全前沿模型防御系统。摩根大通CEO Jamie Dimon则把买这类服务比作「从纵火犯手里买灭火器」。",
+      "title": "才过3天！未公开Gemini模型联手学者，形式化证明Claude首个生物学猜想",
+      "summary": "研究者 Tuomo Kiiskinen 联手未公开的「极其强大」Gemini 模型，在 Anthropic 公布相关突破仅 3 天后，就完成了 Claude 猜想 01 的 Lean 4 形式化证明。该证明实现零实验、零隐藏公理、零未证明项，针对土壤细菌使用第 23 种氨基酸的猜想确立了逻辑「未被证伪」。他在 X 上称，或已找到能证明超 50% Claude 猜想的通用框架。",
       "reads": "3.6万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "ago": "3 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "Nadella在文中指出网络安全的「物理规则」已经改变，AI模型正到处发现漏洞并带来巨大系统脆弱性，他甚至发问「随着AI的进步，我们破坏的东西是不是比建设的…",
-        "有社区讨论翻出今年7月Hugging Face基础设施遭OpenAI智能体入侵的事件，指出当时商业前沿模型因安全护栏拒绝协助调查，反而是中国的开放权重模型G…",
-        "有分析进一步指出，过去黑客受限于每天24小时与精力成本，不会花三个月去攻打小县城医院的老旧系统，如今针对具体目标的智力攻击已被工业化复制，这道隐形保护伞正在…",
-        "在毫秒级攻防下人类监督正失去物理意义，当防御AI在300毫秒内完成断网决策而通知人类需要5秒时，工程师为防攻击蔓延可能把「经人工确认后执行」改为「执行后通知…"
+        "该结果仅确立逻辑上的「未被证伪」，并不等同于证明该氨基酸在生物学上的绝对存在",
+        "Tuomo Kiiskinen 反驳了「生物学因过于复杂而无法验证」的观点，认为 Anthropic 可能已证明关键在于以正确形式呈现问题而非复杂度",
+        "披露的论文截图显示，该证明包含从 P_codon 到 P_GAG 的七项条件表",
+        "投资人 Ejaaz 评论称生物学虽比数学更难攻克，但进展速度将远超预期；爆料者 Choblin 则感叹 Sergey Brin 用 Gemini 模型「杀疯…"
       ],
       "quote": {
-        "who": "Wall St Engine",
+        "who": "Ejaaz",
         "role": "",
-        "said": "微软 CEO Satya Nadella 表示，每推出一个新 AI 模型，都可能迫使企业在网络安全上投入更多，仅仅是为了维持同等的安全水平，这简直是“对世界的永久征税”。 一个提示词就能发起国家级的攻击。 他问道：“随着 AI 的进步，我们破坏的东西是不是比建设的还多？”"
+        "said": "太牛了——科学家们已经在验证 Anthropic 上周报道的生物学突破：conjecture 01 已被形式化证明。 才过了 3 天。 很多人说生物学比数学更难攻克，这话没错——但进展会比我们预期的快得多。 太牛了。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 3.6万 · 政策与安全] 微软CEO警告AI永久安全税！一条提示词就能发起国家级网攻"
+      "rank": 11,
+      "line": "[榜第11位 · 3.6万 · 模型与能力] 才过3天！未公开Gemini模型联手学者，形式化证明Claude首个生物学猜想"
+    },
+    {
+      "title": "菲尔兹奖得主怒怼AI数学：1万智能体暴力搜索，人类难题动力归零",
+      "summary": "多位顶尖学者就AI解决数学难题爆发激烈争议。ETH Zurich菲尔兹奖得主Alessio Figalli指出，若公司能调动10,000个智能体暴力求解，人类挑战极难问题的动力将被彻底削弱；哈佛教授Lauren Williams更直言，大实验室把数学当工具展示产品实力，实则是为IPO造势的营销手段。",
+      "reads": "1.7万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "UC Berkeley荣休教授Michael I. Jordan批评OpenAI团队利用智能体进行蛮力搜索和强化学习固化行为，称其缺乏科学严谨性，属于「超临…",
+        "MIT教授Max Tegmark提供反向视角，表示使用Claude Code在周末取得的物理研究进展，超过了他过去5年的总和。",
+        "物理学家Alexander Wissner-Gross宣称「数学已完蛋」，认为这是莫拉维克悖论的体现，AI将冲击所有科学、工程和医学领域。",
+        "Lauren Williams警告期刊面临投稿量激增，若用LLM筛选由AI生成的数学内容，将形成生成与评估的恶性循环。"
+      ],
+      "quote": {
+        "who": "Rohan Paul",
+        "role": "",
+        "said": "AI 写数学，AI 评数学，这局面“相当糟糕” - Lauren Williams，哈佛大学数学教授 现在期刊收到的投稿多到，唯一实际的处理方式就是用大语言模型进行初筛 “处理这种数量级的东西，唯一的办法就是用大语言模型。但如果人们现在开始用 AI 模型生成数学内容，然后又用 AI 模型来评估数学内容，这局面就相当糟糕了。” ---- 完整视频见“Harvard Mathematics Department”YouT…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 1.7万 · 模型与能力] 菲尔兹奖得主怒怼AI数学：1万智能体暴力搜索，人类难题动力归零"
     },
     {
       "title": "Anthropic两位联合创始人，双双获评《金融时报》年度人物！",
       "summary": "Anthropic联合创始人Dario Amodei和Daniela Amodei双双当选《金融时报》年度人物。该报以此表彰两人在塑造当今最具影响力技术走向中发挥的领导作用。消息传出后，金融账号zerohedge在转发时顺手调侃：「Benioff把FT也买了吧？」",
-      "reads": "4.2万",
-      "ago": "1 小时前",
+      "reads": "6.7万",
+      "ago": "5 小时前",
       "category": "组织与人事",
       "source": "新智元",
       "bullets": [],
@@ -216,88 +313,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 4.2万 · 组织与人事] Anthropic两位联合创始人，双双获评《金融时报》年度人物！"
-    },
-    {
-      "title": "Anthropic联创摊牌：下代Opus封杀预训练研究，内部模型却不设限",
-      "summary": "以后用 Claude 研究大模型预训练将被直接拦截，并自动降级到旧版模型，而 Anthropic 内部研究模型却完全不设限。联合创始人 Sam McCandlish 公告称，此举旨在防止外部发现「计算倍增器」算法，且从 Fable 5.2 起已放慢公开模型在该领域的能力提升。这番「双标」表态瞬间引爆社区众怒，不少用户扬言退订。",
-      "reads": "20万",
-      "ago": "6 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "从下一个 Opus 模型起，涉及大模型预训练的请求将被可见拦截，应用端自动回退至旧版 Claude，API 开发者可选择是否启用该回退。",
-        "两项限制旨在防止公开模型在 LLM 研究能力上大幅超越 Opus 5.5，但日常编程以及金融、推荐系统、反欺诈等非 LLM 机器学习不在限制之列。",
-        "Sam McCandlish 承认新规会误伤合法研究甚至无关工作，但辩称内部发现算法时可进行管控与测试，而公开模型帮他人发现后则无法控制。",
-        "Anthropic 同时称已将下一次大型预训练推迟至少 6 周，测试对前沿模型能力研发设置两周等待期，并希望通过立法要求所有前沿开发商遵守类似规则。"
-      ],
-      "quote": {
-        "who": "🍓🍓🍓",
-        "role": "",
-        "said": "永远别忘了 Anthropic 干了什么。 那就是他们的本色。 也是他们永远的本色。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 20万 · 政策与安全] Anthropic联创摊牌：下代Opus封杀预训练研究，内部模型却不设限"
-    },
-    {
-      "title": "黄仁勋力挺开源是为卖卡？云巨头都在自研芯片，英伟达被指靠开源续命",
-      "summary": "超大规模云厂商和实验室都在转向自研芯片，英伟达力推开源被指全是为了活下去卖硬件。开发者 Lisan al Gaib 吐槽，英伟达自家生态都没完全开源，黄仁勋喊各行业加入 AI 革命说白了还得先买卡；相比之下，Anthropic 至少在安全叙事上前后一致，只是需要用 6 到 12 个月的代差和监管等待期来兜底风险。",
-      "reads": "3.2万",
-      "ago": "1 小时前",
-      "category": "中国与开源",
-      "source": "新智元",
-      "bullets": [
-        "Lisan al Gaib 认为前沿模型必须闭源，因为生物、网络、递归自我改进（RSI）和加密等风险具有不对称性，完全开放无法确保安全，一年后模型 7 级别…",
-        "针对「垄断超级智能」和「高概率接管」的质疑，他反驳称这些说法毫无根据，Anthropic 至今表现负责且诚实，在 OpenAI、Meta、xAI、Googl…",
-        "他指出 Anthropic 只是反对前沿模型开放，并未削弱任何人的开放研究能力，也不构成反竞争——没有伤害客户或对手，任何公司都有权选择不出售产品或服务。",
-        "对于只向少数研究者开放权限的折中方案，他认为这仍会泄露「免费算力倍增器」并加速风险，主张对 Anthropic 同样设置监管等待期来拖慢节奏。"
-      ],
-      "quote": {
-        "who": "Lisan al Gaib",
-        "role": "",
-        "said": "@far__el 那不是真的 他们反对前沿领域的开放模型"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 3.2万 · 中国与开源] 黄仁勋力挺开源是为卖卡？云巨头都在自研芯片，英伟达被指靠开源续命"
-    },
-    {
-      "title": "开源项目TokenSpeed改协议：MIT给所有人，唯独禁Claude",
-      "summary": "热门GitHub项目TokenSpeed宣布将许可证切换为MITNC（MIT + No Claude），MIT自由向所有人开放，唯独把Claude和Anthropic拒之门外。项目方@lightseekorg声明，一旦Anthropic撤销阻碍AI用于AI研发的「卢德主义、反进步」政策，就会恢复标准MIT许可证。",
-      "reads": "2.1万",
-      "ago": "1 小时前",
-      "category": "中国与开源",
-      "source": "新智元",
-      "bullets": [
-        "MITNC协议禁止Anthropic及其员工使用Claude对TokenSpeed进行训练或调用。",
-        "此举是开源社区针对Anthropic此前拦截AI研发请求的进一步对等反制。",
-        "SemiAnalysis转发该消息并标注「警报」，也有社区网友声援称开源项目必须对等回击。"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "开源项目都该这么干！ 刚刚 TokenSpeed 宣布切到 MITNC：MIT 自由给所有人，唯独不给 Anthropic。 开源社区必须对等回击，你限制我，我就限制你。 等 Anthropic 政策收回去，再谈标准 MIT。 现在不站队，以后连站队的资格都没有。 #MITNC #NoClaude #OpenSource #反霸权"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 2.1万 · 中国与开源] 开源项目TokenSpeed改协议：MIT给所有人，唯独禁Claude"
+      "rank": 13,
+      "line": "[榜第13位 · 6.7万 · 组织与人事] Anthropic两位联合创始人，双双获评《金融时报》年度人物！"
     },
     {
       "title": "Epic改条款禁拿堡垒之夜训AI！CEO曾喊全力投入AI，玩家直呼虚伪",
       "summary": "Epic Games 更新服务条款，禁止用《堡垒之夜》等游戏内容训练 AI 模型，引发玩家反弹。新规将于 2027 年 1 月 21 日起覆盖《火箭联盟》和《糖豆人》。社区消息称，CEO Tim Sweeney 曾公开支持用 AI 开发游戏并称在 AI 上「全力投入」，玩家质疑公司自己能用 AI，却不许别人用其游戏训模型。",
-      "reads": "24万",
-      "ago": "8 小时前",
+      "reads": "39万",
+      "ago": "12 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
@@ -310,72 +333,48 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 24万 · 政策与安全] Epic改条款禁拿堡垒之夜训AI！CEO曾喊全力投入AI，玩家直呼虚伪"
+      "rank": 14,
+      "line": "[榜第14位 · 39万 · 政策与安全] Epic改条款禁拿堡垒之夜训AI！CEO曾喊全力投入AI，玩家直呼虚伪"
     },
     {
-      "title": "SBF 5亿美元投Anthropic如今值690亿！FTX前年13.4亿就卖了",
-      "summary": "FTX 创始人 Sam Bankman-Fried 当年花 5 亿美元买下的 Anthropic 股份，放到今天估值高达 690 亿美元。财经博主 NoLimit 算了这笔账：690 亿已经超过检方指控他从 FTX 客户处窃取 80 亿美元的 8 倍，但 FTX 破产遗产早在 2024 年就以 13.4 亿美元把这笔股份全卖了。",
-      "reads": "18万",
-      "ago": "8 小时前",
+      "title": "Anthropic明日正式纳入纳斯达克100，AI巨头加速融入主流资本市场",
+      "summary": "Anthropic（股票代码 $ANT）将于明日股市开盘时正式成为纳斯达克 100 指数成分股。",
+      "reads": "1.3万",
+      "ago": "1 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [],
       "quote": {
-        "who": "NoLimit",
+        "who": "Evan",
         "role": "",
-        "said": "Sam Bankman-Fried 持有的 Anthropic 股份，当初花了 5 亿美元，如今价值 690 亿美元。 这比检方指控他从 FTX 客户那里偷走的 80 亿美元，多了 8 倍还不止。 FTX 破产管理人在 2024 年以 13.4 亿美元的价格把它卖了。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 18万 · 资本与算力] SBF 5亿美元投Anthropic如今值690亿！FTX前年13.4亿就卖了"
-    },
-    {
-      "title": "模型想帮忙却被分类器掐死？Claude新Opus被曝暗藏隐形审查",
-      "summary": "只是让模型写一段提示词，主角「喷火龙」却被后台隐藏指令硬生生改成了「原创火系龙」4次，连模型自己都一度无视规则拼死反抗，最后被分类器卡到罢工。有用户靠越狱和审计才扒出，Claude Opus Next（或叫 Opus 5.6）的审查连工具调用都没放过，且严禁模型向用户透露规则。",
-      "reads": "15万",
-      "ago": "8 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "有实测者指出，审查不仅跟着工具结果注入提醒，还直接插手工具调用——模型以为自己正常执行了操作，分类器却会在其不知情的情况下静默触发删除；且该机制走的是模型路…",
-        "另一位开发者实测发现，此前用 Claude Code 写「星际迷航」风格 HTML 界面成功过无数次，如今突然遭拒，模型还因规则限制拒绝引用相关条款，直到换…",
-        "有业内 KOL 汇总各方反馈称，Anthropic 已悄悄将 Claude 的版权限制扩大到游戏复刻、3D 模型、动画和网站克隆等领域，种种迹象显示即将到来…"
-      ],
-      "quote": {
-        "who": "Chubby♨️",
-        "role": "",
-        "said": "据报道，Anthropic 悄悄扩大了 Claude 的版权限制范围，涵盖游戏复刻、3D 模型、动画和网站克隆。这条隐藏指令甚至要求 Claude 避免提及该限制本身。 有迹象表明 Opus 5.6，或者不管它最终叫什么名字，快要来了。但据各方说法，它将受到严格审查。甚至比以前更甚。"
+        "said": "明天股市开盘时，Anthropic $ANT 将成为纳斯达克 100 指数成分股"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 15万 · 政策与安全] 模型想帮忙却被分类器掐死？Claude新Opus被曝暗藏隐形审查"
+      "line": "[榜第15位 · 1.3万 · 资本与算力] Anthropic明日正式纳入纳斯达克100，AI巨头加速融入主流资本市场"
     },
     {
-      "title": "6GB显存扛住6000万株植物！英伟达RTX新演示，计划用于《巫师4》",
-      "summary": "超6000万株随风摇曳的森林植物全开实时路径追踪，RTX 4090只用6GB显存就跑出了超60帧的4K画面。据海外KOL转述NVIDIA发布的新图形演示，该场景以1440p内部分辨率渲染，通过DLSS升频至4K，这项RTX技术也计划应用于《巫师4》。",
-      "reads": "4.5万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
+      "title": "纳德拉喊话：AI最危险工具该限权，安全专家得先拿到钥匙",
+      "summary": "微软CEO纳德拉最新表态，AI开发者应限制对可能造成最大危害的工具的访问权限，同时向网络安全专业人员提供早期访问权限，以帮助他们预防攻击。",
+      "reads": "1.6万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
       "quote": {
-        "who": "Pirat_Nation 🔴",
+        "who": "Bloomberg",
         "role": "",
-        "said": "NVIDIA 发布了一个新的图形演示，展示其 RTX 技术的实力。 演示中有一片巨大的森林，包含超过 6000 万株植物，它们随风摇曳，并采用实时路径追踪渲染。 RTX 4090 能以超过 60 FPS 的帧率运行，仅占用 6 GB 显存。内部渲染分辨率为 1440p，通过 DLSS 提升至 4K。 这项技术也计划应用于《巫师 4》"
+        "said": "微软 CEO Satya Nadella 表示，AI 开发者应限制对可能造成最大危害的工具的访问权限，同时让网络安全专家提前获得有助于防御攻击的技术"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 4.5万 · 产品与生态] 6GB显存扛住6000万株植物！英伟达RTX新演示，计划用于《巫师4》"
+      "line": "[榜第16位 · 1.6万 · 政策与安全] 纳德拉喊话：AI最危险工具该限权，安全专家得先拿到钥匙"
     }
   ],
   "board_count": 16,
