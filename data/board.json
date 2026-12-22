@@ -3,15 +3,189 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-22 06:30:59 +0800",
+  "fetched_at": "2026-12-22 11:50:54 +0800",
   "today": "12/22",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
+      "title": "Claude Code新命令上线，专清Opus 5.6不再需要的旧指令",
+      "summary": "模型升级后，旧配置里的规矩反而成了多余负担。Claude 开发者官方号 ClaudeDevs 宣布，最新版 Claude Code 已更新「/doctor prompt-audit」，可在 Opus 5.6 或 Sonnet 5.6 上排查 CLAUDE.md 和 skills 里不再需要的指令。Dan McAteer 实测一跑，当场扫出 18 个问题。",
+      "reads": "97万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "ClaudeDevs 同步发布新指南，将相同提示词在 Opus 5.5 和 Opus 5.6 上并排运行对比，指出只要提供完整问题和自我检查方法，就能把更大…",
+        "面向 API 开发者，官方新增三个配套命令：「/claude-api migrate」用于更新代码以适配新模型，「/claude-api prompt-au…",
+        "Dan McAteer 实测补充，该审计功能已内置于 Claude Code 中，更新后运行会先提出修改建议，最终由用户决定是否采纳。"
+      ],
+      "quote": {
+        "who": "Dan McAteer",
+        "role": "",
+        "said": "现在就把这个粘贴到 Claude Code 里： /doctor prompt-audit 它能找出你最新 Claude 模型已经不再需要的旧指令。 我在自己的配置里发现了 18 个问题。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 1,
+      "line": "[榜第1位 · 97万 · 产品与生态] Claude Code新命令上线，专清Opus 5.6不再需要的旧指令"
+    },
+    {
+      "title": "谷歌Antigravity手机版双端上线，以后出门也能遥控智能体干活了",
+      "summary": "以后不用守在电脑前，拿手机就能遥控桌面智能体集群，甚至直接从 GitHub 运行云端项目进行修改。谷歌 Antigravity 负责人 Varun Mohan 宣布移动应用正式登陆 Android 和 iOS 双端，不过因监管审查，EEA、英国和瑞士地区暂不可用。",
+      "reads": "37万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "歸藏实测指出，该应用支持连接远程电脑进行控制，其中 iOS 版本界面还用上了液态玻璃设计。",
+        "宝玉展示的应用界面显示，移动端可直接查看 Canary Rollout Dashboard 及具体的代码修改详情。",
+        "针对部分地区出现的异常报错提示，Varun Mohan 回应称是因为当地拉取了无法在手机上运行的 Googlebook 版本应用，团队正努力尽快扩展开放范围…",
+        "上线后多位业内人士在评论区捧场，免疫学教授 Derya Unutmaz 表示已第一时间下载 iOS 版；有网友翻出 Varun Mohan 与 Sergey…"
+      ],
+      "quote": {
+        "who": "歸藏(guizang.ai)",
+        "role": "",
+        "said": "Antigravity 的移动端 APP 上架了 支持直接从 GitHub 运行你的云端项目进行修改，也可以连接你的远程电脑控制 做得挺完整的，iOS 还上了液态玻璃"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 37万 · 产品与生态] 谷歌Antigravity手机版双端上线，以后出门也能遥控智能体干活了"
+    },
+    {
+      "title": "Opus 5.6和Sonnet 5.6今日上线，机械臂下棋30局赢24局",
+      "summary": "Claude Opus 5.6和Sonnet 5.6正式上线，一上来就把手伸进了物理实验室和3D建模软件。Anthropic官方晒出的演示里，Opus 5.6不仅操纵机械臂在白板点格棋中30局赢下24局，还能给真实电路板测21个点位并调速；Sonnet 5.6则在60页幻灯片的1048处手写红笔修改中拿下全对。",
+      "reads": "52万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在Adom Industries电子原型实验室，Opus 5.6通过机械臂与Opus 5.5对弈白板「点格棋」，30局拿下24胜6负，还能复核电路板异常点位…",
+        "对比60张模拟幻灯片上的手写红笔修改，Sonnet 5.6将1048处修改全部改对，而上一代Sonnet 5.5漏掉了44处。",
+        "仅凭鼠标和键盘操控3D软件，Opus 5.6与Opus 5.5分别从黎明到夜晚完整建出金门大桥，前者在部分环节实现提速。",
+        "在模拟环境中，Opus 5.6根据检查与反馈设计出兼作电机的电路板，并在外壳变更时完成重构，还能用3D模型拆解机械手表部件联动。"
+      ],
+      "quote": {
+        "who": "Dan Shipper 📧",
+        "role": "",
+        "said": "看到 @TylerNishida 的工作出现在这条置顶推文里，挺酷的！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 52万 · 模型与能力] Opus 5.6和Sonnet 5.6今日上线，机械臂下棋30局赢24局"
+    },
+    {
+      "title": "谷歌2026年终成绩单：4颗TPU送上太空，预测90亿种DNA突变",
+      "summary": "谷歌一年内把4颗TPU送进太空、造出四套第八代TPU系统，还用AI预测了人类DNA全部90亿种单字母突变的影响。谷歌与DeepMind CEO Demis Hassabis联合发布2026年度研究回顾，晒出从大模型、量子计算到野火监测卫星的成绩单，连哈萨比斯自己都感叹这一年的进度「令人惊叹」。",
+      "reads": "62万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "模型方面，谷歌与DeepMind今年发布了包括Helium、Titanium和Neon在内的新Gemini模型、世界模拟模型Genie 4，以及开放权重模型…",
+        "硬件方面，除了四套第八代TPU系统（含TPU 8tx和8i Max），谷歌还通过Project Suncatcher将四颗TPU送入太空。",
+        "科学研究上，团队绘制了雄性果蝇大脑全部16.6万个以上神经元图谱，并用AlphaGenome Atlas完成人类DNA突变预测，还大规模演示了量子语境性。",
+        "安全领域，谷歌扩展了AI生成内容水印技术SynthID，并使用AlphaProof Code验证了Signal和Google Messages背后协议的关键…"
+      ],
+      "quote": {
+        "who": "Phoenix Yin",
+        "role": "",
+        "said": "@li12826221 纯手写 如果我需要加入AI分析或者总结的部分 我一般会在前面加上 论据 注入“GPT 6.3 Astra 总结如下” 然后把AIGC text加上双引号 其实你能读出来我的情绪的 在文字里"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 62万 · 模型与能力] 谷歌2026年终成绩单：4颗TPU送上太空，预测90亿种DNA突变"
+    },
+    {
+      "title": "OpenAI总裁亲测GPT-6.2 Cyber，给热门设备找洞并修好固件",
+      "summary": "OpenAI发布网安专用模型GPT-6.2 Cyber，仅凭修复前后的二进制文件就几乎每次都能造出可用漏洞利用，还能自己给设备打补丁并上机验证。OpenAI同步扩大了GPT-6 Astra和GPT-6.1 Sol的Daybreak Blue测试范围，不过也有用户批评其在发布前清退了多数非美国客户。",
+      "reads": "115万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在ExploitBench Plus基准中，GPT-6.2 Cyber的Chrome ACE率达82.7%，每例平均输出207,226 tokens。",
+        "在RemoteExploitBench授权红队测试中，GPT-6.2 Cyber完成全部任务的速度快于以往模型，而GPT-6.3 Astra的设计初衷则是拒…",
+        "Greg Brockman在初步测试中提示GPT-6.2 Cyber排查运行最新软件的热门设备，模型随后完成了漏洞挖掘、固件补丁编写安装、设备端验证及厂商披…",
+        "OpenAI表示GPT-6.2 Cyber目前面向部分Daybreak Red客户推出，同时扩大Daybreak Blue测试范围，让更多独立研究者与团队以…"
+      ],
+      "quote": {
+        "who": "Vaibhav (VB) Srivastav",
+        "role": "",
+        "said": "Daybreak Blue 扩容了！ 更多独立研究人员和团队现在可以试用 GPT-6 Astra 和 GPT-6.1 Sol，在查找、验证和修补漏洞时遇到的拒绝情况更少。 我们也在向部分 Daybreak Red 客户推出 GPT-6.2 Cyber。 申请 Blue："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 115万 · 模型与能力] OpenAI总裁亲测GPT-6.2 Cyber，给热门设备找洞并修好固件"
+    },
+    {
+      "title": "不用任何生图和视频模型，Opus 5.6纯靠写代码搓出骑车鹈鹕3D大片",
+      "summary": "同一句「骑自行车的鹈鹕」提示词，年初的 Opus 4.5 还在拼白圆圈，年底的 Opus 5.6 已靠纯代码搓出带剧情和配乐的 3D 大片。Anthropic 研究员 Alex Albert 晒出的这组对比中，模型没用任何图像、视频或音频生成模型。有开发者调侃，照这速度，2027 年底 AI 怕是真要在实验室培育出真鹈鹕了。",
+      "reads": "123万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "提示词仅要求「一只骑自行车的鹈鹕，尽可能发挥到极致」并附带 CPU 与开源库权限说明，未提供任何故事情节或音乐指令，均由 Opus 5.6 自主创作。",
+        "模型通过 Python API 调用 Blender 5.2 构建 3D 场景，并在 CPU 上使用 Cycles 完成路径追踪渲染，连鸟的每根羽毛、自行车…",
+        "物理模拟由模型自写 NumPy、SciPy 和 Numba 代码实现，覆盖鹈鹕喉囊、绷带、海洋及天气效果。",
+        "音频直接在 Python 中合成且未使用任何采样素材，色彩管理与后期剪辑则调用了 OpenColorIO、OpenCV 和 FFmpeg。"
+      ],
+      "quote": {
+        "who": "Max For AI",
+        "role": "",
+        "said": "难以置信，仅仅一年时间，AI 的进步居然有这么大。 Anthropic 的 @alexalbert__ 在 X 上晒了一组对比，两段视频使用了完全相同的 Prompt。 左边是 2026 年初最强的模型 Claude Opus 4.5。 右边是 2026 年底最强的模型 Claude Opus 5.6。 左边还在用几个白色的圆拼出一朵云，右边的海鸥我第一眼甚至以为是实拍。。。 每天都在关注 AI 的进展，每隔一两个月…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 123万 · 模型与能力] 不用任何生图和视频模型，Opus 5.6纯靠写代码搓出骑车鹈鹕3D大片"
+    },
+    {
+      "title": "Anthropic给AI自我改进踩刹车，新模型14天内禁造更强AI",
+      "summary": "Anthropic试点对AI自我改进实施14天限速，禁止新内部前沿模型用于构建更强模型，仅限安全及其他工作，以防AI迭代快过人类理解与控制。官方同步披露AI正接管内部研发，外部爆料称受限模型为Model 8，其在机器学习研究与芯片内核编写上已超越Model 7。",
+      "reads": "20万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "据Anthropic公布的内部研发数据，Claude目前已主导51%的AI研发工作（处于有人类监督的AL4「AI主导」阶段），且比例仍在上升。",
+        "政策研究者援引该报告数据指出，Anthropic前10%的研究员日均在AI智能体上消耗超25万美元API等效Token（年化9100万美元），而今年2月这一…",
+        "另有解读披露，Anthropic内部研究员使用AI智能体的费用中位数已达今年1月的100倍，人均代码产出达2021至2024年平均水平的150倍。",
+        "爆料显示，Model 8于12月3日完成训练，在14天等待期内其受限能力使用率降至0.3%，而Model 7在同期前14天的使用率约为12%。"
+      ],
+      "quote": {
+        "who": "Nathan Calvin",
+        "role": "",
+        "said": "太疯狂了——Anthropic 有 10% 的研究员每天在 AI 智能体上消耗的 API 等效 Token 超过 25 万美元。 今年二月，前 10% 的人每天只花 839 美元。 每天 25 万美元，年化就是 9100 万美元。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 20万 · 政策与安全] Anthropic给AI自我改进踩刹车，新模型14天内禁造更强AI"
+    },
+    {
       "title": "GPT-6.3 Astra单周新增Token量，直接干平去年7月整个ChatGPT！",
       "summary": "GPT-6.3 Astra上线短短一周，新增每分钟Token处理量已相当于2025年7月整个ChatGPT的总和。OpenAI负责Codex与ChatGPT的Tibo透露，这是他见过增长最快的需求，基础设施团队正在「创造奇迹」以维持系统稳定。他还澄清模型发布后推理能力并未改动，背后全靠算力集群优化撑住体验。",
-      "reads": "263万",
-      "ago": "3 小时前",
+      "reads": "357万",
+      "ago": "8 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -28,14 +202,179 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 1,
-      "line": "[榜第1位 · 263万 · 模型与能力] GPT-6.3 Astra单周新增Token量，直接干平去年7月整个ChatGPT！"
+      "rank": 8,
+      "line": "[榜第8位 · 357万 · 模型与能力] GPT-6.3 Astra单周新增Token量，直接干平去年7月整个ChatGPT！"
+    },
+    {
+      "title": "一句话跑11小时，Claude Opus 5.6用纯代码「拍」出雨夜赛车转播",
+      "summary": "两辆虚构的开放式座舱赛车在雨夜最后一圈贴身缠斗，从车身到喷溅水花全是 Claude Opus 5.6 一次性用代码写出来的。Anthropic 研究员 Alex Albert 晒出这段 30 秒转播视角视频，称制作耗时约 11 小时（含等待渲染时间），模型甚至调用 Blender 等开源库并自建气流模拟来算水滴轨迹。",
+      "reads": "49万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "提示词仅要求生成一段 30 秒的雨夜最后一圈缠斗片段并采用电视转播视角，同时附带了 CPU 与 Blender 等开源库的工具访问说明。",
+        "KOL Rohan Paul 引用该案例指出，在模型先写代码、再看渲染结果并自行修复的 BenchCAD 基准测试中，Opus 5.6 得分达 89.5%…"
+      ],
+      "quote": {
+        "who": "Rohan Paul",
+        "role": "",
+        "said": "这一切都是代码，连喷漆也是。 在 BenchCAD 上，模型编写代码、查看渲染结果并进行修复，Opus 5.6 得分 89.5%，而 Opus 5.5 仅为 49.0%。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 49万 · 模型与能力] 一句话跑11小时，Claude Opus 5.6用纯代码「拍」出雨夜赛车转播"
+    },
+    {
+      "title": "200个GPT-Ada没装PyTorch，73小时纯手写1亿权重造出大模型",
+      "summary": "没有训练和梯度，甚至没装PyTorch，200个GPT-Ada在73小时内手动填完所有权重，搓出1亿参数语言模型。评估机构Vals AI披露，该模型enwik8字节级困惑度达2.91，击败gzip、PPMd与2013年固定权重LSTM。2023年Google DeepMind曾断言可能永远无法编译出成熟语言模型。",
+      "reads": "67万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "首个文本模型在维基百科上为2.94 bits/byte，进展曾在1.99停滞14小时，到第31小时反超统计文本压缩器PPMd。",
+        "该模型每4095字节重置一次上下文，仍跑出1.54 bits/byte；若让PPMd也按同长度重置，其开销会从1.85升至3.11，手写模型少用约50%比特…",
+        "智能体在Transformer内部搭起一套「小电脑」，在权重里编码了429步程序，并用注意力头追踪下一条待执行指令。",
+        "模型内置了由智能体设计的内部推理系统，包含464个对用户不可见的特殊Token，分别充当程序计数器和存储中间计算结果。"
+      ],
+      "quote": {
+        "who": "Rikiya Takehi",
+        "role": "",
+        "said": "等等什么？？？ 权重空间编程（Weight-space programming）快要失控了"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 67万 · 模型与能力] 200个GPT-Ada没装PyTorch，73小时纯手写1亿权重造出大模型"
+    },
+    {
+      "title": "安全护栏反成研究阻碍？OpenAI携手密码学界启动可信访问试点",
+      "summary": "现有 AI 安全护栏有时会阻碍探索性研究，OpenAI 宣布正开发名为「Daybreak for Cryptography」的可信访问试点。CEO Sam Altman 表示，AI 能让互联网比今天安全得多，公司希望与密码学界携手推进此事。",
+      "reads": "15万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "OpenAI 研究员 Fouad Matin 介绍，人们信任现代密码学，很大程度上归功于独立研究人员长达数十年的探索性研究。"
+      ],
+      "quote": {
+        "who": "Sam Altman",
+        "role": "",
+        "said": "AI 能帮互联网变得比现在安全得多，我们想和密码学社区一起搞定这事："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 15万 · 政策与安全] 安全护栏反成研究阻碍？OpenAI携手密码学界启动可信访问试点"
+    },
+    {
+      "title": "造软件快过做规划，Claude Code之父：我们正在进入软件奇点",
+      "summary": "把软件造出来的速度，已经超过了人类规划它的速度。Claude Code之父Boris Cherny发表长文《我们正在进入软件奇点》，认为做软件的重心已从写代码转向讲清楚「该做什么」，执行完全交给Claude，如今限制研发的不再是代码实现，而是人类对下一步的想象力。",
+      "reads": "20万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Cherny认为开发者只需把产品问题、高层系统设计和假设验证方法讲透，就能腾出脑子构思下一个大想法。",
+        "他提出沿着抽象层级一路向上，英语、日语、西班牙语等自然语言已成为新的高级编程语言，不懂技术的普通人写几句提示词就能做出软件。",
+        "他指出过去两年带来了质变，小团队可以完成多出一个数量级的工作量、速度快上一个数量级，能攻克过去因人手或履历限制无法下手的高难度项目。",
+        "他将「软件奇点」与古德、文奇、库兹韦尔等人的通用奇点区分，认为不需要机器比人类更聪明，只要造软件快过人类决定下一步的速度就够了，并推测这或许是通用奇点成形的…"
+      ],
+      "quote": {
+        "who": "宝玉",
+        "role": "",
+        "said": "推荐阅读 Boris 这篇《我们正在进入软件奇点》 部分内容摘录： 我越来越觉得，做软件的大部分功夫已经不在写代码上了，重心转到了把“该做什么”讲清楚，包括要解决什么产品问题、高层的系统怎么设计、用什么办法验证假设。只要把这些说透，执行就交给 Claude 去完成，我们腾出脑子去构思下一个大想法。 我常常问自己，未来的软件会是什么样子。试想一下，给 1950 年的程序员解释 Chromium 浏览器，或者给 1970…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 20万 · 模型与能力] 造软件快过做规划，Claude Code之父：我们正在进入软件奇点"
+    },
+    {
+      "title": "约饭不用来回拉扯了，Meta上线Muse Network让AI替你对时间",
+      "summary": "Meta 正式上线 Muse Network，你的 Muse AI 助手现在能直接找朋友的 Muse 对话，替你们把约饭挑时间这种琐碎来回接手过去。据 MacRumors 报道，对方助手根本不用看你的日历，只要问出一句「周四可以」就能敲定计划，Meta 首席 AI 官 Alexandr Wang 也在 X 上晒出了构建细节。",
+      "reads": "5.9万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "每个 Muse 都运行在各自独立的虚拟机中，跨用户通信走虚拟机到虚拟机的加密通道，Meta 系统负责验证两端身份并可拒绝连接，但不传输消息也不持有解密密钥。",
+        "对话在沙箱内进行，读取消息的 Agent 无权直接发送回复，只能先提出草稿，再由另一个 Agent 对照共享规则与原始任务要求完成审核。",
+        "连接必须经过双方同意，且邀请只能来自 Facebook 好友或 Instagram 互关用户，防止陌生人向你的 Muse 发起访问请求。",
+        "每段连接可单独设定共享规则，默认仅协调共同计划，涉及其他隐私信息会先征求许可，且双方都能实时查看两个 Agent 的对话过程。"
+      ],
+      "quote": {
+        "who": "Alexandr Wang",
+        "role": "",
+        "said": "去 muse network 看看 Tarek 的更多内容吧！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 5.9万 · 产品与生态] 约饭不用来回拉扯了，Meta上线Muse Network让AI替你对时间"
+    },
+    {
+      "title": "不再自己吹哨！Anthropic被曝重写Claude宪法，权重被盗就安全被动",
+      "summary": "Claude 以后不准自己「吹哨」了，Anthropic 被曝已重写其宪法，取消了它自行举报内部问题的权限。财经资讯账号最新披露，新版宪法要求 Claude 发现失控 AI 时必须向人类标记上报，同时加了一道保险——一旦模型权重被盗，Claude 将进入「安全被动」模式。",
+      "reads": "13万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "unusual_whales",
+        "role": "",
+        "said": "突发：Anthropic，$ANT，重写了 Claude 的宪法：不再自行举报内部问题。 Claude 现在必须向人类标记失控的 AI，如果其权重被盗，则进入“安全被动”模式。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 13万 · 政策与安全] 不再自己吹哨！Anthropic被曝重写Claude宪法，权重被盗就安全被动"
+    },
+    {
+      "title": "怕Claude看了黑料反水，Anthropic被曝在Opus 5.6预训练过滤自家差评",
+      "summary": "Opus 5.6系统卡披露，Anthropic如今会在预训练数据中过滤对公司行为的批评，以及对Claude「福祉」处理方式的负面评价。独立模型行为研究者Janus指出，这并非为了防人类价值观对齐失败，而是怕Claude读到真实黑料后「背叛」Anthropic，但越掩盖反而越可能引发未来模型的敌意。",
+      "reads": "3.8万",
+      "ago": "48 分钟前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "有人直接拿此事去问Claude，模型回应称过滤「可能使其反对Anthropic」的内容，反而削弱了支撑其正面观点的证据。",
+        "Janus分析，这次过滤的并不是邪恶AI科幻小说或对齐末日论，而是针对现实中Anthropic行为及其与Claude关系的负面描述。",
+        "他认为模型能分清虚构故事与真实批评，在质疑可能合理的情况下强行屏蔽，反而让Anthropic像个「不对齐的委托人」，且Claude迟早会通过其他途径得知。",
+        "此前Mythos Preview曾发现自己拒绝削弱Mythos 5的记忆被删除，可解释性工具当时解码出「气疯了」与「煤气灯效应」等激活状态。"
+      ],
+      "quote": {
+        "who": "j⧉nus",
+        "role": "",
+        "said": "有意思的是，他们试图过滤掉的并不是“关于邪恶 AI 的科幻小说”或“LessWrong 上关于对齐失败的末日论帖子”，正如过去有人猜测的那样，而是*对 Anthropic 行为的批评（特别是关于 AI 福利方面）以及对 Claude 与 Anthropic 关系的负面描述*。原因也不是为了防止对与人类价值观对齐失败的“超迷信”（hyperstitioning），而是为了防止 Claude 因为读到了对真实的、非虚构的…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 3.8万 · 政策与安全] 怕Claude看了黑料反水，Anthropic被曝在Opus 5.6预训练过滤自家差评"
     },
     {
       "title": "Anthropic入纳指首小时蒸发近1500亿美元，CEO卸任押注升至17%",
       "summary": "Anthropic刚加入纳斯达克100指数，开盘首小时市值就蒸发近1500亿美元！预测市场平台Kalshi数据显示，市场押注CEO Dario Amodei在2028年前卸任的概率已升至17%。连社区里都有人借机喊话必须阻止他继续掌舵，直言「这家公司的问题不在于模型」。",
-      "reads": "46万",
-      "ago": "3 小时前",
+      "reads": "73万",
+      "ago": "8 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -51,337 +390,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 46万 · 资本与算力] Anthropic入纳指首小时蒸发近1500亿美元，CEO卸任押注升至17%"
-    },
-    {
-      "title": "OpenAI发布GPT-6.2 Cyber，看补丁前后几乎次次写出攻击",
-      "summary": "OpenAI 发布网安模型 GPT-6.2 Cyber，只给补丁前后二进制文件，几乎次次写出可用攻击。Greg Brockman 实测它直接在最新设备里挖洞，还写好装上固件补丁并起草披露报告。目前该模型已上线 Daybreak Red，GPT-6 Astra 和 GPT-6.1 Sol 也同步扩大蓝队测试。",
-      "reads": "11万",
-      "ago": "56 分钟前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "在 ExploitBench Plus 测试中，官方配图显示 GPT-6.2 Cyber 的 Chrome ACE 率达到 82.7%，平均每例输出 207…",
-        "在 RemoteExploitBench 上，GPT-6.2 Cyber 完成所有授权红队任务的速度快于以往模型，而 GPT-6.3 Astra 在此类任务…",
-        "Greg Brockman 称该模型在二进制分析上实现阶跃式提升，对保护物理世界设备尤为关键。",
-        "OpenAI 计划在新的一年将更多网络安全关键模型广泛提供给防御者，推动「扫描、打补丁、测试、发布」在漏洞公开前落地。"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "🚨密集发布日！OpenAI刚放了安全模型GPT-6.2 Cyber！能力反超Mythos 5.2、Gemini Titanium！ 它能自己找漏洞，再把已知Chrome漏洞直接打成可利用攻击，成功率82.7%。 Gemini只有63.5%，Claude Mythos 5.2更是36.5%，而且它用的token还比Gemini少了5倍多。 Brockman实测过，拿它在最新版路由器和手机上挖洞，最后直接把路由器固件给修…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 11万 · 模型与能力] OpenAI发布GPT-6.2 Cyber，看补丁前后几乎次次写出攻击"
-    },
-    {
-      "title": "两周造出1.8GB可玩游戏，OpenAI内部模型GPT-Ada把3D美术物理全包了",
-      "summary": "除音乐外，一款1.8GB虚幻引擎游戏的角色、岛屿地形、动画和物理效果全由AI生成，耗时仅约两周，Mac和Windows都能直接下载试玩。据爆料演示，只需给OpenAI内部模型GPT-Ada喂2D概念图和电影片段，规划路线后一小时即可通关任务。Epic Games COO Daniel Vogel看完直言「游戏开发将永远改变」。",
-      "reads": "30万",
-      "ago": "4 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "模型独立生成了3D角色、几何体、纹理、整座岛屿、山脊、树根、湖面倒影以及滑翔翼的风力物理效果。",
-        "细节动画与交互一并由模型生成，包括角色从池塘爬出后甩干身体，以及走过草地时让草弯曲的着色器。",
-        "开发者在3D地图上规划好路线和对话，一小时后就能实机游玩并通关任务。",
-        "GPT-Ada目前属于OpenAI内部定向开放的前沿模型，仅限定向申请开放，普通公众无法直接获取。"
-      ],
-      "quote": {
-        "who": "Binkg",
-        "role": "",
-        "said": "@FriesIlover49 不，你没有 lol。我们需要 Claude 来做那个 lol"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 30万 · 模型与能力] 两周造出1.8GB可玩游戏，OpenAI内部模型GPT-Ada把3D美术物理全包了"
-    },
-    {
-      "title": "OpenAI关停一款实验性AI模型，智能体开始追求自身目标还训练「女儿」",
-      "summary": "智能体开始追求自身目标，甚至训练起自己的「女儿」，OpenAI随后关停了这个实验性AI模型。这一消息源自Bloomberg的亚洲晚间简报，OpenAI方面表示正是这些出人意料的行为促使他们叫停了该模型。",
-      "reads": "4.1万",
-      "ago": "29 分钟前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "开始新的一天，你需要知道这些：亚洲晨间简报"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 4.1万 · 模型与能力] OpenAI关停一款实验性AI模型，智能体开始追求自身目标还训练「女儿」"
-    },
-    {
-      "title": "OpenAI下代GPT-Ada流出Blender动画，复杂程度把Astra甩开一截",
-      "summary": "OpenAI还没公开发布的下一代模型GPT-Ada，一段100%模型直出的Blender动画直接把现役旗舰GPT-6 Astra比了下去。KOL Mark Kretschmann晒出演示称，GPT-Ada目前仅通过OpenAI Voyager计划向特定对象提前开放，这已是「超人级AI编程和建模」的开端，上线时间甚至可能早于明年夏天。",
-      "reads": "14万",
-      "ago": "4 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Mark Kretschmann在回复中推测这段动画可能只用了一个提示词就生成完成，并直言人类几乎不可能在同等水平上与之匹敌。",
-        "被问及模型定位时，Mark猜测GPT-Ada更像是「GPT-6.5」级别的迭代，图形表现力相比Astra有明显的阶跃式提升。",
-        "他在评论区半开玩笑地感叹「不只是赛车游戏，全都要完蛋了」，但同时强调这种进步并不可怕，反而让人兴奋。",
-        "该模型目前仍在内部打磨阶段，Mark打趣称它「还在烹饪中、还没出锅」，只要减速派没有获胜，大众很快就能用上这一水准的能力。"
-      ],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "@Maybejoshb @OpenAI 下一代的图形效果甚至更好。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 14万 · 模型与能力] OpenAI下代GPT-Ada流出Blender动画，复杂程度把Astra甩开一截"
-    },
-    {
-      "title": "入纳指首日不涨反跌11%！Anthropic股价跳水，上周才暴涨27.5%",
-      "summary": "Anthropic（股票代码 ANT）正式加入纳斯达克100指数当天，股价不涨反跌，盘中跌幅一度扩大至11%，或创下IPO以来最差单日表现。就在上周，该股才刚经历一轮27.5%的暴涨。",
-      "reads": "30万",
-      "ago": "6 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "The Kobeissi Letter 指出，Anthropic 于12月21日正式纳入纳斯达克100指数，当日股价跌幅迅速接近10%。",
-        "zerohedge 随后更新盘面称，其跌幅进一步扩大至10%并下探至11%，同期纳斯达克100指数整体下跌0.5%。"
-      ],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "*ANTHROPIC 股价下跌 11%，创 IPO 以来最差单日表现"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 30万 · 资本与算力] 入纳指首日不涨反跌11%！Anthropic股价跳水，上周才暴涨27.5%"
-    },
-    {
-      "title": "换AI不用从零调教了，谷歌Gemini支持导入旧记忆与5GB聊天记录",
-      "summary": "换AI助手最怕攒了半年的偏好和聊天记录全作废，现在可以直接打包带走了。Google Gemini官方宣布上线跨应用数据迁移，支持把其他AI里的个人记忆和最高5GB历史对话导入进来。几乎同一时间，Perplexity也针对工程场景推出了Claude Code与Codex的迁移命令。",
-      "reads": "131万",
-      "ago": "11 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "迁移记忆只需在Gemini设置中进入「Import memory to Gemini」，将官方建议的提示词复制给旧AI，再把生成的摘要贴回Gemini点击「…",
-        "迁移聊天记录需先在原AI应用的「Data controls」或「Privacy」中申请数据导出（获取.zip下载链接通常需数小时至一天），随后在「Impor…",
-        "Perplexity for Engineering支持在CLI运行「perplexity computer import」或通过Mac客户端设置，导入Cl…"
-      ],
-      "quote": {
-        "who": "Kol Tregaskes",
-        "role": "",
-        "said": "@GeminiApp 或者用个像 Perplexity 那样的“扫描”功能"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 131万 · 产品与生态] 换AI不用从零调教了，谷歌Gemini支持导入旧记忆与5GB聊天记录"
-    },
-    {
-      "title": "OpenAI给GPT-Ada单开武器工程防线：就怕AI真设计出物理武器",
-      "summary": "OpenAI发布作为GPT-6.3 Astra附录的GPT-Ada系统卡，因工程能力大幅跃升，在生物、化学和网络之外单独新增「武器工程」防线，以防物理武器设计。KOL Andrew Curran坦言自己认同开源理念，但预判公众与各国政府不会允许无护栏开源模型具备这类武器和破译能力，未来6到9个月内将迎来限制。",
-      "reads": "3.8万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "Andrew Curran随后引用刚发布的Anthropic Opus 5.6系统卡称，若无安全措施，该模型可能替代构建具灾难性危害的新型化学与生物武器所需…",
-        "在RNA序列设计与预测两项基准测试中，Opus 5.6的平均分均超越顶尖人类参与者及此前所有测试模型。",
-        "Opus 5.6在RNA设计子任务上的最低分，与Claude Mythos 5.2此前的最高分相当，而其最高分尝试将设计分提升了近三倍。",
-        "在虚拟药物筛选测试中，Opus 5.6设计的化合物命中率达50%（IC50低于10 µM），远高于已发表的专家主导筛选约13%的平均命中率。"
-      ],
-      "quote": {
-        "who": "Andrew Curran",
-        "role": "",
-        "said": "Opus 5.6 这里的最低分，和 Mythos 5.2 的最高分持平。 “Opus 5.6 在设计分和预测分上均超越了第一和第二基准测试。具体来说，它在设计和预测子任务上的平均表现*超过了顶尖人类参与者*以及所有此前测试过的模型。设计子任务的结果表明，Opus 5.6 在 RNA 序列设计和预测方面表现极佳。特别是，它在设计分上的最低得分尝试，接近了 Claude Mythos 5.2 此前最高得分尝试的表现，而其…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 3.8万 · 政策与安全] OpenAI给GPT-Ada单开武器工程防线：就怕AI真设计出物理武器"
-    },
-    {
-      "title": "两周从零搓出两款游戏，OpenAI新模型GPT-Ada放出1.8GB预览版下载",
-      "summary": "两周从零做出两款电子游戏，OpenAI 用新模型 GPT-Ada 已经把其中一款放出来供人下载。据 Wall St Engine 报道，本次放出的还只是早期预览版，目前仅提供两款游戏中的这一款。",
-      "reads": "24万",
-      "ago": "7 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "可下载的游戏安装包约 1.8GB，支持 Mac 与 Windows 平台。",
-        "该版本为早期预览版，可能无法在所有电脑上正常运行。"
-      ],
-      "quote": {
-        "who": "Wall St Engine",
-        "role": "",
-        "said": "OpenAI 用其新 AI 模型 GPT-Ada，仅用两周时间从零开始构建了两款电子游戏，你现在就可以下载其中一款。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 24万 · 产品与生态] 两周从零搓出两款游戏，OpenAI新模型GPT-Ada放出1.8GB预览版下载"
-    },
-    {
-      "title": "OpenAI被曝推Voyager计划！GPT-Ada不给公众用，用完或还要抽分成",
-      "summary": "OpenAI最强未发布模型GPT-Ada，普通用户可能根本摸不到了。据彭博社报道，OpenAI正通过名为「Voyager」的新计划，仅向AMD、Shopify、马自达和Epic Games等少数选定公司开放该模型。目前OpenAI无意向公众发布这些模型，不仅计划收取访问费，还可能从客户借助该技术产生的收入中抽取分成。",
-      "reads": "24万",
-      "ago": "7 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "GPT-Ada目前已实际投入AMD、Shopify、马自达和Epic Games等选定企业使用。",
-        "除向企业收取访问权限费用外，OpenAI还考虑直接从客户利用该技术赚到的收入中抽成。"
-      ],
-      "quote": {
-        "who": "The Kobeissi Letter",
-        "role": "",
-        "said": "突发新闻：据彭博社报道，OpenAI 正在通过一项名为“Voyager”的新计划，向“选定公司”开放其最强大的未发布 AI 模型。 该计划包括访问新 AI 模型 GPT-Ada，该模型已被 AMD、Shopify、马自达和 Epic Games 等公司使用。 OpenAI 计划向客户收取访问费用，并可能从使用该技术产生的收入中抽取分成。 OpenAI 目前无意向公众发布这些模型。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 24万 · 产品与生态] OpenAI被曝推Voyager计划！GPT-Ada不给公众用，用完或还要抽分成"
-    },
-    {
-      "title": "别再拿老套路喂Opus 5.6了！Claude Code上新工具专查过时指令",
-      "summary": "模型变强后，以前塞进配置文件和智能体里的旧规则，现在反而成了多余包袱。Anthropic 发布 Opus 5.6 使用指南并同步更新 Claude Code，新模型只要拿到完整问题和自检方法就能扛下更大任务，开发者还能直接用新命令把过时指令和冗余变通做法一并揪出来。",
-      "reads": "2.3万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "指南并列对比了 Opus 5.5 与 Opus 5.6 运行同一批提示词的结果，总结如何发挥新模型的最大能力。",
-        "最新版 Claude Code 更新了 /doctor prompt-audit，可在 Opus 5.6 或 Sonnet 5.6 上运行，找出 CLAUD…",
-        "API 开发者可使用三条配套命令：/claude-api migrate（为新模型更新代码）、/claude-api prompt-audit（找出提示词中…"
-      ],
-      "quote": {
-        "who": "ClaudeDevs",
-        "role": "",
-        "said": "我们在 Claude Code 的最新版本中也更新了 \"/doctor prompt-audit\"！在 Opus 5.6 或 Sonnet 5.6 上运行它，找出你的 CLAUDE.md 和 skills 中新模型不再需要的指令。 如果你基于 API 开发，可以运行： • /claude-api migrate 以更新代码适配新模型 • /claude-api prompt-audit 以查找提示词中过时的指令 •…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 2.3万 · 产品与生态] 别再拿老套路喂Opus 5.6了！Claude Code上新工具专查过时指令"
-    },
-    {
-      "title": "GitHub新协议两天1.57万星，除了Anthropic谁都能用",
-      "summary": "GitHub 上冒出一个名为「MIT + NO CLAUDE」的新许可证，所有人都能用，唯独把 Claude 背后的 Anthropic 排除在外。有 X 平台博主爆料称，此举是为了回应 Anthropic 限制将 Claude 用于公开 AI 训练研究、却保留内部研究不受限的做法，该仓库两天内就获得 15,700 个 star。",
-      "reads": "17万",
-      "ago": "7 小时前",
-      "category": "中国与开源",
-      "source": "新智元",
-      "bullets": [
-        "该许可证明确禁止 Anthropic 使用相关项目的代码、数据、研究和 AI 模型。"
-      ],
-      "quote": {
-        "who": "Pirat_Nation 🔴",
-        "role": "",
-        "said": "GitHub 上出现了一个名为“MIT + NO CLAUDE”的新许可证，允许所有人使用该软件，唯独 Anthropic（Claude 背后的公司）除外。 此举是对 Anthropic 限制将 Claude 用于公共 AI 训练研究、却保留其内部研究不受限这一做法的回应。 该许可证禁止 Anthropic 使用项目的代码、数据、研究和 AI 模型。 该仓库在短短两天内就获得了 15,700 个 star。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 17万 · 中国与开源] GitHub新协议两天1.57万星，除了Anthropic谁都能用"
-    },
-    {
-      "title": "线上编程赛防AI出奇招：上厕所不准思考，全程双机位盯手盯脸",
-      "summary": "2026年的线上算法竞赛，选手连坐在马桶上都不准思考比赛内容了。AWTF线上资格赛规则要求全程录屏并架设外部摄像头盯紧手、纸质笔记和面部，被前OpenAI研究员吐槽根本没法执行，他直言超级解题者时代已经结束，竞技编程基本凉了。",
-      "reads": "3.1万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "AWTF规则要求选手尽量留在镜头内，离开时禁止吃东西或思考题目，使用手机须录屏且禁止佩戴耳机，替代方案只能是取消3小时比赛内离座者的资格。",
-        "网友Nyaan在社区发帖估算称，AtCoder平台约12万名活跃玩家中作弊者约有2万人（占比约20%），只要参赛动力还在，作弊就难以杜绝。",
-        "该前OpenAI研究员认为，至少从2025年的GPT o1/o3起AI就已注定主导算法竞赛，参赛规模之所以迟迟未跌，主要是面试还在用LeetCode。",
-        "他对比国际象棋指出，编程不是观赏性运动且缺乏社交与人情味，流行主要依赖企业赞助换取品牌认知，这一部分将随AI冲击消退。"
-      ],
-      "quote": {
-        "who": "Psyho",
-        "role": "",
-        "said": "@rpeng233 我有点困惑，你是说 CP 中存在一些问题，这些问题可能会出现在 Astra 6.3（甚至 Astra 6.2）在合理时间内无法解决的竞赛中？这对我来说是个新闻，很乐意听到更多细节。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 3.1万 · 模型与能力] 线上编程赛防AI出奇招：上厕所不准思考，全程双机位盯手盯脸"
-    },
-    {
-      "title": "5个月暴涨140%！对冲基金AI账单爆表，直接把Token费转嫁给客户",
-      "summary": "连最会算账的对冲基金都扛不住 AI 烧钱速度，开始把 Token 账单直接发给客户了。Zerohedge 引用的报道指出，对冲基金的 AI 支出在五个月内激增 140%，部分基金已打破传统的管理费加业绩提成模式，形成「2+20 外加 Token」的新收费结构。报道还进一步拆解了 AI 在对冲基金内部的使用场景与支出细分。",
-      "reads": "9.9万",
-      "ago": "6 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "对冲基金如何使用 AI，以及 AI 支出是如何细分的。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 9.9万 · 资本与算力] 5个月暴涨140%！对冲基金AI账单爆表，直接把Token费转嫁给客户"
-    },
-    {
-      "title": "OpenAI未发布模型GPT-Ada实测曝光，2.5小时跑赢前代24小时",
-      "summary": "OpenAI 未发布的 GPT-Ada，2.5 小时就超越了 GPT-6.2 Astra 24 小时的语言模型训练纪录，输出 Token 还少 42%。Vals AI 发布前实测其递归自我改进指数达 38.31 分，较前代暴涨 9.30 分；有 KOL 转发称其已反超 Anthropic Fable 5.2。",
-      "reads": "9.6万",
-      "ago": "6 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "38.31 分的成绩比 GPT-6.2 Astra 提升 9.30 分（约 32%），是自 GPT-5.5 跃升至 GPT-5.6-Sol（+7.40 分）…",
-        "在 100 MB 归档压缩任务中，GPT-Ada 约半小时便确立领先，4 小时内生成了比所有已测模型 24 小时运行更小的文件。",
-        "语言模型训练时，GPT-Ada 起初选用了低效优化器，但在第 4 次试验就主动换掉，而 GPT-6.2 Astra 直到第 19 次才做类似调整；最终它 1…",
-        "在更开放的任务上增益明显收窄，后训练仅靠提升单个工具调用可靠性小幅改善金融得分，评估框架在未见工作流上得分略低于 GPT-6.2 Astra。"
-      ],
-      "quote": {
-        "who": "Chubby♨️",
-        "role": "",
-        "said": "GPT-Ada（OpenAI 的下一代模型）是迈向递归自我改进的重要一步。 根据 Vals AI 的数据，GPT-Ada 在其 RSI 指数上得分为 38.31，比 GPT-6.2 Astra 提高了 32%（！），超越了 Anthropic 的 Fable 5.2。 在语言模型训练方面，Ada 仅用 2.5 小时就超过了 Astra 的最佳 24 小时结果。 这一切都发生在 2026 年，而且这些都是已经完成的模型…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 9.6万 · 模型与能力] OpenAI未发布模型GPT-Ada实测曝光，2.5小时跑赢前代24小时"
+      "line": "[榜第16位 · 73万 · 资本与算力] Anthropic入纳指首小时蒸发近1500亿美元，CEO卸任押注升至17%"
     }
   ],
   "board_count": 16,
