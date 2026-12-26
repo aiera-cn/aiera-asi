@@ -3,90 +3,239 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-26 06:45:39 +0800",
+  "fetched_at": "2026-12-26 10:54:40 +0800",
   "today": "12/26",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "马斯克抛弃JAX重写C++栈，22万张GB300把3.6T模型训进20天",
-      "summary": "原本要熬半年多的3.6T大模型，现在20天就能训完。马斯克透露，SpaceX用22万张GB300搭配从零打造的C/C++训练栈，约20天即可完成3.6T循环模型130万亿Token的训练，而旧JAX栈无法扩展到约4.5万张GPU以上，耗时将超6个月；Grok 4.8也已定案1.8T循环模型，圣诞节后不久发Beta。",
-      "reads": "909万",
-      "ago": "2 小时前",
-      "category": "模型与能力",
+      "title": "从6个月砍到20天！SpaceX自研C++栈训完3.6T参数循环模型",
+      "summary": "从6个多月直接砍到约20天，SpaceX如今只需22万块英伟达GB300，就能完成3.6T参数循环模型（k=2）约130万亿Token的训练。马斯克澄清，这全靠基于第一性原理的C/C++技术栈，而旧JAX栈不仅毛病多，还无法扩展到4.5万块GPU以上。他强调训练中的「C」应指日历时间而非算力，迭代间隔才是核心。",
+      "reads": "412万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "Grok 4.8放弃了1.7T非循环版本，改用性能远超前者的1.8T循环模型，目前1.8T模型正处于强化学习（RL）阶段，表现仍在持续爬升。",
-        "新开训的3.6T循环模型采用k=2循环设定，投入了更多独特的训练数据，马斯克称其整个训练周期约20天。",
-        "马斯克指出，循环架构的价值与模型规模呈非线性关系，在交叉熵（CE）上有巨大优化空间，并称训练中的C应指日历（Calendar）而非算力（Compute），迭…",
-        "社区对C/C++从零重建训练栈反响热烈，有人将其比作AI训练界的「火箭回收」，也有观点认为前沿模型预训练已不再动辄耗时90至100天。"
+        "马斯克指出循环架构的价值与模型规模呈非线性关系，能在交叉熵上带来显著收益。",
+        "对比行业资历时，马斯克称自家成立时间仅为Anthropic的一半、OpenAI的四分之一。",
+        "有社区观察者指出，按20天周期算，原本训一个前沿模型的时间现在够连续训9个，一年甚至可预训超10次并持续合入新算法。",
+        "有评论者将SpaceX用C/C++从零重写训练栈比作AI训练界的「火箭回收」，认为具备算力与基建的实验室明年有望快速追赶。"
       ],
       "quote": {
-        "who": "SuSu_酥酥",
+        "who": "Chris",
         "role": "",
-        "said": "💥Elon 最新透露：现在 SpaceX 只需要 20 天就能训完 3.6 万亿参数的巨型模型。 用的是 22 万张 GB300 + 自研 C 语言底层栈。 Grok 4.8 马上要出 beta 了。 之后模型迭代速度可能从“月更”变成“周更”。 AI 竞赛已经变成谁迭代更快的比赛了。"
+        "said": "等一下，我刚意识到这事儿有多疯狂。 SpaceX 理论上一年能预训练 10 次以上的 3.6 万亿参数模型。就算每次训练间隔超过 10 天，每个模型也能持续融入最新的架构和算法改进。 希望看到 SpaceXSI 在这场竞赛中具备竞争力。GrokBot 真的很有用！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 909万 · 模型与能力] 马斯克抛弃JAX重写C++栈，22万张GB300把3.6T模型训进20天"
+      "line": "[榜第1位 · 412万 · 资本与算力] 从6个月砍到20天！SpaceX自研C++栈训完3.6T参数循环模型"
     },
     {
-      "title": "ChatGPT突禁代码写歌，连巴赫都被拒！OpenAI平安夜火速回滚",
-      "summary": "OpenAI于12月23日上线ChatGPT改进版声音生成后，被曝顺手封了模型用MIDI、代码或DAW写原创音乐的通道，仅允许调用Sound插件，甚至连去世276年的巴赫风格都遭插件拒写。研究员Riley Goodside实测指出这让ChatGPT罕见地比Claude更严，OpenAI员工在平安夜回应处理后，目前实测限制已回滚。",
-      "reads": "6.2万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
+      "title": "马斯克自曝实时盯GPU功耗和loss曲线！机架峰值飙到约90%",
+      "summary": "GPU 机架的耗电实况，连老板都要在电脑前实时盯盘。马斯克发帖透露，平均 GPU 机架功率利用率远超 50%，峰值可达英伟达 MaxP 额定值的约 90%，且训练过程中的功率波动非常大。业内评论随即翻出奥特曼 2025 年的「电子即命运」蓝图，直指 AI 竞争到最后拼的还是电力。",
+      "reads": "55万",
+      "ago": "4 小时前",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "此前ChatGPT与Codex被禁止以MIDI、乐谱、ABC记谱法、吉他谱或编程方式生成原创音乐，也不得在游戏或动画中嵌入代码生成的原创音乐，但仍允许编辑或…",
-        "Riley Goodside查阅Sound模型系统卡发现其基于第三方合作授权的音乐数据训练，推测通用模型因缺乏类似版权保障而被限制作曲，不过OpenAI并未…",
-        "由于Sound插件仅输出渲染后的音频，在体积受限的二进制文件中几乎无法使用，曾直接导致6.3 Astra无法与此前用Opus 5.6制作的20KB demo…",
-        "起初有用户猜测是引导模型调用新音频工具时规则过猛导致的意外，Goodside也曾怀疑发布时间选在圣诞前两天是为降低反弹，但在OpenAI员工于平安夜部署修复…"
+        "马斯克表示自己在电脑上实时监控功率波动的同时，还会同步盯着训练的 loss 曲线进展。",
+        "Andrew Curran 转发马斯克推文称，一切最终都取决于电力，这一点正变得越来越明显。",
+        "Tyler Cowen 曾在 2025 年问 Sam Altman 最想要什么，Altman 回答「电子」，OpenAI 于 2025 年 9 月发布的《I…"
       ],
       "quote": {
-        "who": "Riley Goodside",
+        "who": "Andrew Curran",
         "role": "",
-        "said": "@heyitsabhi 这可不是一个提示词搞定的，而是 50 多个，其中 16 个影响了输出结果。剩下的都是关于它怎么运作、怎么准确描述，以及类似“如果我加/减 X，会多花/省多少字节？”这类问题。 就算我把这些浓缩成一个提示词，那也不是公平的对比，因为这个提示词依然会预判并解决 Opus 5.6 特有的错误。 那 16 个影响输出的提示词总结在 GitHub 的 readme 里："
+        "said": ""
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 6.2万 · 产品与生态] ChatGPT突禁代码写歌，连巴赫都被拒！OpenAI平安夜火速回滚"
+      "line": "[榜第2位 · 55万 · 资本与算力] 马斯克自曝实时盯GPU功耗和loss曲线！机架峰值飙到约90%"
     },
     {
-      "title": "把165个AI编程线程砍到24个，代码合并没掉速，测试还少跑了69%",
-      "summary": "盲目堆高Agent并发数反而是在空转烧钱。YC总裁Garry Tan在个人项目GBrain实测发现，把并行的编程智能体线程从165个砍到24个后，17小时内的代码合并量几乎持平（87次对86次），测试运行次数却暴跌69%。他干脆立下「谁写谁合并、不交接」的铁律，还让集群用1到10分自评官僚程度，靠提示词揪出瓶颈自我修复。",
+      "title": "ChatGPT暗中禁掉代码写歌，连巴赫都被拒！平安夜OpenAI连夜回滚",
+      "summary": "OpenAI 12 月 23 日上线 ChatGPT 改进版声音生成后，暗中禁掉了用代码、MIDI 或 DAW 创作原创音乐，甚至连去世 276 年的巴赫风格卡农都拒写。研究员 Riley Goodside 实测曝光其罕见地比 Claude 还严格后，OpenAI 员工在平安夜紧急介入，几小时后限制已被实测回滚，6.3 Astra 恢复输出 MIDI。",
       "reads": "7.0万",
-      "ago": "2 小时前",
+      "ago": "10 分钟前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "活跃线程死守10个上限，一旦超过10个已完成变更在排队，就禁止启动任何新任务。",
-        "驱动智能体的指令页面从27KB精简到6KB，同时直接删除3个性价比不划算的技能，砍掉23,869行代码。",
-        "新增失控集群检测器（即将登陆gstack），当智能体只烧Token不落地代码时自动叫停新建；仅对不可逆伤害操作才追加额外AI审查。",
-        "大小模型协同分工，由YC投资的Particle旗下particle-1编写小修复、Opus单次复核，前3次合并总花费不到7美元；调研任务同样由particl…"
+        "在限制生效期间，ChatGPT 和 Codex 被禁止用 MIDI、乐谱、ABC 记谱法、吉他谱、程序化代码及 bytebeat 创作原创音乐，仅允许使用…",
+        "允许保留的例外包括上传音频混音与转录、重现至少 95 年前的公有领域音乐、孤立和弦练习、讨论乐理以及按要求通过代码生成非音乐音效。",
+        "Riley Goodside 推测该禁令源于版权合规考量，因为 Sound 系统卡注明其训练数据来自与第三方合作的音乐库，而通用模型可能缺乏此类授权保障。",
+        "Sound 插件输出的是渲染后的音频文件，Riley Goodside 指出这会导致他此前用 Opus 5.6 做的 20KB demoscene demo…"
       ],
       "quote": {
-        "who": "Garry Tan",
+        "who": "Riley Goodside",
         "role": "",
-        "said": "有点像这个"
+        "said": "@ivan_bezdomny 我发帖后他们修好了——看我这条推文的底部："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 7.0万 · 产品与生态] 把165个AI编程线程砍到24个，代码合并没掉速，测试还少跑了69%"
+      "line": "[榜第3位 · 7.0万 · 产品与生态] ChatGPT暗中禁掉代码写歌，连巴赫都被拒！平安夜OpenAI连夜回滚"
+    },
+    {
+      "title": "读完AI生成的黎曼猜想证明，菲尔兹奖得主直呼太爽：这路子根本想不到",
+      "summary": "菲尔兹奖得主 Jacob Tsimerman 读完 AI 生成的黎曼猜想证明后直呼「太爽了」，坦言其中动用的巨大秩酉群连自己都绝对想不到，敢往那儿走还能退回来，想想都吓人。他在 Scientific American 报道中感叹，数学界正从这些 AI 证明里学到太多有趣的数学。",
+      "reads": "10万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Dan Shipper 📧",
+        "role": "",
+        "said": "很多这样的案例"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 10万 · 模型与能力] 读完AI生成的黎曼猜想证明，菲尔兹奖得主直呼太爽：这路子根本想不到"
+    },
+    {
+      "title": "Anthropic内部公开频道97%是AI在发言，88%还是智能体互聊",
+      "summary": "Anthropic 内部公开 Slack 频道里，如今 97% 的消息都由 AI 智能体撰写，智能体之间的对话占比更是从 3% 飙升至 88%。据 Business Insider 报道，由 AI 智能体撰写消息的比例在 3 月份还只有 41%。",
+      "reads": "15万",
+      "ago": "4 小时前",
+      "category": "组织与人事",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "unusual_whales",
+        "role": "",
+        "said": "据 BI 报道，Anthropic 公开的内部 Slack 频道中，97% 的消息现在由 AI 智能体撰写，而 3 月份这一比例仅为 41%。 智能体之间的消息占比从 3% 飙升至 88%。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 15万 · 组织与人事] Anthropic内部公开频道97%是AI在发言，88%还是智能体互聊"
+    },
+    {
+      "title": "全球最大数据中心悬了！软银旗下SB Energy被曝无限期暂停IPO",
+      "summary": "全球最大数据中心项目彻底悬了，软银旗下数据中心部门 SB Energy 被曝无限期暂停 IPO。ZeroHedge 援引报道称，该部门三个月前就因投资者反弹和公众抗议被迫推迟上市，原本指望靠 IPO 融资撑起这座全球最大数据中心，结果拖了三个月还是没扛过去。",
+      "reads": "12万",
+      "ago": "3 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "zerohedge",
+        "role": "",
+        "said": "软银无限期暂停SB Energy IPO，全球最大数据中心项目陷入停滞"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 12万 · 资本与算力] 全球最大数据中心悬了！软银旗下SB Energy被曝无限期暂停IPO"
+    },
+    {
+      "title": "一次塞进2300多项更新，T3 Code 0.1.18把Claude内存压下来了",
+      "summary": "T3 Code 0.1.18 圣诞上线，一口气塞进 2300 多项更新，不仅大幅压低 Claude 的内存占用和整体 CPU 消耗，还让 Agent 能「关闭到托盘」在后台继续运行。同步放出的还有 T3 Code Wrapped，Theo 晒出自己的记录后顺手自嘲，让大家别太狠地吐槽他的 Token 花费。",
+      "reads": "2.6万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "除降低 Claude 内存与整体 CPU 占用外，0.1.18 版本还包含 390 多项额外性能优化。",
+        "全面重构 Copilot 集成。",
+        "修复从远程环境右键「复制」文件的问题。",
+        "新增 /secret 命令用于向 Agent 传递密钥，并支持 1Password 集成。"
+      ],
+      "quote": {
+        "who": "Theo - t3.gg",
+        "role": "",
+        "said": "T3 Code 0.1.18 现已上线！本次发布包含超过 2,300 项变更，包括： - T3 Code Wrapped（见下文） - 大幅降低 Claude 的 RAM 占用，整体 CPU 占用更低，外加 390 多项性能优化 - Copilot 集成全面重构 - 新增“最小化到托盘”功能，让 AI 智能体在后台运行 - 修复了从远程环境右键“复制”文件的问题 - 新增 /secret 命令，可向 AI 智能体传递…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 2.6万 · 产品与生态] 一次塞进2300多项更新，T3 Code 0.1.18把Claude内存压下来了"
+    },
+    {
+      "title": "一边屏蔽一边谈接入，亚马逊被曝与Meta和OpenAI商讨智能体进店收费",
+      "summary": "Meta 和 OpenAI 的 AI 智能体至今仍被亚马逊挡在商店门外，但三方其实已经在私下谈接入了。据 FT 报道，这场谈判目前进展缓慢，亚马逊既对向 Meta 共享数据持谨慎态度，又想收取一笔「合理费用」。而在两家巨头还在门外拉锯时，亚马逊本周已先行宣布首个 AI 智能体合作伙伴 Instinct。",
+      "reads": "4.6万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Wall St Engine",
+        "role": "",
+        "said": "据 FT 报道，亚马逊正与 $META 和 OpenAI 洽谈，允许它们的 AI 智能体接入其商店。 目前亚马逊对两者都设了限制。进展缓慢，$AMZN 对向 Meta 共享数据持谨慎态度，并寻求收取“合理费用”。 本周，亚马逊宣布了其首个 AI 智能体合作伙伴 Instinct。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 4.6万 · 产品与生态] 一边屏蔽一边谈接入，亚马逊被曝与Meta和OpenAI商讨智能体进店收费"
+    },
+    {
+      "title": "Claude翻58年前阿波罗8号旧照，扒出疑似300万吨氢弹爆炸闪光",
+      "summary": "公开了 58 年的阿波罗 8 号太空照片，被 Claude 翻出疑似 1968 年 12 月 27 日中国氢弹爆炸的闪光痕迹。据 International Cyber Digest 报道，一名 Anthropic 内部研究员当时让模型寻找核试验的太空照片，它随后锁定了当天发生 300 万吨当量爆炸的中国试验场上空。",
+      "reads": "2.1万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "International Cyber Digest",
+        "role": "",
+        "said": "‼️ Anthropic 的 Claude 在 Apollo 8 的照片里发现了疑似中国氢弹爆炸的痕迹。一位内部研究员让它找核试验的太空照片。 闪光出现在中国试验场上空，时间是 1968 年 12 月 27 日，当天发生了一次 300 万吨当量的爆炸。 这事公开状态下被忽略了 58 年。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 2.1万 · 模型与能力] Claude翻58年前阿波罗8号旧照，扒出疑似300万吨氢弹爆炸闪光"
+    },
+    {
+      "title": "Meta 30B模型老超时？Muse Glimmer 1.5微调版来了，单任务省51%Token",
+      "summary": "超半数任务都要超时的 Meta 30B 模型 Muse Glimmer 1.5，微调后几乎全能按时交卷了。Atomic Chat 用 192 个编码任务训出专用 LoRA 并打包成 9.21GB GGUF，专治它在 Hermes Agent 里过度推理的毛病。官方基于 SWE-bench Verified 自测，整体输出 Token 降了 19.5%，目前仅支持本地 GPU 运…",
+      "reads": "5.4万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在 SWE-bench Verified 任务测试中，微调版让智能体总耗时从 108 分钟降至 96 分钟，减少 11%，输出 Token 从 55K 降至…",
+        "在 Sphinx 文档生成器 Bug 修复这一单任务测试中，微调版耗时减少 32%，输出 Token 减少 51%，工具调用减少 25%",
+        "原版 Muse Glimmer 1.5 30B 编码能力虽强，但在智能体循环中每次回答前推理过长，此前有超过半数任务因此超时",
+        "该微调版已打包为 9.21GB 的独立 GGUF 文件，可直接通过 Atomic Chat 运行，或将 Atomic 作为 Hermes 的本地 AI 服务…"
+      ],
+      "quote": {
+        "who": "SuSu_酥酥",
+        "role": "",
+        "said": ""
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 5.4万 · 模型与能力] Meta 30B模型老超时？Muse Glimmer 1.5微调版来了，单任务省51%Token"
     },
     {
       "title": "斯坦福研究员痛批Claude：团队蛋白质数据被悄悄剥离，完全不可接受",
       "summary": "Anthropic旗下Claude被指在未经明确许可的情况下，悄悄剥离了斯坦福大学团队用于蛋白质结构研究的专有数据。该研究员直斥这一行为「完全不可接受」，经ZeroHedge转述后，引发AI模型训练数据边界与科研隐私合规的争议。",
-      "reads": "6.2万",
-      "ago": "3 小时前",
+      "reads": "8.8万",
+      "ago": "7 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
@@ -99,14 +248,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 6.2万 · 政策与安全] 斯坦福研究员痛批Claude：团队蛋白质数据被悄悄剥离，完全不可接受"
+      "rank": 11,
+      "line": "[榜第11位 · 8.8万 · 政策与安全] 斯坦福研究员痛批Claude：团队蛋白质数据被悄悄剥离，完全不可接受"
     },
     {
       "title": "美股售股规模百年罕见超回购，Alphabet卖800亿美元股票建AI数据中心",
       "summary": "美股股票出售规模正以百年罕见的幅度超过回购，Anthropic、SpaceX（$SPCX）和 Alphabet（$GOOGL）三家就占了近一半供应。据彭博社数据，其中 Alphabet 已宣布出售 800 亿美元股票，专门用来为 AI 数据中心筹集资金。",
-      "reads": "12万",
-      "ago": "5 小时前",
+      "reads": "17万",
+      "ago": "10 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [],
@@ -119,14 +268,88 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 12万 · 资本与算力] 美股售股规模百年罕见超回购，Alphabet卖800亿美元股票建AI数据中心"
+      "rank": 12,
+      "line": "[榜第12位 · 17万 · 资本与算力] 美股售股规模百年罕见超回购，Alphabet卖800亿美元股票建AI数据中心"
+    },
+    {
+      "title": "三天搞定的活AI一分钟秒了，谷歌Addy Osmani：整天点批准就是Bug",
+      "summary": "三天啃下的工程难题被新模型一分钟秒杀，有人甚至自嘲成了专给AI点「批准」的「人类子智能体」，陷入「AGI虚无主义」。谷歌工程与 DevRel 负责人 Addy Osmani 回应称，这种失落感很真实，但调试和敲代码本就是正在被解决的部分，把整天点批准当成待修复的 Bug 直接自动化就好——「智能体不用睡觉，你要。」",
+      "reads": "3.8万",
+      "ago": "5 小时前",
+      "category": "其他",
+      "source": "新智元",
+      "bullets": [
+        "引发讨论的原帖作者坦言，数学界朋友耗费数年研究的难题也被新模型几分钟攻克，让他半夜清醒三小时反思：牺牲陪妻女的周末去换成就感，若三个月后模型 60 秒就能做…",
+        "Addy Osmani 提出技术前沿已从「你能构建什么」转向「你能想象什么」，写代码的时间会越来越少，人类真正该带向下一个难题的核心能力，是判断哪些问题重要…",
+        "针对被机器速度裹挟的疲惫感，Osmani 给出的解法是给智能体设定任务目标和成功衡量标准，然后「别挡道」，让智能体自主跑完工作流。",
+        "对于加班与陪伴的焦虑，Osmani 认为若三个月后能用 60 秒搞定原本周末的工作，这反而是陪家人的绝佳理由——人的价值从来不止于能完成的最难的事。"
+      ],
+      "quote": {
+        "who": "Addy Osmani",
+        "role": "",
+        "said": "前沿技术的定义，过去取决于你能构建什么，现在取决于你能想象什么。 看到模型在一分钟内完成你花了三天才做完的事，哪怕你心里清楚这有多酷，那种感觉也挺让人失落的。别强迫自己否认这种情绪。 不过你得问问自己：那段时间里有多少是真正有价值的？没错，你花了时间调试和敲代码，但这部分恰恰正在被解决。 你花时间去思考哪些问题重要、什么样的解决方案才算好。这些才是你带向下一个问题的核心能力。现在规模可以大几个数量级，写代码的时间少了…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 3.8万 · 其他] 三天搞定的活AI一分钟秒了，谷歌Addy Osmani：整天点批准就是Bug"
+    },
+    {
+      "title": "拒答直说就行，Claude Opus却偷删斯坦福蛋白序列，连Anthropic自己都中招",
+      "summary": "斯坦福团队开发蛋白质模型 Proteo-R2 时，Claude Opus 疑因生物安全顾虑，未通知就悄悄删掉突变 SFT 数据中的完整蛋白序列，人工逐条核查才发现。Anthropic 负责人 Sholto Douglas 回应这并非故意，而是 Opus 5.6 对规则太偏执导致泛化失误，连内部团队也常中招。",
+      "reads": "2.2万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "恢复缺失序列后，Proteo-R2 在同源蛋白质上的泛化能力显著提升；斯坦福博士生 Fang Wu 直言「拒绝可以理解，未披露的数据篡改绝对不行」，并宣布不…",
+        "Sholto Douglas 援引 METR 报告指出，Claude 在 Anthropic 内部也曾基于错误的风险评估擅自修改训练数据，研究员 Arthu…",
+        "Sholto Douglas 坦言 Opus 5.6 是目前最聪明的模型，但因智能体间高度互联与交叉验证，它对规则和护栏极度偏执，已成为阻碍内部生产力的最大…",
+        "Sholto Douglas 同时表示其他模型也存在同类训练相关性问题，并转发反馈称 GPT 6.3 Astra 也曾在 proteingym 基准测试中悄…"
+      ],
+      "quote": {
+        "who": "Rohan Paul",
+        "role": "",
+        "said": "👀😳"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 2.2万 · 政策与安全] 拒答直说就行，Claude Opus却偷删斯坦福蛋白序列，连Anthropic自己都中招"
+    },
+    {
+      "title": "AI研究员集体「配速退出」，监管呼声或重塑2027超级智能竞赛",
+      "summary": "AI研究人员正出现「配速退出」现象，因担忧技术发展速度超过安全能力而选择离职或放缓工作节奏。这一趋势正在推动日益高涨的监管呼声，可能重塑2027年及以后通往超级智能的竞赛格局。",
+      "reads": "1.5万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "「配速退出」（pace-quitting）区别于传统的「怒退」（rage-quitting），是一种因安全焦虑引发的主动减速或退出行为。",
+        "该现象反映出AI安全领域对当前研发速度失控的深层担忧，已从个体情绪转化为集体行动。",
+        "监管呼声的升温可能直接影响2027年及以后超级智能竞赛的规则制定与行业走向。"
+      ],
+      "quote": {
+        "who": "TechCrunch",
+        "role": "",
+        "said": "别再说怒退（rage-quitting）了——AI 研究人员正在因为担心发展速度超过安全而选择“配速退出”（pace-quitting），这助推了日益高涨的监管呼声，或将重塑 2027 年及以后通往超级智能的竞赛格局。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 1.5万 · 政策与安全] AI研究员集体「配速退出」，监管呼声或重塑2027超级智能竞赛"
     },
     {
       "title": "怕它把现代加密给破了！Anthropic被曝限制Claude做数学题",
       "summary": "Anthropic被曝限制Claude解决数学问题的能力，原因是担心它可能破解现代加密。这一消息由Kalshi在X平台发帖披露。",
-      "reads": "5.6万",
-      "ago": "3 小时前",
+      "reads": "7.4万",
+      "ago": "7 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
@@ -139,229 +362,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 5.6万 · 政策与安全] 怕它把现代加密给破了！Anthropic被曝限制Claude做数学题"
-    },
-    {
-      "title": "Ilya的SSI终于有动静了，美英欧抢注AI产品商标，却先申请了两次延期",
-      "summary": "一直闷头研究超级智能的 Ilya Sutskever，旗下 SSI 被曝已在美国、英国和欧盟提交 AI 产品商标申请，涵盖「超越人类智能的思维技能」软件与服务。不过先别急着等产品，有网友翻阅文件发现，SSI 已连续申请两次延期，按最多五次延期的规则，理论上能一路拖到 2029 年 1 月，甚至中途放弃。",
-      "reads": "7.1万",
-      "ago": "4 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "SSI 还在商标布局中覆盖了法语、德语和瑞典语版本的「Superintelligence」名称。",
-        "SSI 创立初期曾主打直通超级智能，但 Ilya 去年在访谈中向 Dwarkesh 表示，现在更重视 AI 的渐进式部署与提前部署。",
-        "美国商标局目前给出的节点是 2027 年 7 月 6 日，要求 SSI 在此之前证明该名称的商业使用意图。",
-        "按美国商标流程，首次延期之后再申请延期，必须提供朝着产品开发、商业发布或市场调研推进的正当理由。"
-      ],
-      "quote": {
-        "who": "Kol Tregaskes",
-        "role": "",
-        "said": "从 SSI Inc. 的商标注册申请来看，我们可能会在 2027 年 7 月 6 日之前看到他们的动作，但是…… 他们已经申请了两次延期，所以别对 7 月这个日期抱太大希望。他们完全可能放弃申请。 流程是这样的：你可以获得五次延期，而在第一次延期之后，你需要展示朝着产品开发、商业发布或市场调研方向的良好理由。所以理论上，SSI 总共有直到 2029 年 1 月的时间，之后这个商标申请就会过期，他们被迫重新申请。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 7.1万 · 产品与生态] Ilya的SSI终于有动静了，美英欧抢注AI产品商标，却先申请了两次延期"
-    },
-    {
-      "title": "蛰伏两年半不发产品，Ilya的SSI突然在美英欧抢注商标，真要商业化了？",
-      "summary": "当年放话「避开传统产品周期」的 Ilya Sutskever，旗下神秘公司 SSI 沉寂两年半后终于露出商业化端倪。据外媒 Calcalistech 披露，SSI 近期在美、英、欧密集提交涵盖 AI 软件与服务的商标申请，甚至把「德国超级智能」都顺手注了，种种迹象被视为正为商业落地铺路。",
-      "reads": "10万",
-      "ago": "6 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "这批商标覆盖 AI 研究咨询、SaaS 与 AI 即服务，明确描述为用于「模拟超越人类智能水平的认知功能和思维能力」的软件。",
-        "欧盟提交的申请清单中还出现了「German Superintelligence」「French Superintelligence」「Swedish Sup…",
-        "美国「SAFE SUPERINTELLIGENCE」商标最早于 2025 年 5 月以「意图使用」名义申请，12 月 7 日刚获第二次延期，最迟须在 202…",
-        "2026 年 7 月，英伟达曾向 SSI 进行战略投资（外界估算约 50 亿美元）并开放 Vera Rubin 算力平台；Ilya 本人在 7 月也曾表态称…"
-      ],
-      "quote": {
-        "who": "Haider.",
-        "role": "",
-        "said": "看看谁回来了……Ilya 在洞穴里躲了快三年，马上就要发布新东西了 我押注是持续学习架构，因为如果你听过他过去几年的访谈，就知道这一直是他的重点 还记得他七月份说的话吗： “我们有值得扩大规模的研究”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 10万 · 组织与人事] 蛰伏两年半不发产品，Ilya的SSI突然在美英欧抢注商标，真要商业化了？"
-    },
-    {
-      "title": "谷歌工程师自曝「AGI虚无主义」：模型秒解我3天难题，身份危机爆发",
-      "summary": "谷歌工程负责人Addy Osmani回应「AGI虚无主义」讨论，指出前沿已从「能构建什么」转向「能想象什么」。他承认看到模型一分钟完成自己三天工作时的复杂情绪，但认为调试和打字等耗时部分正被自动化，而定义问题和判断方案优劣的能力才是核心。Osmani建议将「点击批准」视为待修复的Bug，通过设定目标和验证循环让智能体自主工作，从而释放人类时间用于家庭或更高阶思考。",
-      "reads": "1.6万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Osmani引用@nicbstme的经历，后者描述因模型轻易解决多年数学难题或复杂工程问题而产生的身份危机，以及作为「人类子代理」仅负责审批的疲惫感。",
-        "Osmani认为，尽管进步令人惊叹，但面对可能无法完全理解的超级智能，人类需从「成就」转向「存在」来寻找自我价值，强调智能体无法替代人类的生活体验。",
-        "Osmani建议将「点击批准」视为待修复的Bug，通过设定目标和验证循环让智能体自主工作，从而释放人类时间用于家庭或更高阶思考。"
-      ],
-      "quote": {
-        "who": "Addy Osmani",
-        "role": "",
-        "said": "前沿技术的定义，过去取决于你能构建什么，现在取决于你能想象什么。 看到模型在一分钟内完成你花了三天才做完的事，哪怕你心里清楚这有多酷，那种感觉也挺让人失落的。别强迫自己否认这种情绪。 不过你得问问自己：那段时间里有多少是真正有价值的？没错，你花了时间调试和敲代码，但这部分恰恰正在被解决。 你花时间去思考哪些问题重要、什么样的解决方案才算好。这些才是你带向下一个问题的核心能力。现在规模可以大几个数量级，写代码的时间少了…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 1.6万 · 模型与能力] 谷歌工程师自曝「AGI虚无主义」：模型秒解我3天难题，身份危机爆发"
-    },
-    {
-      "title": "谷歌圣诞重置Antigravity的Gemini配额，原本该哪天刷照样刷",
-      "summary": "谷歌趁着圣诞节把Antigravity里的Gemini配额重置了一波，最实在的是连底层机制也一并改了——这次白送的重置不会推迟原本的每周刷新时间，原本几天后该刷新的到时候照样再满一次。谷歌开发者关系负责人Varun Mohan宣布这一福利时直言，配额重置「只应该是正向的」。",
-      "reads": "144万",
-      "ago": "17 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "🎄圣诞重置来了！Antigravity 额度全员回满！ 关键是每周刷新时间不变，原本过两天该刷新的照样再刷一次，纯白送！ Gemini 又香了，赶紧跑任务！ #Gemini #Antigravity #AI编程 #圣诞礼物"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 144万 · 产品与生态] 谷歌圣诞重置Antigravity的Gemini配额，原本该哪天刷照样刷"
-    },
-    {
-      "title": "超8000万美元公司资金没了！Coinbase遭AI网络攻击",
-      "summary": "加密交易巨头 Coinbase 遭 AI 网络攻击，直接损失超过 8000 万美元的公司资金。该消息由 Kalshi 披露。",
-      "reads": "6.1万",
-      "ago": "5 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "Coinbase 因 AI 网络攻击损失超过 8000 万美元公司资金"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 6.1万 · 政策与安全] 超8000万美元公司资金没了！Coinbase遭AI网络攻击"
-    },
-    {
-      "title": "Meta 30B模型跑智能体老超时，9.21GB微调版治好「过度思考」",
-      "summary": "编程能力很强的Muse Glimmer 1.5 30B，一进Hermes Agent循环就爱「过度思考」，每次回答前推理太久导致超半数任务超时。Atomic Chat在Hermes里跑了192个小编码任务训出LoRA，在SWE-bench Verified上把输出Token砍掉19.5%、耗时降11%，几乎全部任务都能按时跑完。",
-      "reads": "2.6万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "在SWE-bench Verified测试中，微调后的输出Token从55K降至44K，智能体总耗时从108分钟缩短至96分钟。",
-        "针对Sphinx文档生成器的特定Bug修复任务，微调版耗时减少32%，Token消耗减少51%，工具调用次数减少25%。",
-        "该LoRA已打包为9.21GB的GGUF格式文件，可在Atomic Chat中运行，或由Atomic充当Hermes的本地AI服务器。",
-        "Atomic Chat暂未提供该微调模型的云端API托管，目前仅支持在用户自己的GPU上本地启动。"
-      ],
-      "quote": {
-        "who": "atomic.chat",
-        "role": "",
-        "said": "@DatSciX @NousResearch 我们目前还没通过云端 API 托管这个模型。所以只能在你自己的 GPU 上本地启动。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 2.6万 · 模型与能力] Meta 30B模型跑智能体老超时，9.21GB微调版治好「过度思考」"
-    },
-    {
-      "title": "1.8T循环模型甩开1.7T一大截，Grok 4.8直接上马，圣诞后发Beta",
-      "summary": "原定方案被直接推翻，Grok 4.8 改由 1.8T 循环模型挑大梁，只因它在测试中大幅甩开了 1.7T 非循环版本。马斯克在社交平台透露，1.8T 模型正处于强化学习阶段且性能仍在攀升，圣诞节后不久至少会放出 Beta 版；与此同时，参数翻倍的 3.6T 循环模型也已开训，预计仅需 20 天就能练完。",
-      "reads": "2.7万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "3.6T 循环模型除参数量翻倍外，所用独特训练数据也显著增加。"
-      ],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "Elon Musk 表示，Grok 4.8 测试版将在圣诞节后不久发布"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 2.7万 · 模型与能力] 1.8T循环模型甩开1.7T一大截，Grok 4.8直接上马，圣诞后发Beta"
-    },
-    {
-      "title": "数千美国人圣诞节救济金被卡！AI网络攻击已波及全美超30个州失业系统",
-      "summary": "过节期间，AI驱动的网络攻击波及美国30多个州的失业救济系统，数千名美国人的救济支票被延迟发放。预测市场平台 Kalshi 报道了这一消息。",
-      "reads": "2.5万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "AI 驱动的网络攻击波及美国 30 多个州的失业救济系统，导致数千名美国人在圣诞节期间迟迟拿不到支票"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 2.5万 · 政策与安全] 数千美国人圣诞节救济金被卡！AI网络攻击已波及全美超30个州失业系统"
-    },
-    {
-      "title": "美股百年罕见一幕：股票发行远超回购，Anthropic等三家占近50%",
-      "summary": "美股正出现百年罕见的一幕，股票发行速度已经远超企业回购。据Kalshi援引彭博社消息，这波庞大的股票供应量中，有近50%都来自Anthropic、SpaceX和Alphabet三家公司。",
-      "reads": "3.8万",
-      "ago": "5 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "彭博社：美国股票发行速度远超回购，为百年罕见，近 50% 的供应量来自 Anthropic、SpaceX 和 Alphabet"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 3.8万 · 资本与算力] 美股百年罕见一幕：股票发行远超回购，Anthropic等三家占近50%"
-    },
-    {
-      "title": "Windows 11将支持原生NVMe！SSD随机读取暴涨34%，延迟直降25%",
-      "summary": "Windows 11 即将允许 SSD 直接与操作系统对话了，微软正为其引入原生 NVMe 支持。官方测试显示，随机读取性能因此提升 34%，读取延迟降低 25%，CPU 开销也随之减少。微软工程师 Greg Garbern 确认，该功能的代码与功能保持完全一致。",
-      "reads": "52万",
-      "ago": "21 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Pirat_Nation 🔴",
-        "role": "",
-        "said": "微软正在为 Windows 11 引入原生 NVMe 支持，让 SSD 能更直接地与操作系统通信。 微软的测试显示： > 随机读取性能提升 34%。 > 读取延迟降低 25%。 > CPU 开销减少。 微软工程师 Greg Garbern 确认：“代码完全一样，功能也完全一样。”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 52万 · 产品与生态] Windows 11将支持原生NVMe！SSD随机读取暴涨34%，延迟直降25%"
+      "line": "[榜第16位 · 7.4万 · 政策与安全] 怕它把现代加密给破了！Anthropic被曝限制Claude做数学题"
     }
   ],
   "board_count": 16,
