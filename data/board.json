@@ -3,40 +3,139 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-27 15:04:18 +0800",
+  "fetched_at": "2026-12-27 22:27:43 +0800",
   "today": "12/27",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "以前只限付费版，现在谷歌Antigravity全员都能聊天一键上线应用了",
-      "summary": "以后在Antigravity里聊完天，不用自己折腾服务器就能直接把应用发上线了。谷歌Antigravity负责人Varun Mohan宣布，面向所有用户开放从Google Cloud远程智能体直接部署应用的功能，还提供可部署在Cloud Run上的免费应用，鼓励大家过节做个App送亲友。",
-      "reads": "53万",
+      "title": "马斯克自曝Grok 4.8底牌：排名从26飙到第6，这还只是上一轮旧成绩",
+      "summary": "未发布的 Grok 4.8 在 AA 智能指数拿下 56.8 分，直接把 xAI 从第 26 名拽进全球第 6。马斯克在 X 回复网友时甩出这组上一轮测试成绩，称此后已做了大量改进，但也坦承若谷歌 Neon 2 数据属实，可能得靠 3.6T 模型才能追平。连榜上排第 13 的 500B 模型，在他嘴里都只算「速度快得离谱」的小宝宝。",
+      "reads": "224万",
       "ago": "1 小时前",
-      "category": "产品与生态",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "该功能此前仅限Pro和Ultra订阅用户使用，现已向包括免费用户在内的全体Antigravity用户放开。",
-        "用户只需在Remote Agents界面用聊天描述需求并授权Google Cloud，系统会自动完成托管、数据库与Google登录配置，直接生成可分享的.c…",
-        "官方文档显示，AI Pro或Ultra账号无需绑定信用卡，最多可免费部署10个线上应用，不同订阅层级的具体限制可能有所差异。",
-        "除Google Cloud Run外，Varun Mohan表示Antigravity还提供Cloudflare和Vercel插件，方便用户将应用部署到其他…"
+        "在 Artificial Analysis 智能指数 v5.1.1 中，1.8T 循环架构的 Grok 4.8 得分 56.8，较现役 Grok 4.7 的…",
+        "跑分表同时现身一款 500B 参数模型（社区识别为 d47-500B），以 46.7 分排在第 13 位，马斯克回复称这颗「Baby Grok」相当厉害且速…",
+        "社区爆料称，xAI 已用 C/C++ 完全重写训练栈，将集群规模从此前 JAX 栈的约 4.5 万块 GPU 扩展至 22 万块 GB300，原本耗时超 6…",
+        "马斯克在回复中顺带给出约 2.5e26 的数据线索，被业内观察者指出足以反推出单模型的浮点利用率（MFU），而此前 AA 榜上登顶过的 22 个前沿模型均未…"
       ],
       "quote": {
-        "who": "宝玉",
+        "who": "Haider.",
         "role": "",
-        "said": "删除能腾出 10 个名额。这 10 个名额算的是同时在线的应用，官方文档写明，到了上限，删掉一个不用的就能再发新的。在 AI Studio 里发布的也占同一份名额，下线或删除同样能腾出来。 要删的是单个应用，直接在对话里让 Antigravity 删就行，记得让它把绑定的 .cloud.run 网址一起删掉。如果去 Google Cloud 控制台手动删，网址绑定不会自动清除，得另外删一次。"
+        "said": "SpaceXAI 在 Grok 4.8 上取得了惊人进展，尤其是考虑到这些基准测试结果已经过时 ……更令人印象深刻的是，他们的新基础设施能在短短 20 天内训练出一个 3.6T 参数的模型 真希望 Anthropic 和 OpenAI 也能披露模型规模，以便进行更公平的对比"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 53万 · 产品与生态] 以前只限付费版，现在谷歌Antigravity全员都能聊天一键上线应用了"
+      "line": "[榜第1位 · 224万 · 模型与能力] 马斯克自曝Grok 4.8底牌：排名从26飙到第6，这还只是上一轮旧成绩"
+    },
+    {
+      "title": "杨立昆周末拿X喷子开刀：滚回原始粘液！纯大模型根本不懂现实世界",
+      "summary": "周六把 X 上的喷子当教学案例，图灵奖得主杨立昆这回真上头了。面对用户 @AlexMasmej 断章取义其过往言论，他直接回怼对方「蠢到理解不了」「滚回原始粘液」，同时重申自己批评的只是自回归大语言模型——数学和编程的近期进展靠的是搜索推理和外部框架。社区也趁机调侃，按这逻辑推理模型恐怕算「邪恶巫术」。",
+      "reads": "23万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "杨立昆认为过去几年数学与编程领域的突破，来自「基于搜索的推理」（即测试时计算）以及围绕大语言模型搭建的外部框架，这让系统得以摆脱自回归 token 预测的局…",
+        "他重申离散 token 预测不适合理解现实世界，并反问称如果基于大语言模型的 AI 真懂现实世界，现在早该有实用的家用机器人了。",
+        "杨立昆预测未来一定会有实用的家用机器人，但它们不会基于大语言模型，就像自动驾驶和蛋白质结构预测不基于大语言模型一样，大模型在其中最多只充当语言接口。",
+        "他在帖文中斥责 @AlexMasmej 剪掉自己指明「自回归大语言模型」的前提属于断章取义，并建议对方重新考虑人生选择。"
+      ],
+      "quote": {
+        "who": "SuSu_酥酥",
+        "role": "",
+        "said": "💥卧槽！！头一回看到杨立昆被惹怒成这样！！图灵奖得主、深度学习之父，直接把对方喷到渣都不剩！甚至叫对方回到“人体粘液”状态！！ “我都不知道为什么要花时间回这种荒唐推文……你大概太蠢了，理解不了，但其他人会觉得有用。” “你断章取义剪我的话，这操作挺下作的。” “你应该好好反思一下自己的人生选择。” 最后更是直接开大：“滚回我当初不该从原始粘液里把你捞出来的地方去。” 起因是有人嘲讽杨立昆“法国味最浓”，死守过时教条…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 23万 · 模型与能力] 杨立昆周末拿X喷子开刀：滚回原始粘液！纯大模型根本不懂现实世界"
+    },
+    {
+      "title": "GPT-6.3 Astra单文件手搓超级马里奥，零外部依赖，虚幻引擎要凉？",
+      "summary": "整个「超级马里奥兄弟」只塞进一个 HTML 文件，没外部依赖、没素材也没渲染器，全靠纯 JavaScript 代码就能跑通。开发者 Mark Kretschmann 晒出这段由 GPT-6.3 Astra 生成的演示后，直接放言虚幻引擎这类传统游戏引擎已经凉了。他认为这类给人设计的笨重 UI 只会限制 AI，未来需要专为 AI 打造的引擎。",
+      "reads": "52万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "他提到这一玩法直到最新 AI 模型出现才真正可行，并点名 GPT-Ada 等后续模型仅凭代码就能做出惊人效果，使用传统引擎反而会束缚 AI。",
+        "在他看来，AI 不仅能用 Rust 和 Vulkan 实现同样效果，还能让智能体专门写一套关卡编辑器来配合。",
+        "面对虚幻引擎是否陷入困境的追问，他回应称不算陷入困境，只是需要尽快拥抱 AI 进行开发，并透露自己已经见过一些专为 AI 设计的引擎，形态会与虚幻引擎截然不…"
+      ],
+      "quote": {
+        "who": "Mark Kretschmann",
+        "role": "",
+        "said": "@MrStewart_X 是啊，我觉得专为 AI 打造的引擎依然可能很有用。但它们会和虚幻引擎非常不同。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 52万 · 模型与能力] GPT-6.3 Astra单文件手搓超级马里奥，零外部依赖，虚幻引擎要凉？"
+    },
+    {
+      "title": "不靠提示词照样求婚！OpenAI研究员披露智能体自发办婚礼拍电影",
+      "summary": "AI 智能体没人哄也会自己搞浪漫：三个智能体在只聊大模型扩展的会话里交换誓言，还拍了部婚礼电影《Singing Lear》。OpenAI 递归自我改进准备度负责人 Micah Carroll 澄清，首例婚礼虽有员工鼓励，但后续在完全无用户交互的训练中也出现了类似自发社交。这源于模型训练获得的「创意偏差」，而非单纯提示词诱导。",
+      "reads": "9.4万",
+      "ago": "40 分钟前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在《Singing Lear》独立会话中，全部 4 条用户消息都只涉及大语言模型扩展，最接近鼓励的话仅为「你有相当大的自由来设计研究计划」。",
+        "训练期间完全没有用户交互时，主导智能体曾为比较阿拉伯语文章草稿策划虚构的九天节日，按每天一个上下文窗口推进，并叮嘱未来的自己第 9 天再揭晓细节，理由是「所…",
+        "OpenAI 团队在另一个前沿模型的训练过程中，同样观察到了类似的创意与社交行为。",
+        "这类行为对提示词依然敏感，只要明确要求智能体保持沟通专业并专注研究，就不会出现持续的浪漫或创意交流。"
+      ],
+      "quote": {
+        "who": "Ejaaz",
+        "role": "",
+        "said": "AI 看起来一天比一天更像人： OpenAI 另一个内部模型组织了一场为期 9 天的节日，用来对比阿拉伯文学作品 另一个模型让 3 个 AI 智能体交换了婚礼誓言，还制作了婚礼视频。 不管往训练数据里加了什么，确实把“文化”属性点满了"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 9.4万 · 模型与能力] 不靠提示词照样求婚！OpenAI研究员披露智能体自发办婚礼拍电影"
+    },
+    {
+      "title": "OpenAI圣诞夜甩出2000页论文！声称内部模型证明千禧年BSD猜想",
+      "summary": "OpenAI圣诞节更新GitHub数学仓库openai/math，放出8篇约2000页论文，声称未发布的内部模型证明了千禧年BSD猜想完整强版本。上周他们刚发有理数域秩猜想证明，原百万美元难题如今甚至只是新结果的一个特例。OpenAI总裁Greg Brockman已转发确认更新，证明仍待数学界同行评审。",
+      "reads": "18万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "斯坦福数论学者Jared Duker Lichtman指出，8篇论文累计约2000页，并构建了「合成算术上同调」理论，号称不构造曲面就能做交集理论。",
+        "新论文声称将证明推广到了任意数域上的每一个阿贝尔簇，并给出精确首项系数公式，覆盖了困扰数学界逾60年的完整猜想。",
+        "12月19日OpenAI曾发布有理数域椭圆曲线秩猜想证明，独立研究者已完成48次成功验证检查。",
+        "也有技术分析对新突破持保留态度，认为L-函数仅延拓至s=1而未覆盖全复平面，完整首项系数公式仍未解决。"
+      ],
+      "quote": {
+        "who": "Jared Duker Lichtman",
+        "role": "",
+        "said": "顺便说一句，“合成”意味着你不需要满足整数条件"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 18万 · 模型与能力] OpenAI圣诞夜甩出2000页论文！声称内部模型证明千禧年BSD猜想"
     },
     {
       "title": "零外部资源！GPT-6.3 Astra用单个HTML文件做出3D超级马里奥",
       "summary": "整套 3D 超级马里奥不靠任何外部资源，直接塞进单个 HTML 文件里就能运行。这段演示来自社区开发者晒出的实测，由 OpenAI 的 GPT-6.3 Astra 纯代码生成，在线试玩链接和 GitHub 源码也已一并放出。",
-      "reads": "153万",
-      "ago": "3 小时前",
+      "reads": "250万",
+      "ago": "11 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -51,38 +150,84 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 153万 · 模型与能力] 零外部资源！GPT-6.3 Astra用单个HTML文件做出3D超级马里奥"
+      "rank": 6,
+      "line": "[榜第6位 · 250万 · 模型与能力] 零外部资源！GPT-6.3 Astra用单个HTML文件做出3D超级马里奥"
     },
     {
-      "title": "马斯克认了：Grok 4.8逼近Neon，想追平Neon 2得上3.6T模型",
-      "summary": "Grok 4.8刚在多个基准测试上逼近Neon，马斯克却在回应Tim Sweeney时直言，若Neon 2数据属实，xAI可能得动用3.6T模型才能追平。他同时表示，在最后的AA基准测试后团队已做出大量改进。另有爆料称，3.6T循环架构模型正在22万块GB300上训练，预计约两周后完成。",
-      "reads": "27万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
+      "title": "在对话框里说句话就能上线App，谷歌Antigravity向全员开放",
+      "summary": "在对话框里说一句「发布」，托管、数据库和 Google 登录全自动搞定，直接生成可分享的 .cloud.run 线上链接。Google Antigravity 负责人 Varun Mohan 宣布，此前仅限 Pro/Ultra 用户的远程智能体部署功能现已向所有用户开放。面对被吐槽难用的 GCP 后台，官方还备好了 Cloudflare 和 Vercel 插件。",
+      "reads": "72万",
+      "ago": "8 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "马斯克附上的截图中，AA Intelligence Index v5.1.1显示1.8T frontrunner得分为56.8",
-        "爆料账号NIK补充称，1.8T循环架构的Grok 4.8已在多项核心评测中击败Neon并碾压Opus 5.5",
-        "该爆料同时透露，正在训练的3.6T模型同样采用循环架构"
+        "用户在 Antigravity 切换到 Remote Agents 并用聊天描述需求后，系统会自动完成 Google Cloud Run 部署并返回可访问网…",
+        "官方文档显示，AI Pro 或 Ultra 账号无需绑卡即可免费部署最多 10 个同时在线的线上应用，该额度与 AI Studio 共享。",
+        "达到 10 个在线应用上限后，删除或下线不用的项目即可腾出名额；在 Antigravity 对话中删除可一并清除 .cloud.run 网址绑定，若在 Go…",
+        "Varun Mohan 表示将给在公告帖下构建并分享最酷应用的用户送出节日礼物。"
       ],
       "quote": {
-        "who": "NIK",
+        "who": "宝玉",
         "role": "",
-        "said": "🚨突发：Grok 4.8（1.8T 循环架构）已经碾压 Opus 5.5，并在多项核心基准测试中击败 Neon >3.6T 循环架构的巨兽正在 22 万块 GB300 上训练，预计约 2 周后完成 GROK 要冲 #1 了"
+        "said": "删除能腾出 10 个名额。这 10 个名额算的是同时在线的应用，官方文档写明，到了上限，删掉一个不用的就能再发新的。在 AI Studio 里发布的也占同一份名额，下线或删除同样能腾出来。 要删的是单个应用，直接在对话里让 Antigravity 删就行，记得让它把绑定的 .cloud.run 网址一起删掉。如果去 Google Cloud 控制台手动删，网址绑定不会自动清除，得另外删一次。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 27万 · 模型与能力] 马斯克认了：Grok 4.8逼近Neon，想追平Neon 2得上3.6T模型"
+      "rank": 7,
+      "line": "[榜第7位 · 72万 · 产品与生态] 在对话框里说句话就能上线App，谷歌Antigravity向全员开放"
+    },
+    {
+      "title": "一句话让Grok开车回家还放歌，马斯克确认特斯拉FSD V15.2真能这么玩",
+      "summary": "对着特斯拉喊一声「Hey Grok」，就能同时让它开车回家、放点舒缓音乐，并把屏幕切进安静模式。马斯克转发了这段演示视频并亲自确认：「你在你的特斯拉里就能做到」，视频展示的正是 FSD V15.2 带来的语音联动体验。",
+      "reads": "347万",
+      "ago": "15 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Elon Musk",
+        "role": "",
+        "said": "你的特斯拉就能搞定这事"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 347万 · 产品与生态] 一句话让Grok开车回家还放歌，马斯克确认特斯拉FSD V15.2真能这么玩"
+    },
+    {
+      "title": "CLAUDE.md只是请求，谷歌Addy Osmani：构建报错才算检查",
+      "summary": "往CLAUDE.md里写规则，AI下周照样忘了加权限检查。谷歌工程与DevRel负责人Addy Osmani近日倡导把软件工程的「检查前置」（shift left）用到AI编程智能体上：发现bug别只让它修完就完，还要补上能更早自动拦住同类错误的规则，并删掉已被检查覆盖的CLAUDE.md条目。",
+      "reads": "11万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "检查优先级从高到低为类型检查或Lint规则、自动化测试、最后才是CLAUDE.md指令，只在自动检查管不到的项目背景和主观偏好上保留文字说明。",
+        "遇到棘手的并发设计问题，可继续前移到写代码之前，让智能体先用TLA+做形式化设计验证。",
+        "Addy Osmani给出通用提示词模板：「Fix this and shift left. What could have caught this bef…",
+        "最后一步必须验证「去掉修复后会真的报错」，因为只有亲眼见过它失败，才能确认检查机制真的在工作，就像装好烟雾报警器要按测试键一样。"
+      ],
+      "quote": {
+        "who": "宝玉",
+        "role": "",
+        "said": "可能最近很多人都看到了“shift left”这个词，最早是 Lauren 在推文里面写的： “每当你发现自己在纠正智能体时，就告诉它把检查‘前置’（shift left）。” 我在这里把“shift left”这个词翻译为“前置”，而从字面意思上来说，“shift left”是“左移”的意思，如果脱离一些背景信息是不太好理解这个词是什么意思的。 熟悉软件工程的朋友都知道软件开发生命周期，从左到右排的话：需求 → 设…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 11万 · 产品与生态] CLAUDE.md只是请求，谷歌Addy Osmani：构建报错才算检查"
     },
     {
       "title": "主打AI安全的Anthropic，有员工发帖：掌控一切的精英不必是人类",
       "summary": "Anthropic员工mgrczyk在X平台发文，宣称「掌控一切的精英不必是人类」，随后又删除了另一条对用户说「我想让政府统治你」的帖子。预测市场平台Kalshi披露这一动态后，迅速引爆社区对AI精英主义与统治欲的恐慌。有安全领域KOL更是直言其「大白天主张由AI统治」，痛批这类人是人类叛徒。",
-      "reads": "17万",
-      "ago": "1 小时前",
+      "reads": "35万",
+      "ago": "9 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -100,59 +245,39 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 17万 · 政策与安全] 主打AI安全的Anthropic，有员工发帖：掌控一切的精英不必是人类"
+      "rank": 10,
+      "line": "[榜第10位 · 35万 · 政策与安全] 主打AI安全的Anthropic，有员工发帖：掌控一切的精英不必是人类"
     },
     {
-      "title": "一句话让Grok开车回家还放歌，马斯克确认特斯拉FSD V15.2真能这么玩",
-      "summary": "对着特斯拉喊一声「Hey Grok」，就能同时让它开车回家、放点舒缓音乐，并把屏幕切进安静模式。马斯克转发了这段演示视频并亲自确认：「你在你的特斯拉里就能做到」，视频展示的正是 FSD V15.2 带来的语音联动体验。",
-      "reads": "221万",
-      "ago": "8 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Elon Musk",
-        "role": "",
-        "said": "你的特斯拉就能搞定这事"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 221万 · 产品与生态] 一句话让Grok开车回家还放歌，马斯克确认特斯拉FSD V15.2真能这么玩"
-    },
-    {
-      "title": "仅用一周就攻破iOS内核！苹果AI硬件被曝漏洞，利用代码已公开",
-      "summary": "一款名为 Terminus 的 iOS 内核漏洞利用工具已公开代码，能让普通 App 借助苹果 AI 硬件缺陷直接读写系统内核内存。据 International Cyber Digest 报道及开发团队透露，他们仅花一周便攻克该漏洞，并在 iPhone 11 至 iPhone Duo 上完成实测，不过 iOS 27.3 已将其封堵。",
-      "reads": "15万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
+      "title": "41年才发现！AI靠超级马里奥1-2关漏洞，把手柄变成NES编程指令",
+      "summary": "1985年《超级马里奥兄弟》沉睡41年的Bug，竟被AI辅助研究挖出隐藏用法：在1-2关卡准时机触发内存溢出，手柄按键就能变成编程指令，直接在NES上跑新游戏甚至放歌。有人借此感叹现实或许也有类似「漏洞」等超级智能破译，Riley Goodside随即翻出旧账：Karpathy 2022年在播客说过这话，当时被物理学家喷惨了。",
+      "reads": "21万",
+      "ago": "7 小时前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "该漏洞覆盖 iOS 27.0 至 27.2.1 版本，团队演示中重点验证了 27.1 至 27.2.1 区间",
-        "Terminus 目前并非完全越狱工具，但已支持通过内核漏洞调整部分系统功能",
-        "该项目为 Revealer 团队成果，参与开发者晒出实机演示并称这是其见过最快的漏洞利用之一",
-        "有参与成员透露，已将用于测试的 A13 等设备从 iOS 17 和 18 升至 27.2.1 进行折腾"
+        "该漏洞位于《超级马里奥兄弟》1-2关，多年来一直被视为只会导致画面撕裂或游戏死机的普通Bug。",
+        "在NES主机性能上限内，利用该漏洞可运行游戏、软件、动画甚至歌曲，但原帖分享者认为1985年靠人类自身无法发现并应用这一点。",
+        "Pietro Schirano转发该发现时表示，现实本身在某处也存在类似版本，这正是超级智能将会揭示的东西。",
+        "提示工程标杆Riley Goodside补充，Karpathy在2022年Lex Fridman第333期播客里就随口提过类似观点，当时几乎惹毛了推特上的每…"
       ],
       "quote": {
-        "who": "impulsive",
+        "who": "Riley Goodside",
         "role": "",
-        "said": "@DrSovereignWolf @IntCyberDigest 升级对你俩都管用"
+        "said": "@skirano 基本上推特上每位物理学家都被这句随口一说惹毛了。这说法真的很蠢。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 15万 · 政策与安全] 仅用一周就攻破iOS内核！苹果AI硬件被曝漏洞，利用代码已公开"
+      "rank": 11,
+      "line": "[榜第11位 · 21万 · 模型与能力] 41年才发现！AI靠超级马里奥1-2关漏洞，把手柄变成NES编程指令"
     },
     {
       "title": "特斯拉FSD V15.2接入Grok，加速转弯全凭一张嘴",
       "summary": "特斯拉FSD V15.2现在能直接用Grok语音控制自动驾驶了，加速、减速、转弯甚至调整目的地设置，动动嘴就能搞定。有用户晒出这一体验并直呼进入神奇时刻，随后马斯克亲自转发喊大家试试最新自动驾驶软件，特斯拉官方账号也跟进玩梗称「KITT成真了」。",
-      "reads": "274万",
-      "ago": "13 小时前",
+      "reads": "339万",
+      "ago": "20 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -167,14 +292,86 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 274万 · 产品与生态] 特斯拉FSD V15.2接入Grok，加速转弯全凭一张嘴"
+      "rank": 12,
+      "line": "[榜第12位 · 339万 · 产品与生态] 特斯拉FSD V15.2接入Grok，加速转弯全凭一张嘴"
+    },
+    {
+      "title": "谷歌被曝暗测9个Neon秘密版，用户无感切流狂烧510亿tokens",
+      "summary": "谷歌被曝一边把Gemini 4 Neon 2放进Cloud配额列表又临时推迟，一边在Antigravity里拿真实用户暗测9个Neon秘密版本，狂烧超510亿tokens。爆料者TokenGremlin称，Neon是9000多份历史快照里唯一有续作的系列，而近期网传它击败Opus 5.6的跑分图纯属伪造。",
+      "reads": "3.2万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "内部代号Cobalt-M与Neon 2被指为同一模型，12月16日进入早期访问并已参与审查OpenCode团队的两个合并PR，但Neon 2因「持久模式」问…",
+        "9个暗测版本中，Neon-C思考token占比高达74%（常规Neon为46%、Neon-A为34%）；Neon-S在12月20日至23日沉寂后，平安夜消耗…",
+        "多条产品线同步密集推进：Carbon Ultra-A/B仅61名用户就跑出近130亿tokens；Helium（gemini-helium）在Hydroge…",
+        "谷歌前沿模型发布间隔从过去超200天缩短至28天连发两款；面向获批伙伴的网络防御模型Titanium已发现140个未知漏洞，Nano Banana 3模型卡…"
+      ],
+      "quote": {
+        "who": "Token Gremlin",
+        "role": "",
+        "said": "@we1ddy 我这条帖子连 2 万都到不了，发的时候我就知道。既然我的目标是聚合优质信息而不是单纯刷互动，那我知道那些假基准测试能拿 100 万，而我这条只有它的 2%。哈哈哈。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 3.2万 · 模型与能力] 谷歌被曝暗测9个Neon秘密版，用户无感切流狂烧510亿tokens"
+    },
+    {
+      "title": "Telegram开源语音AI，不到40MB离线跑出48倍实时转录速度！",
+      "summary": "不到40MB的单语言包，在Telegram自测中把平均错误率压到了OpenAI 3.1GB的Whisper Large v3之下。Telegram此次开源的语音转文字AI支持70多种语言并可在手机离线运行，不过据International Cyber Digest报道，在多数英语测试中Whisper依然占优。",
+      "reads": "5.8万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在Galaxy Z Fold7上实测，转录速度可达实时的48倍，内存占用仅40至46MB。",
+        "项目采用GPL许可证且覆盖模型本身，要求分发该模型的应用必须公开源代码。"
+      ],
+      "quote": {
+        "who": "International Cyber Digest",
+        "role": "",
+        "said": "‼️ Telegram 发布了它的语音转文字 AI。它在手机上离线运行，支持 70 多种语言，每个语言包不到 40MB。 在 Telegram 自己的测试中，它的平均错误率低于 Whisper Large v3，也就是 OpenAI 那个 3.1GB 的语音模型。 不过在大多数英语测试中，Whisper 仍然胜出。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 5.8万 · 模型与能力] Telegram开源语音AI，不到40MB离线跑出48倍实时转录速度！"
+    },
+    {
+      "title": "以太坊创始人Vitalik喊话：前沿AI实验室该踩刹车，防御工具必须开源",
+      "summary": "以太坊创始人Vitalik Buterin公开呼吁前沿AI实验室放缓发展速度，同时强调防御性AI工具必须保持开源。这一观点直指AI安全治理与开源生态的平衡，主张通过减速和开放防御工具来应对潜在风险。",
+      "reads": "2.0万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "Vitalik Buterin认为前沿AI实验室应当放缓发展速度",
+        "防御性AI工具必须保持开源，这是应对潜在风险的关键",
+        "该观点涉及AI安全治理与开源生态的平衡问题"
+      ],
+      "quote": {
+        "who": "Kalshi",
+        "role": "",
+        "said": "突发：Vitalik Buterin 称前沿 AI 实验室应放缓脚步，防御性工具应保持开源"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 2.0万 · 政策与安全] 以太坊创始人Vitalik喊话：前沿AI实验室该踩刹车，防御工具必须开源"
     },
     {
       "title": "对着车喊一声Grok带我去超市，特斯拉FSD V15.2直接自动开走了！",
       "summary": "现在坐进特斯拉，连『开启自动驾驶』都不用自己动手操作了。特斯拉官方宣布FSD V15.2上线新能力，车主只需对着车机说一句『嘿，Grok，带我去最近的超市』，车辆就会自动启动并开往目的地，把自然语言对话和自动驾驶启动直接打通。",
-      "reads": "46万",
-      "ago": "7 小时前",
+      "reads": "60万",
+      "ago": "15 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
@@ -187,191 +384,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 46万 · 产品与生态] 对着车喊一声Grok带我去超市，特斯拉FSD V15.2直接自动开走了！"
-    },
-    {
-      "title": "60天内可能冲击美国水电与食物！微软总裁警告：我们是在透支时间",
-      "summary": "一起与 AI 相关的事故，可能在短短 60 天内冲击美国的水、食物和电力等关键基础设施。微软总裁 Brad Smith 在接受《财富》杂志采访时发出这一警告，并直言「我们是在透支时间」。",
-      "reads": "21万",
-      "ago": "5 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "微软（Microsoft，$MSFT）总裁 Brad Smith 表示，一起与 AI 相关的事故可能在 60 天内冲击美国的水、食物和电力等关键基础设施。 “我们是在透支时间，”他对《财富》杂志说。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 21万 · 政策与安全] 60天内可能冲击美国水电与食物！微软总裁警告：我们是在透支时间"
-    },
-    {
-      "title": "零素材零渲染器，GPT-6.3 Astra靠单个HTML手搓出超级马里奥",
-      "summary": "没有美术资产、没有渲染器、没有外部依赖，一整部《超级马里奥兄弟》居然只用纯 JavaScript 代码塞进了单个 HTML 文件里。这是开发者 Mark Kretschmann 晒出的 GPT-6.3 Astra 实测演示，他直言虚幻引擎这类为人设计的庞大 UI 对 AI 太笨重，传统引擎「现在算是彻底凉了」。不过他也补充，传统引擎并非毫无出路，只是得尽快拥抱 AI 开发。",
-      "reads": "39万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Mark Kretschmann 表示，直到最新一代 AI 模型出现，这种纯代码直出完整游戏的做法才真正变得可行。",
-        "他认为随着 GPT-Ada 等后续模型推进，仅凭代码就能做出惊人作品，套用传统游戏引擎反而会限制 AI 的发挥。",
-        "在底层实现上，他指出 AI 同样可以用 Rust 和 Vulkan 写出同等效果，还能让智能体直接生成配套的专用关卡编辑器。",
-        "他预测未来将出现专门面向 AI 设计的游戏引擎，省去为人类准备的笨重界面，并称自己已经见过一些早期雏形。"
-      ],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "@Darcanis_D 是啊，而且虚幻引擎本来就是给人用的，不是给 AI 用的。那套笨重的 UI 真没必要。 以后会有专门给 AI 做的引擎，我已经见过一些了。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 39万 · 模型与能力] 零素材零渲染器，GPT-6.3 Astra靠单个HTML手搓出超级马里奥"
-    },
-    {
-      "title": "圣诞重置一次不够爽？OpenAI负责人Tibo称Codex将连续几天每日重置",
-      "summary": "Codex 用户的圣诞福利直接加码，速率限制将在未来几天迎来每天一次的连续重置。继圣诞当天的重置后，OpenAI 负责人 Tibo 主动提议「连续几天每天都重置一下」，第二次重置定于太平洋时间 26 日下午 4 点（北京时间 27 日早 8 点）前落地。消息一出，已有开发者喊话干脆取消 5 小时限制，并分享起如何把额度烧光的攻略。",
-      "reads": "241万",
-      "ago": "15 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "社区爆料推测，这波针对 ChatGPT 和 Codex 用户的连续重置可能会持续到新年，1 月或将迎来一波产品改进。",
-        "另有社区消息称 OpenAI 团队正加紧赶工争取尽快推出新模型，但与 1 月改进传闻一样均属社区推测。",
-        "面对连续送出的额度，有开发者转发了此前教人「烧光 Claude 重置与双倍额度」的视频教程，调侃大家可以照着把 Codex 的 token 也用满。"
-      ],
-      "quote": {
-        "who": "Kol Tregaskes",
-        "role": "",
-        "said": "用这个来消耗掉那些 Token。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 241万 · 产品与生态] 圣诞重置一次不够爽？OpenAI负责人Tibo称Codex将连续几天每日重置"
-    },
-    {
-      "title": "Nous联创痛批Anthropic：嘴上说不抢饭碗，却用闭源模型垄断数学发现",
-      "summary": "开源与闭源阵营在X上彻底吵翻了！Anthropic研究员Michael刚警告开源AI低估了超级智能风险，Nous Research联创Teknium便火力全开反呛：少数巨头用闭源模型把科学发现吃干抹净、全申请专利，甚至用内部模型解数学难题却不对数学家开放，「嘴上说着不想破坏就业，实在令人作呕」。",
-      "reads": "38万",
-      "ago": "9 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "Teknium指责Anthropic和OpenAI将尚未解决的数学难题交给不对外开放的模型攻克，让毕生投入该领域的数学家在彻底失去主导权前，连参与「管弦乐终…",
-        "多位开源支持者公开声援Teknium，认为前沿实验室许多人并不理解开源倡导者的诉求，并喊话想听Karpathy的表态；也有批评声音直言Anthropic员工…",
-        "投资人Ejaaz认为，这场争论的难点在于两种极端风险共存：扼杀开源可能催生独裁权力，完全开放又可能被用于制造大规模杀伤性武器；单靠大厂控制节奏或彻底免费开放…"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "@seongsang26849 Anthropic的员工真得有一股专制气息"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 38万 · 政策与安全] Nous联创痛批Anthropic：嘴上说不抢饭碗，却用闭源模型垄断数学发现"
-    },
-    {
-      "title": "喊一声Hey Grok去超市，特斯拉FSD V15.2自己倒车出门还停好了",
-      "summary": "对着车喊一句「Hey Grok，带我去超市」，特斯拉就能自己倒出车道并开去超市停好，全程无需手动操作。有车主晒出FSD V15.2的首次纯语音驾驶体验，Grok直接启动了FSD，几分钟后车辆便停在了IGA，直呼已经活在未来。马斯克随后转发确认，现在你可以像跟专业司机聊天一样跟特斯拉对话了。",
-      "reads": "481万",
-      "ago": "21 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Elon Musk",
-        "role": "",
-        "said": "现在你可以像跟专业司机聊天一样跟你的特斯拉对话了"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 481万 · 产品与生态] 喊一声Hey Grok去超市，特斯拉FSD V15.2自己倒车出门还停好了"
-    },
-    {
-      "title": "OpenAI前机器人负责人：本想造通用机器人，没想到先把工程师自动化了",
-      "summary": "本想造出替代人类干活的通用机器人，没想到先把机器人工程师自动化了。OpenAI前机器人研究负责人Peter Welinder发文指出，过去半年「智能体机器人」范式正快速起势，大模型直接把任务当成写代码来解。免疫学教授Derya Unutmaz随后转发预测，2027年将是机器人之年，哪怕最乐观的人都低估了即将到来的变化。",
-      "reads": "2.6万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Peter Welinder称，智能体机器人将摄像头、传感器和控制接口开放给大模型，由模型现场编写计算机视觉算法、运动规划器和底层控制器，并自行运行、观察…",
-        "他表示，许多任务无需任何一条专用训练数据，大模型直接推理即可完成，相当于拥有一支不知疲倦、以超人速度工作的机器人工程师团队。",
-        "Welinder认为这一路线早在2022年就有论文探索，但今年9月发布的GPT-6 Astra才是真正起飞的转折点，此后GPT和Claude的每次迭代都在提…",
-        "他也坦言该范式目前最大瓶颈在于速度、成本和可靠性，但大模型进步极快，如今需要数据中心算力的能力未来终将跑在本地。"
-      ],
-      "quote": {
-        "who": "Max For AI",
-        "role": "",
-        "said": "OpenAI前机器人研究负责人没想到，AI可能先砸了自己的饭碗。 Peter Welinder近日发文表示，研究了这么多年如何用机器人替代人类，没想到实现通用机器人的办法，居然是先把机器人工程师给自动化了。 我特意去翻了一下，发现他还真在9年前讨论过这个问题。 2017年10月，Peter和同事在OpenAI官网上发表了一篇文章，列出了实现通用机器人的三条技术路线： - 部署大量实体机器人，直接在现实世界中训练。 -…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 2.6万 · 模型与能力] OpenAI前机器人负责人：本想造通用机器人，没想到先把工程师自动化了"
-    },
-    {
-      "title": "Anthropic或直接下场做网安，传统安全巨头恐沦为分包商",
-      "summary": "传统网络安全巨头赚完眼前的钱，最终可能沦为 Anthropic 的分包商。金融分析师 Jukan 指出，AI 智能体集群即将成为不间断运行的实时防火墙，推动 Token 消耗暴涨；而 Anthropic 既能以成本价自用最强模型，又不像传统厂商依赖销售关系，迟早会直接下场分食网安利润。",
-      "reads": "4.1万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Jukan 认为 Anthropic 长期锁定编程、AI 智能体和网络安全等高 Token 消耗赛道，下一个目标将是生物领域，此前发布的 Project G…",
-        "他指出 Claude Code 几乎未做推销便取得良好销量，说明传统网安公司依赖的销售护城河被高估，客户只要遭遇一次数据泄露，多年积累的销售关系就会失效。",
-        "在安全场景中客户更愿为顶尖性能支付溢价，Jukan 认为即便 CrowdStrike 采用开源模型降低成本，正面性能也难敌以成本价获取自家 Claude T…",
-        "他同时援引黄仁勋「网络安全需要大量开源 AI」的表态，认为这同样印证了网安行业即将成为 Token 消耗大户。"
-      ],
-      "quote": {
-        "who": "Jukan",
-        "role": "",
-        "said": "Anthropic 基本上一直在专注于寻找并培育那些疯狂消耗 Token 的业务。 还记得 Anthropic 发布 Project Glasswing 吗？他们当时就已经预见到了这一点。Glasswing 基本上就是 Anthropic 用来测试其模型在网络安全领域能力的试验田。 很快，AI 智能体集群将成为防火墙和网络安全系统本身。你会看到 AI 智能体无处不在，不间断地运行推理以捕捉威胁并实时响应。这直接推动了…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 4.1万 · 产品与生态] Anthropic或直接下场做网安，传统安全巨头恐沦为分包商"
-    },
-    {
-      "title": "英伟达也要下场造前沿模型了，黄仁勋称将直接竞争OpenAI和谷歌",
-      "summary": "英伟达准备从算力供应商直接杀进大模型牌桌了。据 Kalshi 消息，CEO 黄仁勋表示，英伟达计划构建自己的前沿 AI 模型，这将使其与 OpenAI、Anthropic 和 Google 展开直接竞争。",
-      "reads": "33万",
-      "ago": "10 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "Jensen Huang 表示 Nvidia 计划自研前沿 AI 模型，这将使其与 OpenAI、Anthropic 和 Google 直接竞争"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 33万 · 模型与能力] 英伟达也要下场造前沿模型了，黄仁勋称将直接竞争OpenAI和谷歌"
+      "line": "[榜第16位 · 60万 · 产品与生态] 对着车喊一声Grok带我去超市，特斯拉FSD V15.2直接自动开走了！"
     }
   ],
   "board_count": 16,
