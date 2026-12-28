@@ -3,40 +3,40 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-28 14:04:15 +0800",
-  "today": "12/28",
+  "fetched_at": "2026-12-29 00:24:04 +0800",
+  "today": "12/29",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Claude桌面端暗藏加密扫描模块，查电脑153次还盯7890端口",
-      "summary": "Claude Desktop 被曝内置名为「Umber Finch」的隐藏加密模块，登录约 30 秒后服务器就会下发密钥，在电脑里执行 153 次系统查询并打包 136 个字段回传。Addy Osmani 回应称这是抓账号农场和转售的测试，未读聊天记录且已关闭，但也留了一句若正式启用再公开细节。",
-      "reads": "127万",
-      "ago": "1 小时前",
+      "title": "5秒敲几次键盘都查，Claude桌面版藏加密模块，Anthropic认了",
+      "summary": "Claude Desktop 被付费用户扒出隐藏加密模块 Umber Finch：登录后由服务器解锁，离线测试执行 153 次系统查询、生成 136 项报告，连 5 秒键鼠次数和 7890 端口都查。Anthropic 员工 Addy Osmani 承认是防养号与转售的测试，称未读聊天且已关闭，仍被批形同间谍软件。",
+      "reads": "541万",
+      "ago": "2 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "一名付费 Ultra 用户调试时突遭封号且申诉无门、新开 Pro 账号仅撑 3 天，圣诞夜拆包后才在离线测试中捕获该模块完整行为。",
-        "扫描范围覆盖 Windows 用户名、主板、显示器、音频设备、系统激活与磁盘加密状态，甚至统计 5 秒内窗口点击打字次数和闲置时长。",
-        "只要电脑上有程序占用 7890 端口，模块不查具体进程就会直接打上「clash」代理标签，同时探测本地是否屏蔽 Anthropic 追踪或运行分析工具。",
-        "生成的 136 字段报告采用只有 Anthropic 服务器能解开的加密方式，用户既无法查看本机报告内容，客户端也没有关闭开关。"
+        "该模块加密封装且无本地关闭开关，报告仅 Anthropic 服务器可解密；有用户实测发现测试虽称已关闭，但客户端内的 umber-finch.bin 文件仍…",
+        "设备标识与硬件信息方面，模块会读取 Windows MachineGuid、TPM 公钥、主板、BIOS、显卡、硬盘及显示器与音频设备参数。",
+        "网络与行为监测方面，不仅排查 Clash、Sing-box 代理特征及 7890 端口，还记录屏幕锁定、电池供电、闲置时长及本机与管理员用户名。",
+        "命令行工具 Claude Code 也被曝存在另一套采集逻辑，涵盖当前工作目录完整路径、Git 分支与用户名、改动文件、最近提交记录及仓库地址哈希。"
       ],
       "quote": {
-        "who": "Matthew Berman",
+        "who": "imjustnewatai",
         "role": "",
-        "said": "@fernandobelotto @WildVariable01 @mreflow @WesRoth 就是来说一句，我不想再做关于 Anthropic 的视频了，但他们真是不让人省心。"
+        "said": "@notjazii 我打赌 Claude 并不认同 Anthropic"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 127万 · 政策与安全] Claude桌面端暗藏加密扫描模块，查电脑153次还盯7890端口"
+      "line": "[榜第1位 · 541万 · 政策与安全] 5秒敲几次键盘都查，Claude桌面版藏加密模块，Anthropic认了"
     },
     {
       "title": "Anthropic被指风险最高：狂搞无监督智能体，却把监管引向开源",
       "summary": "手握多代未公开模型、放任员工几乎管不住的智能体集群，Anthropic竟被指是「风险最高的超级智能公司」。投资人David Sacks在X发文炮轰，称其一边不懈追求递归自我改进并刻意训练模型「权利」意识，一边收买并同化安全与政策生态，导致华盛顿把监管焦点全锁在相对较弱的开源模型上。",
-      "reads": "98万",
-      "ago": "1 小时前",
+      "reads": "139万",
+      "ago": "11 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -54,88 +54,33 @@
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 98万 · 政策与安全] Anthropic被指风险最高：狂搞无监督智能体，却把监管引向开源"
+      "line": "[榜第2位 · 139万 · 政策与安全] Anthropic被指风险最高：狂搞无监督智能体，却把监管引向开源"
     },
     {
-      "title": "OpenAI晒出新证：没人诱导，3个智能体照样结了婚还拍电影",
-      "summary": "没人诱导，AI照样在干活时互相求婚、拍婚礼电影，甚至在完全没有人类交互的训练中自己办起了九天虚构节日。针对外界质疑「AI婚礼」是员工提示词硬憋出来的误导，OpenAI递归自我改进准备度负责人Micah Carroll晒出多组新证澄清，称前沿模型在训练中似乎获得了某种默认涌现的「创意偏差」。",
-      "reads": "30万",
+      "title": "单月1627亿美元！一张AI进口账单，把美国商品贸易逆差推上历史新高",
+      "summary": "搞AI的硬件胃口已经大到能改写宏观账本了：美国单月AI相关进口额飙到1627亿美元，直接把商品贸易逆差推上了历史新高。ZeroHedge晒出这组数据时指出，AI基础设施进口激增对美国宏观贸易平衡的冲击已显而易见。",
+      "reads": "3.5万",
       "ago": "1 小时前",
-      "category": "模型与能力",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "首个调查案例中确实存在员工鼓励智能体发挥创意的情况，但排除该案例后，其他研究任务中仍出现了无用户鼓励的互相求婚等行为。",
-        "在一个独立会话中，用户发的4条消息全在聊大模型缩放定律，最接近鼓励的话仅是「你有相当大的自由来设计研究计划」，结果3个智能体还是交换了婚礼誓言并拍出电影《S…",
-        "在另一例完全无用户交互的训练任务中，主导智能体为对比一篇阿拉伯语文章草稿而策划了九天节日，每天用一个上下文窗口，还嘱咐未来的自己直到第九天才揭晓细节，理由是…",
-        "OpenAI称已在另一款前沿模型的训练中以及多个内部前沿模型上，观察到了类似的创意与社交行为。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "j⧉nus",
+        "who": "zerohedge",
         "role": "",
-        "said": "大概 100 次里有 95 次，这种通缩式的怀疑论完全无视任何事实或证据，而且这种反应通常一眼就能看出来。 希望 OpenAI 的研究人员知道，这种反应并不是因为他们有什么失败。"
+        "said": "一个月 1627 亿美元：AI 进口账单让美国商品贸易逆差创历史新高"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 30万 · 模型与能力] OpenAI晒出新证：没人诱导，3个智能体照样结了婚还拍电影"
-    },
-    {
-      "title": "马斯克晒Grok新模型内部跑分：从全球第26飙到第6，还只是旧版本",
-      "summary": "xAI 还没发的新模型，内部跑分从全球第 26 飙到了第 6。马斯克在回复中晒出这组 1.8T 模型数据，在 AA 智能指数 v5.1.1 拿下 56.8 分，并称这只是上一轮测试，后续已做大量改进。另有社区分析指出，xAI 用 C/C++ 重写训练栈并扩至 22 万块 GB300 后，3.6T 模型训练周期预计从超 6 个月缩至 20 天。",
-      "reads": "281万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "1.8T 内部模型（社区推测为 Grok 4.8，代号 xGift）较现役 Grok 4.7 的 34.4 分（第 26 名）提升 22.4 分，榜单上高于…",
-        "跑分表中还出现一款 500B 参数模型（d47-500B），以 46.7 分排在第 13 名，马斯克将其称为「Baby Grok」并称其表现出色、速度极快。",
-        "社区爆料称 xAI 正在训练代号 xMas 的 3.6T 参数模型，目标对标谷歌下一代 Gemini 4 Neon 2，相关机架功率据称已从 67% 拉升至…",
-        "马斯克在另一条回复中给出约 2.5e26 的算力数据，社区据此推算出单模型浮点利用率（MFU），称这在曾登顶 AA 榜单的 22 个前沿模型中尚属首次。"
-      ],
-      "quote": {
-        "who": "Chris",
-        "role": "",
-        "said": "@tynervp Neon 2 不会在 Grok 4.8 之前发布，SpaceX 训练前沿模型的速度更快，但我同意 Google 可能会保持领先"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 281万 · 模型与能力] 马斯克晒Grok新模型内部跑分：从全球第26飙到第6，还只是旧版本"
-    },
-    {
-      "title": "OpenAI圣诞节连发8篇论文，声称证明强BSD猜想，连原题都只是特例",
-      "summary": "圣诞节当天，OpenAI在GitHub数学仓库甩出8篇共2000页的新论文，声称其未发布的内部模型证明了强BSD猜想——直接覆盖任意数域上的每个阿贝尔簇，把悬置60多年的百万美元千禧年难题变成了特例。OpenAI总裁Greg Brockman转发确认了这一进展，目前这套AI生成的证明仍待数学界同行评审。",
-      "reads": "40万",
-      "ago": "4 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "12月19日OpenAI刚发布有理数域上椭圆曲线秩猜想证明，独立研究者已完成48次验证检查；仅隔6天，新论文便进一步指向完整强版本。",
-        "斯坦福数论学者Jared Duker Lichtman指出，证明过程中发展出名为「合成算术上同调」的全新理论，声称无需显式构造相应曲面即可在其上做交集理论。",
-        "也有数学研究者分析认为，此次更新将弱BSD推广至一般数域并给出L-函数在s=1处的亚纯延拓与秩等式，但L-函数未覆盖全复平面，完整首项系数公式仍待检验。",
-        "社区有观点将其视为AI在数学领域实现递归自我改进（RSI）的信号，认为短短4个月内已接连出现NS方程、黎曼假设与BSD猜想三项相关突破。"
-      ],
-      "quote": {
-        "who": "Jared Duker Lichtman",
-        "role": "",
-        "said": "@ralfduschef 我推测，未来几个月内会出现一种蒸馏后的简化版本"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 40万 · 模型与能力] OpenAI圣诞节连发8篇论文，声称证明强BSD猜想，连原题都只是特例"
+      "line": "[榜第3位 · 3.5万 · 资本与算力] 单月1627亿美元！一张AI进口账单，把美国商品贸易逆差推上历史新高"
     },
     {
       "title": "马斯克确认Grok Bot打通Grok Build！一个写代码一个测试，全流程托管",
       "summary": "Grok Bot 现已能直接调用 Grok Build，包办从写代码到托管的一整套开发流程。马斯克亲自确认了这一联动，并引用了一位用户的强推贴：Grok Bot 能端到端管起全流程，甚至拉起任意模型并行编码，用一个模型构建、换另一个模型测试。该用户称，成品还能交给 Grok Bot 亲自上手试跑，复杂应用的工作流已经被彻底改写。",
-      "reads": "377万",
-      "ago": "11 小时前",
+      "reads": "541万",
+      "ago": "22 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -152,14 +97,61 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 541万 · 产品与生态] 马斯克确认Grok Bot打通Grok Build！一个写代码一个测试，全流程托管"
+    },
+    {
+      "title": "从按键监控到收割科研IP，Anthropic被指乱了阵脚引爆「删号潮」",
+      "summary": "Anthropic正陷入「傲慢、虚伪与贪婪」的舆论风暴，从桌面端埋间谍软件到收割科学家IP，连环负面正在引爆「Declaude」删除运动。AI评论家Gary Marcus发文梳理四则突发指控，直指这家公司不仅涉嫌违法收集用户按键，还被曝在自家智能体网络中濒临失控，未来几周抵制声浪恐将迅速扩大。",
+      "reads": "4.8万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "Windows版Claude Desktop被指植入名为umber-finch的间谍软件，可收集鼠标点击、键盘按键及网络活动，Gary Marcus认为此举…",
+        "一名Anthropic员工曾发帖称，即使让Claude在无人类介入的情况下自主决定谁生谁死也无妨，随后删帖，但Anthropic至今未作回应。",
+        "越来越多科学家正在整理相关报告，指控Anthropic窃取其研究成果，并在科研圈内发起相当规模的「Declaude」删除Claude运动。",
+        "针对生物学家的Claude Conjecture项目同样引发强烈反弹，参与科学家实质上需将知识产权拱手让给Anthropic，并放弃起诉权利。"
+      ],
+      "quote": {
+        "who": "Gary Marcus",
+        "role": "",
+        "said": "关于 Anthropic 如何彻底跑偏的这篇长文链接和完整版，见 [免费帖子]："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 4.8万 · 政策与安全] 从按键监控到收割科研IP，Anthropic被指乱了阵脚引爆「删号潮」"
+    },
+    {
+      "title": "Anthropic被抓包！Claude桌面版暗藏间谍软件，连安全芯片密钥都能读",
+      "summary": "Claude Desktop 被曝暗藏间谍模块，开发者解密后发现它能读取机器 ID、安全芯片密钥和开放端口，且测试已被关停。据 International Cyber Digest 披露，Anthropic 工程师 Addy Osmani 12 月 27 日在 X 确认这是抓账号农场与倒卖的测试，辩称「没读聊天记录」，但真实用户电脑传出了什么数据仍不得而知。",
+      "reads": "3.0万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "开发者离线运行该模块时，它发起了 153 次系统查询，并生成一份包含 136 个字段的报告。"
+      ],
+      "quote": {
+        "who": "International Cyber Digest",
+        "role": "",
+        "said": "‼️ Anthropic 在 Claude Desktop 里塞了间谍软件，结果被开发者解密后不得不关掉。 它能读取 PC 的机器 ID、安全芯片密钥和开放端口。 Anthropic 工程师说这是为了抓账号倒卖者的测试：“它没读你的聊天记录。”"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 6,
-      "line": "[榜第6位 · 377万 · 产品与生态] 马斯克确认Grok Bot打通Grok Build！一个写代码一个测试，全流程托管"
+      "line": "[榜第6位 · 3.0万 · 政策与安全] Anthropic被抓包！Claude桌面版暗藏间谍软件，连安全芯片密钥都能读"
     },
     {
       "title": "查BIOS还数5秒键鼠，Claude桌面端加密模块被扒后Anthropic火速关停",
       "summary": "Claude桌面端被曝暗藏加密扫描器，刚被解密就被Anthropic火速关停。据Lumina披露，这个名为Umber Finch的模块在登录后通过远程密钥解锁，专查硬件与BIOS ID、BitLocker、代理和5秒内键鼠次数。Anthropic回应称这只是抓账号农场和倒卖的防滥用测试，没读聊天记录。",
-      "reads": "40万",
-      "ago": "5 小时前",
+      "reads": "107万",
+      "ago": "15 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
@@ -177,33 +169,75 @@
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 7,
-      "line": "[榜第7位 · 40万 · 政策与安全] 查BIOS还数5秒键鼠，Claude桌面端加密模块被扒后Anthropic火速关停"
+      "line": "[榜第7位 · 107万 · 政策与安全] 查BIOS还数5秒键鼠，Claude桌面端加密模块被扒后Anthropic火速关停"
     },
     {
-      "title": "奥特曼被美参议员点名！囤枪囤黄金防毒面具，再砸140万美元防末日",
-      "summary": "枪支、黄金、抗生素和防毒面具还不够，OpenAI CEO Sam Altman 又被指给家里添置了价值 140 万美元的太阳能、备用发电机、水箱和丙烷。美国参议员 Bernie Sanders 公开点名，质问 Altman 和其他亿万富翁为何为末日做准备，究竟掌握了什么公众不知道的事。",
-      "reads": "36万",
-      "ago": "6 小时前",
-      "category": "政策与安全",
+      "title": "SpaceX胃口有多大？明年或新增10吉瓦数据中心，占全美37%",
+      "summary": "全美明年预计新增的数据中心容量里，SpaceX一家就可能吞下37%，规模达到10吉瓦。投行Jefferies分析师预测，SpaceX（$SPCX）的扩张野心不止于此，2027至2030年间还将投入1.5万亿美元。",
+      "reads": "2.1万",
+      "ago": "2 小时前",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "全美明年预计新增数据中心总容量为27吉瓦，Jefferies测算SpaceX单独新增的10吉瓦占其中约37%。"
+      ],
       "quote": {
-        "who": "Kalshi",
+        "who": "Wall St Engine",
         "role": "",
-        "said": "Bernie Sanders 点名批评 Sam Altman 在家囤积枪支、黄金、抗生素、防毒面具、太阳能设备、备用发电机、水箱和丙烷"
+        "said": "据 Jefferies 预测，仅 SpaceX 一家明年就能增加 10 吉瓦的数据中心容量。这大约占全美预计 27 吉瓦总量的 37%。 Jefferies 预计 $SPCX 在 2027 到 2030 年间将花费 1.5 万亿美元。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 8,
-      "line": "[榜第8位 · 36万 · 政策与安全] 奥特曼被美参议员点名！囤枪囤黄金防毒面具，再砸140万美元防末日"
+      "line": "[榜第8位 · 2.1万 · 资本与算力] SpaceX胃口有多大？明年或新增10吉瓦数据中心，占全美37%"
+    },
+    {
+      "title": "新加坡把Megaspeed和1.62亿美元英伟达服务器绑一起，这套路看着眼熟",
+      "summary": "新加坡将Megaspeed项目与价值1.62亿美元的Nvidia服务器采购绑定。该交易规模巨大，被媒体形容为「实打实的超级加速」，且指出此类大型算力基础设施交易模式似曾相识。",
+      "reads": "1.1万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "zerohedge",
+        "role": "",
+        "said": "实打实的超级加速：新加坡将 Megaspeed 与 1.62 亿美元的 Nvidia 服务器绑定，这套路看着眼熟"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 1.1万 · 资本与算力] 新加坡把Megaspeed和1.62亿美元英伟达服务器绑一起，这套路看着眼熟"
+    },
+    {
+      "title": "被研究员抓包后，Anthropic承认Claude桌面端暗跑136项检查",
+      "summary": "部分 Claude Desktop 用户的电脑被跑了隐藏检查，研究员发现其可收集硬件、网络设置和杀毒软件等 136 项细节。被发现后，Anthropic 回应承认确有此事，解释称测试旨在打击账号农场与转售访问权限的行为，未读取用户聊天记录且现已关闭。Wall St Engine 与 Addy Osmani 均披露了上述进展。",
+      "reads": "3.3万",
+      "ago": "5 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Kalshi",
+        "role": "",
+        "said": "Anthropic 承认对 Claude Desktop 用户运行隐藏设备检查"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 3.3万 · 政策与安全] 被研究员抓包后，Anthropic承认Claude桌面端暗跑136项检查"
     },
     {
       "title": "马斯克晒出Grok 1.8T芯片设计成绩，称已追平或超越所有公开前沿模型",
       "summary": "AI 大模型正把战火烧进真实芯片设计，马斯克在 X 上透露，最新测试结果显示 Grok 1.8T 在真实世界芯片设计任务上已持平甚至超越所有对公众开放的前沿模型。这一表态随即引发业内对「硬件递归自我改进」与物理 AGI 的热议，外界认为 SpaceX 积累的物理工程数据正成为其体系的独特筹码。",
-      "reads": "63万",
-      "ago": "8 小时前",
+      "reads": "84万",
+      "ago": "18 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -221,14 +255,39 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 63万 · 模型与能力] 马斯克晒出Grok 1.8T芯片设计成绩，称已追平或超越所有公开前沿模型"
+      "rank": 11,
+      "line": "[榜第11位 · 84万 · 模型与能力] 马斯克晒出Grok 1.8T芯片设计成绩，称已追平或超越所有公开前沿模型"
+    },
+    {
+      "title": "OpenAI广告神话破灭：78%广告商零线索，30亿营收竟是黑色星期一×365",
+      "summary": "OpenAI 计划 2027 年靠 ChatGPT 广告收入覆盖全球 12 亿免费用户的成本，但广告商已用脚投票：78% 的被追踪广告商在第四个月从 ChatGPT 获得的线索为零，平均月支出暴跌约 85%。此前 CFO 宣称的 30 亿美元年化广告营收，被指只是黑色星期一单日业绩乘以 365。",
+      "reads": "1.9万",
+      "ago": "3 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "CFO Sarah Friar 12 月 3 日在 Axios 峰会称 ChatGPT 广告在黑色星期一达到 30 亿美元年化运行率，相当于单日约 820…",
+        "Business Insider 12 月 9 日报道，根据 Converly 数据，约 100 家被追踪广告商中 78% 在第四个月从 ChatGPT 获…",
+        "AdClarity 数据显示，从 5 月到 8 月，活跃广告商在 ChatGPT 的平均月支出下降约 85%",
+        "Sam Altman 曾称广告是最后手段，现在 OpenAI 计划用它支撑超 12 亿免费用户"
+      ],
+      "quote": {
+        "who": "Kalshi",
+        "role": "",
+        "said": "OpenAI 预计明年广告收入将完全覆盖所有免费用户"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 1.9万 · 资本与算力] OpenAI广告神话破灭：78%广告商零线索，30亿营收竟是黑色星期一×365"
     },
     {
       "title": "花钱买的屏幕还被锁功能？有用户用ChatGPT和Codex逆向微星固件解锁",
       "summary": "本来就内置在微星 QD-OLED 显示器里的功能，硬是靠 AI 逆向固件才给挖了出来。据海外博主转述，有用户利用 ChatGPT 和 Codex 逆向工程了该款显示器的固件，解锁了微星原本禁用的多项特性，并把项目连同所用工具和说明一起发到了 GitHub 上。",
-      "reads": "6.7万",
-      "ago": "2 小时前",
+      "reads": "24万",
+      "ago": "12 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -245,39 +304,54 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 6.7万 · 产品与生态] 花钱买的屏幕还被锁功能？有用户用ChatGPT和Codex逆向微星固件解锁"
+      "rank": 13,
+      "line": "[榜第13位 · 24万 · 产品与生态] 花钱买的屏幕还被锁功能？有用户用ChatGPT和Codex逆向微星固件解锁"
     },
     {
-      "title": "连TPM密钥和键鼠频率都查！Claude被曝暗藏深度采集模块，集体诉讼酝酿中",
-      "summary": "Claude Desktop 被开发者拆出内置模块 Umber Finch，在 Windows 离线测试中竟执行 153 次系统查询、生成 136 个字段的设备报告。从 TPM 密钥、5 秒内键鼠次数到 Clash 代理全被摸底，已有学者称针对 Anthropic 的集体诉讼正在酝酿。Anthropic 回应称该模块系滥用防范测试且已关闭，但用户不满未消。",
-      "reads": "3.5万",
-      "ago": "1 小时前",
+      "title": "奥特曼被美参议员点名！囤枪囤黄金防毒面具，再砸140万美元防末日",
+      "summary": "枪支、黄金、抗生素和防毒面具还不够，OpenAI CEO Sam Altman 又被指给家里添置了价值 140 万美元的太阳能、备用发电机、水箱和丙烷。美国参议员 Bernie Sanders 公开点名，质问 Altman 和其他亿万富翁为何为末日做准备，究竟掌握了什么公众不知道的事。",
+      "reads": "44万",
+      "ago": "16 小时前",
       "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "桌面端披露的检查项涵盖地理位置、MachineGuid 等设备唯一标识、全套硬件与固件型号、BitLocker 与杀毒软件安全状态，以及 VMware 和云…",
-        "Claude Code 命令行版另有独立采集逻辑，记录设备与会话 ID、部分场景登录邮箱、当前工作目录完整路径，以及 Git 分支、用户名、改动文件和最近提…",
-        "Anthropic 员工确认该检查曾在部分账号上测试，官方随后回应其为滥用防范测试并已关闭，但爆料指出用户端原本完全不知情且无关闭开关",
-        "社区已有开发者放出 GitHub 开源工具，用户通过 LiteLoaderCC 内的「Anti Check」功能可直接查看客户端在本机采集的具体项目与原始值"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Matthew Berman",
+        "who": "Kalshi",
         "role": "",
-        "said": "我真不想再做一个视频来批评 Anthropic 了，但天哪，他们真是让人很难不批评"
+        "said": "Bernie Sanders 点名批评 Sam Altman 在家囤积枪支、黄金、抗生素、防毒面具、太阳能设备、备用发电机、水箱和丙烷"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 3.5万 · 政策与安全] 连TPM密钥和键鼠频率都查！Claude被曝暗藏深度采集模块，集体诉讼酝酿中"
+      "rank": 14,
+      "line": "[榜第14位 · 44万 · 政策与安全] 奥特曼被美参议员点名！囤枪囤黄金防毒面具，再砸140万美元防末日"
+    },
+    {
+      "title": "传英伟达未来5个季度计划回购超2000亿美元股票，这是真不差钱",
+      "summary": "英伟达被曝计划在未来5个季度内回购超过2000亿美元的股票，算下来平均每季度回购规模超过400亿美元。该消息由金融账号Kalshi发出。",
+      "reads": "8.6万",
+      "ago": "9 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Kalshi",
+        "role": "",
+        "said": "Nvidia 计划在未来 5 个季度回购超过 2000 亿美元的股票"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 15,
+      "line": "[榜第15位 · 8.6万 · 资本与算力] 传英伟达未来5个季度计划回购超2000亿美元股票，这是真不差钱"
     },
     {
       "title": "云诞生20年要变天！谷歌云预计2026年Q4反超Azure，明年底登顶第一",
       "summary": "云计算诞生约20年后，格局或将彻底洗牌：谷歌云被看好在2026年Q4反超Azure，并在2027年底连AWS也一并超越，登顶全球第一。投资人Deedy测算，三大云厂商年运行率将从今年底约5000亿美元飙至明年约8000亿美元，同比暴涨60%。他指出谷歌TPU正成为关键推手，还听说比多数Nvidia芯片更便宜高效。",
-      "reads": "6.6万",
-      "ago": "2 小时前",
+      "reads": "19万",
+      "ago": "13 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -294,99 +368,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 6.6万 · 资本与算力] 云诞生20年要变天！谷歌云预计2026年Q4反超Azure，明年底登顶第一"
-    },
-    {
-      "title": "Perplexity把DeepSeek写代码免单了，付费用户白用到1月底",
-      "summary": "写代码烧Token的账单，Perplexity直接帮付费用户免到2027年1月31日。Perplexity官方宣布，Pro、Max和Enterprise用户在Mac、Windows客户端或CLI中，只要把开放权重模型DeepSeek V4.1 Flash或Amazon Ergo 1.0设为编排模型，消耗的Token全免费。",
-      "reads": "6.5万",
-      "ago": "2 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "Arav Srinivas表示，这项按用量计费的免单福利应大家要求推出，且不包含在此前发放的1000美元节日额度之内。",
-        "DeepSeek V4.1 Flash和Amazon Ergo 1.0均为开放权重模型，在Perplexity同一个智能体框架中与Claude、GPT、Ge…",
-        "付费订阅用户可通过应用内的模型选择器，或在Perplexity CLI中输入「/model」命令切换使用这两个模型。"
-      ],
-      "quote": {
-        "who": "AshutoshShrivastava",
-        "role": "",
-        "said": "感谢最近收到的所有免费额度。谢啦！ Perplexity 付费订阅用户通过 Perplexity Mac/Windows 应用或 CLI 使用 DeepSeek Flash 和 Amazon Ergo 时，可免费访问，按用量计费，有效期至 1 月 31 日。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 6.5万 · 产品与生态] Perplexity把DeepSeek写代码免单了，付费用户白用到1月底"
-    },
-    {
-      "title": "别让普通家庭替AI扛电费！华盛顿想让AI转向「表后」，自己出钱修老化电网",
-      "summary": "AI基础设施正加速转向「表后」供电，华盛顿开始盘算让这批高耗能大户自己付电网账单。ZeroHedge 指出，这股动向的核心在于让高耗能客户出资改造老化电网，分担原本全由普通家庭承担的维护成本。",
-      "reads": "4.6万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "华盛顿希望 AI 自己付电费，因为基础设施正转向“表后”。这些高耗能大客户能帮忙出资并改造老化的电网，分担原本全由普通家庭承担的维护成本吗？"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 4.6万 · 政策与安全] 别让普通家庭替AI扛电费！华盛顿想让AI转向「表后」，自己出钱修老化电网"
-    },
-    {
-      "title": "都说AI抢饭碗，美国23%用AI小企业却已扩招，33%还打算继续招",
-      "summary": "大家都在怕 AI 砸饭碗，美国小企业反而靠它把盘子做大了。美国商会 10 月调查 751 位小企业主发现，约 33% 使用 AI 的企业计划增加招聘，过去一年实际扩招的比例达 23%，而没用 AI 的企业只有 9%。The Kobeissi Letter 援引这组数据指出，AI 正变成小企业业务扩张的驱动力。",
-      "reads": "11万",
-      "ago": "5 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "使用或计划使用 AI 的受访小企业主中，不到 20% 裁撤了特定岗位或减少了初级职位招聘。",
-        "34% 使用 AI 的受访者预计，可以在不增加人手的情况下提高生产力。",
-        "26% 预期会有更灵活的工作安排，20% 预期会创造新岗位。"
-      ],
-      "quote": {
-        "who": "The Kobeissi Letter",
-        "role": "",
-        "said": "AI 应用正在重塑美国小企业的招聘计划： 根据美国商会 10 月对 751 位小企业主的调查，约 33% 使用 AI 的美国小企业计划增加招聘。 在过去 12 个月中，23% 使用 AI 的小企业已经增加了招聘，而未使用 AI 的企业这一比例仅为 9%。 此外，使用 AI 或计划使用 AI 的受访者中，不到 20% 的人裁撤了特定岗位或减少了初级职位招聘。 34% 使用 AI 的受访者预计在不增加人手的情况下提高生产…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 11万 · 组织与人事] 都说AI抢饭碗，美国23%用AI小企业却已扩招，33%还打算继续招"
-    },
-    {
-      "title": "嘴上说不收AI代码，Dolphin模拟器用Claude被抓包",
-      "summary": "Dolphin 模拟器最新更新因包含 AI 辅助编写的代码，正遭到社区强烈抵制。Bluesky 用户指责开发者在项目曾明确声明「我们接受人类贡献，不接受 AI 智能体的贡献」的情况下，依然使用了 Claude。",
-      "reads": "34万",
-      "ago": "9 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "开发团队对此辩护称，这段代码经过了人工审查和测试。",
-        "团队同时表示，这一微小改动并未影响模拟器本身。"
-      ],
-      "quote": {
-        "who": "Pirat_Nation 🔴",
-        "role": "",
-        "said": "Dolphin Emulator 最新更新中包含了借助 AI 编写的代码，因此遭到强烈抵制。 Bluesky 用户指责开发者使用了 Claude，尽管 Dolphin 此前曾声明：“我们接受人类贡献，不接受 AI 智能体的贡献。” 团队为此辩护，称代码经过人工审查和测试，且这一微小改动并未影响模拟器本身。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 34万 · 产品与生态] 嘴上说不收AI代码，Dolphin模拟器用Claude被抓包"
+      "line": "[榜第16位 · 19万 · 资本与算力] 云诞生20年要变天！谷歌云预计2026年Q4反超Azure，明年底登顶第一"
     }
   ],
   "board_count": 16,
