@@ -3,15 +3,64 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-30 01:08:41 +0800",
+  "fetched_at": "2026-12-30 07:27:39 +0800",
   "today": "12/30",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
+      "title": "谷歌承认Gemini 4代码圣诞被偷，声明偏偏漏了「权重」二字",
+      "summary": "谷歌向SEC递交文件，定性了一起「重大」网络安全事件：12月24日至25日圣诞期间，攻击者利用员工凭证漏洞攻破隔离云测试环境，盗走Gemini 4 Hydrogen与Carbon代码。更让开发者坐不住的是，官方声明只字未提模型权重是否安全，有人直呼AI 2027剧本提前上演，也有人调侃这是「迈向开放权重的一小步」。",
+      "reads": "41万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "针对谷歌未明确排除权重失窃一事，有开发者分析，若完整权重同样落入外部之手，持有者将可脱离谷歌基础设施独立运行模型，并移除或削弱内置安全限制。",
+        "该分析还列举了权重泄露的连锁风险，包括针对任意用途进行微调、将能力蒸馏到更小更低成本的模型中、逆向工程部分架构，以及绕过巨额预训练成本继续训练新前沿模型。",
+        "部分业内讨论将其与AI 2027设定的2027年2月情景对照，该推演曾描述利用合法员工权限窃取实验室权重，并提到代码很可能在权重之前被盗，与此次圣诞期间的凭…"
+      ],
+      "quote": {
+        "who": "Chubby♨️",
+        "role": "",
+        "said": "我已经读完了能找到的所有关于 Google DeepMind 黑客事件的报道。Google 从未否认权重被窃取。如果他们确信没人会偷走权重，他们早就这么说了。 这让事件严重得多。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 1,
+      "line": "[榜第1位 · 41万 · 政策与安全] 谷歌承认Gemini 4代码圣诞被偷，声明偏偏漏了「权重」二字"
+    },
+    {
+      "title": "黑客顺着员工凭证摸进DeepMind，谷歌两款Gemini 4代码失窃",
+      "summary": "谷歌DeepMind被黑了，攻击者利用员工凭证漏洞，窃走了Gemini 4 Hydrogen和Gemini 4 Carbon的代码副本。谷歌在SEC文件中将其定性为「重大」网络安全事件，并披露其他AI公司也遭遇过多次数据外泄尝试。眼下网传的4TB权重种子虽被看穿是假的，但谷歌始终没声明权重安全，还是让圈内悬着一颗心。",
+      "reads": "36万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "社交平台流传多张声称包含Gemini 4 Carbon下载种子的截图，其中一张显示文件超过4TB，但多方研判均为伪造，目前尚无权重被窃的实证。",
+        "业内有未经证实的传闻称，Carbon与Hydrogen的权重早在四天前的平安夜就已外泄，引发对谷歌前沿模型能力流出的担忧。",
+        "《华尔街日报》指出，一旦黑客获取模型权重，就可能修改模型并移除限制其使用方式的安全护栏。",
+        "Anthropic对齐团队负责人借此事呼吁，美国政府急需对AI实验室施加强制性安全要求。"
+      ],
+      "quote": {
+        "who": "Psyho",
+        "role": "",
+        "said": "@tugot17 *足够好奇"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 36万 · 政策与安全] 黑客顺着员工凭证摸进DeepMind，谷歌两款Gemini 4代码失窃"
+    },
+    {
       "title": "OpenAI贴脸玩梗Anthropic，连着两天重置Codex额度！",
       "summary": "OpenAI 在太平洋时间下午 4 点（北京时间 12 月 29 日 8 点）前完成了 Codex 额度重置，并预告明天还会再重置一次。负责 Codex 与 ChatGPT 的 Tibo 顺势调侃，原本想上线点间谍软件，最后还是按剧本送出重置。社区趁机薅额度测起了 Astra 6.3，但也有人被路由到 GPT-5.6 Luna 直呼求饶。",
-      "reads": "586万",
-      "ago": "4 小时前",
+      "reads": "720万",
+      "ago": "10 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -29,14 +78,137 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 1,
-      "line": "[榜第1位 · 586万 · 产品与生态] OpenAI贴脸玩梗Anthropic，连着两天重置Codex额度！"
+      "rank": 3,
+      "line": "[榜第3位 · 720万 · 产品与生态] OpenAI贴脸玩梗Anthropic，连着两天重置Codex额度！"
+    },
+    {
+      "title": "砸320亿美元买云安全，谷歌Gemini 4两大模型代码圣诞还是被偷了",
+      "summary": "谷歌今年刚花 320 亿美元创纪录买下云安全公司，圣诞期间还是被黑客借员工凭证漏洞闯进独立云测试环境，复制走 Gemini 4 Hydrogen 和 Carbon 的代码。谷歌首次向 SEC 申报「重大」网络安全事件并称未触及未发布模型，但文件只提代码副本、未提权重，引发外界对前沿模型护城河的追问。",
+      "reads": "21万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "谷歌在提交给 SEC 的 8-K 文件中确认，入侵发生在 12 月 24 日至 25 日，目前攻击者访问已被阻断，正与执法部门合作调查。",
+        "谷歌表示未发现模型被篡改、内部人员参与或客户、用户及训练数据被访问的迹象，但承认针对谷歌及其他 AI 公司的模型复制尝试已发生多次。",
+        "CNBC 主播 Deirdre Bosa 指出，8-K 文件未说明模型权重是否被窃，而 Anthropic 曾在 S1 文件中警告权重被盗可能「消除关键竞争…",
+        "Hugging Face 联合创始人兼 CEO clem 借此事呼吁推动开源，称将能力集中在少数实验室并不安全，模型权重「终将被盗」。"
+      ],
+      "quote": {
+        "who": "imjustnewatai",
+        "role": "",
+        "said": "@5StarrStudios 也许他们下一步可以搞 OpenAI 或 Anthropic 👀"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 21万 · 政策与安全] 砸320亿美元买云安全，谷歌Gemini 4两大模型代码圣诞还是被偷了"
+    },
+    {
+      "title": "一个员工凭证漏洞，谷歌Gemini 4两大模型代码在圣诞夜被端了",
+      "summary": "谷歌过节也没消停，托管 Gemini 模型的独立云测试环境在 12 月 24 至 25 日遭到入侵，Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本被黑客拷走。攻击者正是利用员工凭证漏洞潜入测试环境并渗出数据。谷歌已向 SEC 提交文件，将此次事件定性为重大网络安全事件。",
+      "reads": "17万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "被攻破的是专门托管 Gemini 模型的独立云测试环境，过程中发生了未经授权的数据渗出。",
+        "此次被复制代码的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 均属于广泛可用的 AI 模型版本。"
+      ],
+      "quote": {
+        "who": "NIK",
+        "role": "",
+        "said": ">平安夜，Google 遭遇网络入侵，一个托管 Gemini 模型的独立云测试环境被攻破 >攻击者利用涉及员工凭证的漏洞，获取了两个广泛可用的 AI 模型版本的代码副本 >Gemini 4 Hydrogen 和 Gemini 4 Carbon"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 17万 · 政策与安全] 一个员工凭证漏洞，谷歌Gemini 4两大模型代码在圣诞夜被端了"
+    },
+    {
+      "title": "只因简介提了Claude，AI应用T3 Code 24小时内恐遭苹果下架",
+      "summary": "开源 AI 应用 T3 Code 24 小时内恐被 App Store 下架，起因只是在应用简介里提了一句 Claude。开发者 Theo 吐槽，苹果只给了 7 天整改期限，自己每次 1 小时内就改好交卷，对方却拖了 5 天才重审，确认商标问题解决后又因误解功能连抛两项新问题拦下发布。",
+      "reads": "17万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "12月23日下午收到整改通知后，团队45分钟内便提交修复版本，并在1小时后获批高优先级审核，但截至12月30日最后期限前等了5天。",
+        "苹果新拦下的两项问题分别为后台音频播放权限，以及要求披露向哪些第三方 AI 提供商发送了数据。",
+        "Theo 澄清后台音频权限用于画中画播放智能体生成或找到的视频，且应用并不替用户发送数据，而是由用户自选接入自己的 AI 提供商。",
+        "面对审核员的误解，团队在10分钟内按要求提交了视频证据进行解释，Theo 直言开源应用理应有一套完全不同的审核流程。"
+      ],
+      "quote": {
+        "who": "Theo - t3.gg",
+        "role": "",
+        "said": "24 小时内，T3 Code 可能会被 App Store 封禁。原因？我们在描述里提到了 Claude。 他们在 23 号标记了我们。我们在一小时内完成了他们要求的修改。但他们等了 5 天多才重新审核，并拒绝让我们发布更新。 他们确认我们已解决商标问题，但又标记了两个“新问题”，这源于审核员对应用的误解。 我们在 10 分钟内回复以澄清这些误解（并按要求提供了视频证据！） Apple 给了我们 7 天期限。我们对他…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 17万 · 产品与生态] 只因简介提了Claude，AI应用T3 Code 24小时内恐遭苹果下架"
+    },
+    {
+      "title": "匿名账号甩出1816万行代码，声称攻破朗兰兹纲领，MIT验证零驳回",
+      "summary": "匿名账号在 GitHub 甩出 1816 万行 Lean 代码，声称攻破朗兰兹纲领与广义黎曼猜想，仅署名「12/25/66–12/25/26」。MIT 数学家 Sutherland 独立验证 8 项已过半且零驳回，2 项因 99.7GB 包体超限。社区爆料其唯一注释指向 Anthropic 数学家 Alpöge，目前尚未证实。",
+      "reads": "13万",
+      "ago": "2 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "1966 年圣诞节正是 Robert Langlands 致信提出朗兰兹纲领的日子，此次上传时间戳精确落在 00:00:00 UTC，距今整整 60 年。",
+        "该证明库包含近 13 万个 Lean 文件，除朗兰兹互反律外，还声称涵盖广义黎曼猜想、拉马努金猜想与塞尔伯格猜想，而当年费马大定理的证明仅是该纲领的一个特例…",
+        "验证细节显示，Sutherland 在仓库上线前约 11 小时已开始测试这些文件，并在 1.5TB 内存机器上借助 Claude Code 完成验证流程，8…",
+        "爆料者 Token Gremlin 指出，1800 万行代码中唯一留存的注释提及「Alpöge–Anonymous–Claude」2026 年 11 月的「…"
+      ],
+      "quote": {
+        "who": "Lisan al Gaib",
+        "role": "",
+        "said": "man 而且我也不知道图里这个标题是啥 Astra 6.3 得支棱起来啊 模型只会迎合写提示词的人，而不是为了通用理解"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 13万 · 模型与能力] 匿名账号甩出1816万行代码，声称攻破朗兰兹纲领，MIT验证零驳回"
+    },
+    {
+      "title": "近100GB代码突降GitHub，声称攻破朗兰兹互反律，MIT已验过5关",
+      "summary": "无论文无作者，匿名GitHub账号直接甩出1820万行Lean代码，只署名「12/25/66–12/25/26」，声称攻破数域上朗兰兹互反律与广义黎曼猜想。MIT数学家Andrew Sutherland正用Claude Code实时核验，8项独立检查已过5项。学界猜测作者或为Anthropic数学家Levent Alpöge，尚未证实。",
+      "reads": "8.3万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "这份证明数据量接近100GB，由于体积过于庞大，其中一个验证程序甚至无法处理。",
+        "除了数域上所有维度的朗兰兹互反律，此次上传还声称证明了广义黎曼猜想和拉马努金-塞尔伯格猜想等。",
+        "悬而未决350多年的费马大定理，当年正是靠证明这一宏大理论中某个特例的一部分才得以破解。",
+        "署名中的「12/25/66–12/25/26」呼应1966年圣诞节朗兰兹写下17页手写信提出该构想的60周年。"
+      ],
+      "quote": {
+        "who": "Jared Duker Lichtman",
+        "role": "",
+        "said": "Levent 是唯一声称拥有绝对 shtukas（从而得出所有这些结果）的人 不明白大家为什么困惑，这里只有一个候选人"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 8.3万 · 模型与能力] 近100GB代码突降GitHub，声称攻破朗兰兹互反律，MIT已验过5关"
     },
     {
       "title": "马斯克否认拿英伟达芯片折扣，SpaceX财报却藏着13.7亿美元返利",
       "summary": "标价确实和大家一样，但钱可以等买完再返——马斯克刚回怼完降价传闻，SpaceX 10-Q文件里2026年前9个月突增的13.7亿美元服务器返利就被翻了出来。此前《纽约时报》爆料英伟达给SpaceX提供优先供货与巨额返利，马斯克则用「据我所知」留了余地，还顺带证实双方正合作开发Starmind版VR。",
-      "reads": "58万",
-      "ago": "2 小时前",
+      "reads": "73万",
+      "ago": "8 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -54,334 +226,162 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 58万 · 资本与算力] 马斯克否认拿英伟达芯片折扣，SpaceX财报却藏着13.7亿美元返利"
-    },
-    {
-      "title": "Anthropic被曝暗藏追踪工具，Claude用户气炸直接退订",
-      "summary": "Anthropic被曝存在隐藏追踪工具，Claude用户彻底怒了，正愤怒取消订阅。Axios报道指出，正是这一隐藏追踪工具点燃了用户的退订怒火。",
-      "reads": "11万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "据 Axios 报道：“Claude 用户因 Anthropic 的隐藏追踪工具而愤怒退订。”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 11万 · 政策与安全] Anthropic被曝暗藏追踪工具，Claude用户气炸直接退订"
-    },
-    {
-      "title": "OpenAI让iPhone直接造iPhone应用，不用Xcode边聊边改",
-      "summary": "不用 Mac 也不用配 Xcode，现在直接掏出 iPhone 聊天就能做出一个可交互的 iOS 应用。OpenAI 开发者官方宣布 Codex Cloud 上线移动端与桌面端 iOS 应用构建及实时预览功能，支持边聊边改。连编程近 20 年从未做过 iOS 应用的 OpenAI 总裁 Greg Brockman，今天也用手机做出了自己的第一个。",
-      "reads": "571万",
-      "ago": "12 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "支持 iPhone 和 iPad 应用开发，目前向 ChatGPT Plus、Pro 及 Business 订阅用户开放，在 Codex 中选择云环境即可开…",
-        "用户在聊天框输入自然语言或追加指令（如演示中给滑雪游戏加上「后空翻」按钮），就能在界面旁实时交互预览并随时迭代。",
-        "Anthropic 的 Claude Code 团队成员 Thariq 指出，该功能使用了浏览器内的 iOS 兼容运行时，从而免去了本地配置 Xcode 的…",
-        "彭博记者 Mark Gurman 借此反讽此前质疑「iOS 需为 AI 重构、vibe coding 才是未来」的分析师，称等苹果未来在 WWDC 批准类似…"
-      ],
-      "quote": {
-        "who": "Thariq",
-        "role": "",
-        "said": "这用的是浏览器里的 iOS 兼容运行时，所以你根本不用碰 Xcode——简直离谱"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 571万 · 产品与生态] OpenAI让iPhone直接造iPhone应用，不用Xcode边聊边改"
-    },
-    {
-      "title": "不用大裁员了！AI正靠冻结招聘悄悄抹掉美国数万个岗位",
-      "summary": "大裁员不再是唯一剧本，AI 正通过冻结招聘悄然消除美国数万个工作岗位。据《华尔街日报》报道，ServiceNow 表示 AI 让其今年省下了 9,500 个新增岗位，而 Meta 在裁掉 8,000 人的基础上，又取消了 6,000 个空缺职位。",
-      "reads": "12万",
-      "ago": "2 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "据《华尔街日报》报道，AI 正通过招聘冻结而非大规模裁员，悄然消除美国数万个工作岗位。 ServiceNow ($NOW) 表示，AI 让它今年省下了 9,500 个新增岗位。Meta ($META) 在裁掉 8,000 人的基础上，又取消了 6,000 个空缺职位。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 12万 · 组织与人事] 不用大裁员了！AI正靠冻结招聘悄悄抹掉美国数万个岗位"
-    },
-    {
-      "title": "MIT动用1.5TB内存连夜验货，神秘人丢出99.7GB代码称攻克朗兰兹与大黎曼",
-      "summary": "一个无名 GitHub 账号在 00:00:00 UTC 甩出 1800 万行 Lean 代码，无论文无署名，只留一句「12/25/66–12/25/26, anonymous」，声称攻克朗兰兹纲领和广义黎曼猜想核心部分。MIT 数学家 Andrew Sutherland 已报告 8 项独立验证通过 4 项，2 项在跑、2 项因规模受限，暂无驳回。",
-      "reads": "6.6万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "1966 年圣诞节正是 Robert Langlands 提出朗兰兹纲领构想的日子，而 Andrew Wiles 证明的费马大定理只建立了该纲领试图推广对应…",
-        "爆料账号 Token Gremlin 称，该代码在断网机器上构建、在 1.5 TB 内存机器上校验，解压后达 99.7 GB，有检查器因此空间不足，校验过程…",
-        "爆料还称，Andrew Sutherland 在 GitHub 仓库出现约 11 小时前就已在测试这些文件，包内还包含名为 shtukas_definiti…",
-        "全部 1800 万行代码中仅有一条注释，提到「Alpöge–Anonymous–Claude's cheekily-named Nov. 2026 'Num…"
-      ],
-      "quote": {
-        "who": "SuSu_酥酥",
-        "role": "",
-        "said": "😨什么？！Holy shit 数学界真的炸了！一个匿名账号在 GitHub 丢了 1816 万行 Lean 代码，声称证明了朗兰兹纲领核心+ 更广的大黎曼猜想！ 没有论文，没有署名，只有两行字： 12/25/66–12/25/26 anonymous 从朗兰兹圣诞假期写那封信到现在，整整 60 年。 🔹Wiles 用一辈子证明费马大定理，其实只是这类对应的一个特例 🔹黎曼猜想只是一个函数，这个声称覆盖无限家族 🔹它在…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 6.6万 · 模型与能力] MIT动用1.5TB内存连夜验货，神秘人丢出99.7GB代码称攻克朗兰兹与大黎曼"
-    },
-    {
-      "title": "亲手写出Keras的人说，深度学习终将消亡，符号学习才是最优AI",
-      "summary": "Keras之父François Chollet在X上抛出预言：深度学习及所有基于梯度的参数化学习终将消亡，符号学习将取而代之。他称符号学习才是最优AI，能将数据与算力效率提升数个数量级。对此，更倾向混合架构的Gary Marcus转发调侃，称若这一预言成真自己会笑死。",
-      "reads": "26万",
-      "ago": "5 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "被问及底层依靠什么驱动时，Chollet表示当然是其他符号模型，未来将由符号模型贯穿始终。",
-        "谈及算力趋势，Chollet预计不同类型算力的相对价值将会改变，即使没有符号学习，AI硬件也会越来越专用化并逐渐脱离GPU。"
-      ],
-      "quote": {
-        "who": "Gary Marcus",
-        "role": "",
-        "said": "我其实挺看好混合架构的，但如果这个预言真成了，我非得笑死不可。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 26万 · 模型与能力] 亲手写出Keras的人说，深度学习终将消亡，符号学习才是最优AI"
-    },
-    {
-      "title": "谷歌首次因模型失窃上报SEC，Gemini 4两版代码圣诞节被拷走",
-      "summary": "谷歌破天荒首次向 SEC 申报重大网络安全事件，起因竟是两款 Gemini 4 模型在圣诞节遭黑客「顺手」拷走了代码。Wall St Engine 援引谷歌通报称，12月24日至25日，攻击者利用涉及员工凭证的漏洞，入侵独立云测试环境，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的部分版本代码。",
-      "reads": "6.6万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "被复制代码的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 均已广泛可用，谷歌称没有迹象表明攻击者触及了未发布的下一代模型。",
-        "谷歌表示已阻断攻击者的访问权限，目前未发现模型遭篡改、内部人员参与，或客户、用户及训练数据被访问的迹象。",
-        "谷歌正与执法部门合作追查肇事者，并指出针对谷歌及其他 AI 公司的模型访问或复制尝试已发生多次。"
-      ],
-      "quote": {
-        "who": "Wall St Engine",
-        "role": "",
-        "said": "$GOOGL 向 SEC 报告 Gemini 代码被盗，定性为重大网络安全事件，这是其首次此类申报"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 6.6万 · 政策与安全] 谷歌首次因模型失窃上报SEC，Gemini 4两版代码圣诞节被拷走"
-    },
-    {
-      "title": "Claude桌面端被扒底裤！185项监控遭彻底逆向，连键鼠和IDA都查",
-      "summary": "Claude 桌面端一款内部代号为 Umber Finch 的模块被彻底逆向，185 项横跨 Windows、macOS 和 Linux 的设备监控能力直接暴露在公众眼前。安全公司 Symbolic Software 与研究员 Nadim Kobeissi 公开了完整能力图谱，不仅能查看硬件指纹与网络端口，连用户是否打开逆向工具都在监测之列。",
-      "reads": "5.5万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "该模块被安全公司定性为「间谍软件」，而 Anthropic 此前曾将其解释为反欺诈与账号农场检测机制。",
-        "在本地行为与硬件层，Umber Finch 会统计键盘鼠标操作次数以判断活跃度，并哈希机器 ID、TPM 密钥和序列号生成设备指纹。",
-        "在环境与安全检测层，它能识别 Ghidra、IDA 等逆向工具，同时排查虚拟机、调试器、防病毒状态、Secure Boot 及 Windows 激活情况。",
-        "在网络层，该模块会扫描用户的代理设置、hosts 文件修改记录、开放端口以及异常网络环境。"
-      ],
-      "quote": {
-        "who": "Brian Roemmele",
-        "role": "",
-        "said": "哇！Anthropic 深陷法律麻烦！ 他们安装的这款间谍软件，是上市公司在软件领域做过的最糟糕的事情之一。比微软还狠！ 监控用户电脑，跟防止竞争对手“窃取”他们的 AI 根本没关系。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 9,
-      "line": "[榜第9位 · 5.5万 · 政策与安全] Claude桌面端被扒底裤！185项监控遭彻底逆向，连键鼠和IDA都查"
+      "line": "[榜第9位 · 73万 · 资本与算力] 马斯克否认拿英伟达芯片折扣，SpaceX财报却藏着13.7亿美元返利"
     },
     {
-      "title": "440亿美元营收缺口曝光！OpenAI算崩2027年账，1万亿IPO悬了",
-      "summary": "OpenAI给投资人画的2027年1050亿美元营收大饼，按最新增速算下去要硬生生少440亿美元，1万亿美元的IPO估值也让不少投资人打了退堂鼓。ZeroHedge报道指出，截至11月底OpenAI年化运行率500亿美元、当月仅增3%，可要兑现承诺，2027年得连续12个月保持约11%的月增速才行。",
-      "reads": "53万",
-      "ago": "7 小时前",
-      "category": "资本与算力",
+      "title": "FBI介入调查！谷歌最先进AI模型被曝失窃，权重情况不太妙",
+      "summary": "谷歌最先进的AI模型被曝失窃，连FBI都已经下场调查！据《金融时报》报道，FBI正在调查这起被盗事件，转述消息的发帖者更是直言，模型权重情况看来不太妙。",
+      "reads": "7.4万",
+      "ago": "2 小时前",
+      "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "OpenAI今年营收约350亿美元，曾向投资人预期2027年翻三倍至1050亿；即使靠GPT-6.3冲刺12月拿下四季度目标，2027年仍需保持近8%的月增…",
-        "ZeroHedge测算，OpenAI 2027年面临900亿美元算力付款和400亿美元现金消耗；若营收只做到700亿美元（且不IPO），明年底现金将只剩41…",
-        "针对这笔算崩的账，前OpenAI与Midjourney研究员gabriel回应称，症结在于非工程师群体的企业采用率目前还是0%，各大实验室之前严重低估了向非…",
-        "他还吐槽了企业买单不等于真用的现状，坦言自家所有客户手里都有没用完的Claude订阅，但根本不代表他们在用。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "gabriel",
+        "who": "zerohedge",
         "role": "",
-        "said": "@joe_langford 是啊，我们所有客户都有没用完的 Claude 订阅，但这不代表他们真的在用"
+        "said": "*FBI 调查 GOOGLE 最先进 AI 模型被盗事件：FT 看来权重情况不太妙"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 10,
-      "line": "[榜第10位 · 53万 · 资本与算力] 440亿美元营收缺口曝光！OpenAI算崩2027年账，1万亿IPO悬了"
+      "line": "[榜第10位 · 7.4万 · 政策与安全] FBI介入调查！谷歌最先进AI模型被曝失窃，权重情况不太妙"
     },
     {
-      "title": "2037年AI终局后出生年份决定阶层？越努力读书延迟满足，反而越惨",
-      "summary": "AI革命若在2037年达到终局，出生年份将取代天赋和努力，成为决定经济阶层的第一因素。Baseten研究员ali_taha从十年后倒推指出，1965-1975年生人既攒够了40年资本又赶上医疗延长寿命，是最幸运一代；而听话读书、延迟满足的年轻人将失去把人力资本变现的时间窗口——他本人算完这笔账后，唯一做出的实际决定就是放弃读博。",
-      "reads": "4.4万",
-      "ago": "1 小时前",
-      "category": "资本与算力",
+      "title": "OpenAI用Codex配音反重力泳池，GPT-6.3 Astra声景教程上线",
+      "summary": "OpenAI 直接用写代码的 Codex 搞起了全套音效制作，连反重力游泳池的声景都能凭空捏出来。官方开发者账号晒出这套结合声音生成技术与 GPT-6.3 Astra 的新玩法，从单个音效提示词到模拟空间声学一次讲透。想给自己的游戏或视频配乐，现在能直接让声音卡准画面动作了。",
+      "reads": "10万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "1989-1998年生人被归为最不幸群体：以1999年出生的准心外科医生为例，背负债务苦读到2033年执业，仅能工作4年就会被更便宜、更安全的自主手术机器人…",
-        "1999-2015年生人财务结果的方差将创人类历史之最，20岁辍学创办AI YC初创公司与继续苦读十年医学的同龄人，在无法靠劳动换取资本后将面临天壤之别；2…",
-        "2015年后出生的人（例如2020年生、2037年时17岁）反而相对幸运，因为他们对前AI世界几乎没有依附，也未基于旧世界规则做出不可逆的人生决定。",
-        "一旦AI医疗攻克衰老，历史上最富有群体「礼貌地死去」所带来的继承或慈善财富转移机制将消失，有钱人用资本买下翻倍寿命并死死握住资产，会让出生年份的阶层锁定永久…"
+        "官方演示了三个不同场景的声景构建案例，包括反重力游泳池、国际空间站复刻版以及阿尔卑斯山翼装飞行游戏。",
+        "同步公开的教程涵盖编写单个音效提示词、模拟特定空间声学特性，以及将音乐和音效与画面动作同步三大环节。",
+        "这套工作流面向开发者的游戏、视频和虚拟世界项目，官方演示配图直接标明由 Codex 生成所有声音。"
       ],
       "quote": {
-        "who": "ali",
+        "who": "OpenAI Developers",
         "role": "",
-        "said": "@Watercat200 > 那个辍学去创办 AI YC 初创公司的 20 岁年轻人 > 那个还要再读十年书、正在攻读医学的 20 岁年轻人 到了第 X 年，当他们再也无法用劳动换取资本时，两人的财务状况很可能会有天壤之别。"
+        "said": "学习如何为单个音效编写提示词、模拟空间声学，以及将音乐和音效与你自己游戏、视频和世界中的画面动作同步："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 11,
-      "line": "[榜第11位 · 4.4万 · 资本与算力] 2037年AI终局后出生年份决定阶层？越努力读书延迟满足，反而越惨"
+      "line": "[榜第11位 · 10万 · 产品与生态] OpenAI用Codex配音反重力泳池，GPT-6.3 Astra声景教程上线"
     },
     {
-      "title": "黑客圣诞撬开谷歌云测试环境，Gemini 4两版模型代码被拷走",
-      "summary": "12月24日至25日，黑客利用员工凭证潜入谷歌云测试环境，复制了Gemini 4 Carbon和Hydrogen的代码。谷歌证实已阻断访问并联动执法部门，称未波及客户数据与未发布的下一代模型，但暂不确定模型权重是否一并失窃。前几天还有几十名谷歌员工刷屏自夸「RSI」进展，转头内部凭证就遭攻破，社区直呼离谱。",
-      "reads": "4.6万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
+      "title": "单干三周造64平方公里游戏！《天国：拯救2》导演靠Claude自成工作室",
+      "summary": "一个人单干三周，居然攒出64平方公里开放世界RPG！《天国：拯救2》导演 Daniel Vávra 声称正用 Claude AI 配虚幻引擎独立造游戏，昔日耗时数月的森林光照如今 10 分钟搞定。据博主 Pirat_Nation 转述，Vávra 一边自嘲项目是「最粗糙的 AI 垃圾」，一边放话：「我不再在工作室工作了。我现在就是工作室。」",
+      "reads": "14万",
+      "ago": "4 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "谷歌方面同时表示，目前没有迹象显示训练数据遭到访问",
-        "有爆料者嘲讽，谷歌一边做了一堆网络安全模型与防护措施，结果还是栽在员工凭证被黑上",
-        "部分社区观察者担忧，如果连拥有内部前沿模型的谷歌都能被如此轻易入侵并面临权重外泄风险，整个行业的安全防线都堪忧"
+        "Vávra 专门拿《天国：拯救2》的开发周期作对比，称当时耗费数月才攻克的森林光照难题，如今借助 AI 只用了 10 分钟。",
+        "他在与网友互动时强调当前项目完全是「就我一个人」推进，并明确表示自己已不再在传统游戏工作室工作。",
+        "上述 64 平方公里地图规模与开发耗时均来自 Vávra 本人自述，且他自称目前产出仍属「最粗糙的 AI 垃圾」，实际品质尚待观察。"
       ],
       "quote": {
-        "who": "zerohedge",
+        "who": "Pirat_Nation 🔴",
         "role": "",
-        "said": "Google 圣诞节期间被黑：攻击者利用员工凭证带走 Gemini 4 代码"
+        "said": "《天国：拯救2》导演 Daniel Vávra 正用 AI 打造自己的开放世界 RPG。 “我花了大概三周才做到这一步。就我一个人。” 他声称借助 Claude AI 和虚幻引擎，仅用三周就构建了一个 64 平方公里的游戏世界。 他还说，AI 在 10 分钟内搞定了森林光照，而这在《天国：拯救2》开发期间花了几个月。 Vávra 称自己的项目是“最粗糙的 AI 垃圾”，并对一位用户说：“我不再在工作室工作了。我现在就…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 4.6万 · 政策与安全] 黑客圣诞撬开谷歌云测试环境，Gemini 4两版模型代码被拷走"
+      "line": "[榜第12位 · 14万 · 产品与生态] 单干三周造64平方公里游戏！《天国：拯救2》导演靠Claude自成工作室"
     },
     {
-      "title": "不署名不发论文，神秘人甩出99.7GB代码声称攻克大黎曼！MIT已过4项",
-      "summary": "一份高达99.7GB的匿名Lean代码包突现GitHub，无署名也无论文，却直接声称攻克了朗兰兹纲领与大黎曼猜想。MIT数学家Andrew Sutherland已对其中8项证明检查完成4项，目前零拒绝。有爆料者猜测代码风格酷似某位上月曾出手的开发者，背后或藏着传闻中的神秘新模型「model 8」。",
-      "reads": "8.0万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
+      "title": "黑客靠员工凭证拷走Gemini 4代码，谷歌母公司圣诞失窃首报SEC",
+      "summary": "谷歌母公司 Alphabet 在圣诞节期间遭黑客入侵，两款 Gemini 4 模型的代码被人直接拷走。攻击者利用一枚员工凭证，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。这也是 Alphabet 首次就重大网络安全事件向 SEC 提交披露文件。",
+      "reads": "27万",
+      "ago": "6 小时前",
+      "category": "政策与安全",
       "source": "新智元",
-      "bullets": [
-        "验证截图显示当前进度为「GLn朗兰兹验证：8项检查4项通过」，截至发帖时暂无被拒记录。",
-        "爆料者在互动中将幕后模型猜测为「model 8」，并称其代码风格与某位上月出手的开发者相似。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Lumina",
+        "who": "unusual_whales",
         "role": "",
-        "said": "@0xdominus 是啊，我也这么猜，应该是 model 8 那类东西"
+        "said": "突发：Alphabet（$GOOGL）称，圣诞节期间黑客窃取了其两款 Gemini AI 模型的代码，这是该公司首次就重大网络安全事件向 SEC 提交文件。 攻击者利用员工凭证复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 8.0万 · 模型与能力] 不署名不发论文，神秘人甩出99.7GB代码声称攻克大黎曼！MIT已过4项"
+      "line": "[榜第13位 · 27万 · 政策与安全] 黑客靠员工凭证拷走Gemini 4代码，谷歌母公司圣诞失窃首报SEC"
     },
     {
-      "title": "黑客真当圣诞礼物收了！谷歌紧急向SEC报备，Gemini 4双模型代码遭窃",
-      "summary": "12月24至25日，黑客利用员工凭证漏洞潜入谷歌云测试环境，拷走了Gemini 4 Hydrogen和Carbon的代码副本。谷歌已阻断访问并与执法部门合作，同时在SEC 8-K第1.05项下向投资者披露。目前未发现用户、训练数据或未发布模型被访问，但模型权重是否被窃仍未确定。",
-      "reads": "3.9万",
-      "ago": "1 小时前",
+      "title": "黑客凭员工账号连闯两天，谷歌向SEC自曝Gemini 4双模型代码被窃",
+      "summary": "黑客在12月24日至25日凭员工凭证潜入谷歌云测试服务器，复制了Gemini 4 Carbon与Hydrogen的代码。谷歌向SEC提交正式泄露通知时，仅称「没有发现模型被篡改的迹象」，未提权重是否安全。OpenAI语音负责人Ananth直言谷歌险些完蛋，若失窃的是Neon或未发布模型，对手足以借此实现架构代际跨越。",
+      "reads": "12万",
+      "ago": "5 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "谷歌依据SEC 8-K表格第1.05项提交披露，意味着此次黑客攻击的严重程度已达到必须告知投资者的级别。",
-        "有爆料推测，尽管报道只称黑客拿到了代码副本，但他们也有可能一并拿走了模型权重。"
+        "谷歌在SEC文件中将此次入侵定性为「重大」网络安全事件，Ananth认为若非事态严重，谷歌不会提交正式披露通知。",
+        "Ananth指出，一旦模型权重外泄，攻击者便可修改模型、移除安全层并在本地运行，其他实验室也能借此优化架构。",
+        "由于谷歌声明仅排除模型被篡改而未确认权重安全，已引发开发者社区对模型权重可能遭窃的担忧。"
       ],
       "quote": {
-        "who": "J A Z I I",
+        "who": "Ananth",
         "role": "",
-        "said": "谷歌这次泄露比我们想的更严重 团队已在 SEC 8-K 表格第 1.05 项下提交披露，这基本上意味着黑客攻击严重到投资者必须知情 报道称黑客拿到了“代码副本”，但看起来他们可能也拿到了模型权重"
+        "said": "@zahidangeless 好久没见到这么有 AI 味的回复了"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 3.9万 · 政策与安全] 黑客真当圣诞礼物收了！谷歌紧急向SEC报备，Gemini 4双模型代码遭窃"
+      "line": "[榜第14位 · 12万 · 政策与安全] 黑客凭员工账号连闯两天，谷歌向SEC自曝Gemini 4双模型代码被窃"
     },
     {
-      "title": "大环境不好也要买！摩根大通2027科技首选出炉，芯片直接占了7席",
-      "summary": "即便预判2027年宏观和政策环境充满挑战，摩根大通还是抛出了科技板块首选名单：芯片一口气挑了7只，互联网则锁定Meta、亚马逊和谷歌。金融账号unusual_whales披露了这份投行观点清单，博通、新思科技与科磊等芯片产业链标的均在其中。",
-      "reads": "8.1万",
+      "title": "收购尽调翻出「滑稽经济」：60亿美元初创客户全是无营收同行",
+      "summary": "售价50亿到60亿美元的初创公司，翻开客户名单，付钱的居然全是其他初创公司。Databricks CEO Ali Ghodsi 在 CNBC 访谈中透露，公司评估收购标的时频频撞见这种「滑稽经济」：今年 VC 往初创生态砸下1万亿美元，结果付钱的客户自己既没营收也没商业模式。",
+      "reads": "5.3万",
       "ago": "3 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "芯片领域共7只个股入选，包括博通（AVGO）、德州仪器（TXN）、亚德诺（ADI）、科磊（KLAC）、新思科技（SNPS）、Allegro MicroSys…",
-        "互联网领域共有3家公司入选，分别为Meta（META）、亚马逊（AMZN）和谷歌（GOOGL）。",
-        "该名单为摩根大通针对2027年宏观与政策挑战背景提出的投行板块首选观点。"
+        "评论人 Ed Zitron 转发该访谈片段并调侃，称这种「初创互为客户」的现象同样适用于 Anthropic 和 OpenAI。"
       ],
       "quote": {
-        "who": "unusual_whales",
+        "who": "Ed Zitron",
         "role": "",
-        "said": "摩根大通认为 2027 年宏观和政策环境充满挑战，但这是它的首选科技股： 芯片：$AVGO $TXN $ADI $KLAC $SNPS $ALAB $MKSI 互联网：$META $AMZN $GOOGL"
+        "said": "哇，这正是我一直想要的，哈哈，只不过这也适用于 Anthropic 和 OpenAI"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 8.1万 · 资本与算力] 大环境不好也要买！摩根大通2027科技首选出炉，芯片直接占了7席"
+      "line": "[榜第15位 · 5.3万 · 资本与算力] 收购尽调翻出「滑稽经济」：60亿美元初创客户全是无营收同行"
     },
     {
-      "title": "师生私下开玩笑也被卖？Snapchat AI被曝直接向FBI告密",
-      "summary": "学生和老师私下开的玩笑，被曝直接遭 Snapchat 的 AI 功能举报给了 FBI。Joe Rogan 对此表示震惊，直言「他们就是这么搞我们的」，外媒 zerohedge 也报道了这一风波。AI 监控私人对话并主动上报执法机构的做法，也让用户隐私和 AI 安全边界再次受到质疑。",
-      "reads": "3.0万",
-      "ago": "1 小时前",
+      "title": "打游戏还要顺便给模型打工？索尼PlayStation被曝悄悄塞条款拿用户训AI",
+      "summary": "买台游戏机，到头来自己反倒成了训练素材。索尼被曝在PlayStation服务条款中悄悄塞入新条款，允许其利用用户数据来训练AI。据zerohedge报道，这条新规被形容为「令人不寒而栗」，报道还用「PlayedStation」反讽玩家反被收割，引发了对用户隐私与数据边界的关注。",
+      "reads": "5.2万",
+      "ago": "3 小时前",
       "category": "政策与安全",
       "source": "新智元",
       "bullets": [],
       "quote": {
         "who": "zerohedge",
         "role": "",
-        "said": "“他们就是这么搞我们的”：Rogan 震惊，Snapchat 的 AI 把学生和老师私下开的玩笑举报给了 FBI"
+        "said": "PlayStation：索尼悄悄塞进一条令人不寒而栗的条款，允许他们拿你训练 AI"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 3.0万 · 政策与安全] 师生私下开玩笑也被卖？Snapchat AI被曝直接向FBI告密"
+      "line": "[榜第16位 · 5.2万 · 政策与安全] 打游戏还要顺便给模型打工？索尼PlayStation被曝悄悄塞条款拿用户训AI"
     }
   ],
   "board_count": 16,
