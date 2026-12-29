@@ -3,65 +3,351 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-29 08:59:52 +0800",
+  "fetched_at": "2026-12-29 16:11:23 +0800",
   "today": "12/29",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "不用Xcode！OpenAI让iPhone直接手搓iOS应用，聊天旁就能试玩",
-      "summary": "不用配Xcode，现在掏出iPhone就能在聊天框里直接「手搓」iOS应用并实时试玩。OpenAI开发者官方宣布，Codex Cloud现支持在手机或桌面端构建iPhone与iPad应用，并在聊天旁实时交互迭代。连编程近20年的OpenAI总裁Greg Brockman也感叹，自己还是头一回在手机上做出iOS应用。",
-      "reads": "196万",
-      "ago": "29 分钟前",
+      "title": "「本来想发间谍软件」，OpenAI却给Codex连送两天重置",
+      "summary": "OpenAI 刚给 Codex 放出一轮额度重置，转头又预告明天还要再来一次。Codex 与 ChatGPT 负责人 Tibo 先用「本来想发布点间谍软件，但还是按剧本走」调侃，确认太平洋时间下午 4 点前上线重置，随后又回复确认明天继续重置。社区调侃这是给 Anthropic「竖中指」，也有用户顺势求别再被路由到 GPT-5.6 Luna。",
+      "reads": "348万",
+      "ago": "43 分钟前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "该功能目前面向ChatGPT Plus、Pro和Business订阅用户开放，在Codex中选择云环境即可开始构建。",
-        "用户可在对话中随时追加功能并即时测试，演示界面展示了在滑雪游戏里输入「Add backflips」后直接交互体验的过程。",
-        "彭博记者Mark Gurman借此回怼曾说他「疯了」的「独立分析师」，称自己早就预言iOS需为AI重构、vibe coding和Skydive才是未来，并讽…",
-        "开发者Theo - t3.gg转发互动，让Grok帮他翻出几个月前自己在T3 Code iOS应用中演示控制iOS模拟器的旧推文。"
+        "OpenAI 开发者体验团队的 dominik kundel 转发了明日继续重置的预告，喊话开发者趁机「去造梦想中的东西，或者去测试 Skydive」。",
+        "有社区用户在相关讨论中晒出由 Astra 6.3 生成的壁纸，称完全由代码和数值数据渲染出 1000 万个椭圆，渲染时无需外部图像、纹理或 AI。",
+        "不少海外 AI 社区用户借机嘲讽 Anthropic，直言一觉醒来看到这波操作「简直成了个笑话」。"
       ],
       "quote": {
-        "who": "Theo - t3.gg",
+        "who": "dominik kundel",
         "role": "",
-        "said": "等等，他们把 SwiftUI 编译成 wasm 来绕过 TOS？？？笑死我了，太牛了！"
+        "said": "Codex 又要重置了！去把你梦寐以求的东西做出来，或者去试试 Skydive！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 196万 · 产品与生态] 不用Xcode！OpenAI让iPhone直接手搓iOS应用，聊天旁就能试玩"
+      "line": "[榜第1位 · 348万 · 产品与生态] 「本来想发间谍软件」，OpenAI却给Codex连送两天重置"
     },
     {
-      "title": "谷歌Antigravity本月第四次重置配额，今天烧完明天照样回满",
-      "summary": "圣诞刚过完，谷歌 Antigravity 又给全体用户把 Gemini 配额直接拉满了，而且原有每周刷新时间纹丝不动——今天把额度烧光，明天到点照样满血复活。负责人 Varun Mohan 表示，这是为了在年底前用测试代号 Neon 和 Helium 再推大家一把；算上 12 月 1 日、6 日和 25 日，这已是单月第四次全员重置。",
-      "reads": "40万",
-      "ago": "1 小时前",
+      "title": "OpenAI让iPhone直接造iPhone应用，不用Xcode边聊边改",
+      "summary": "不用 Mac 也不用配 Xcode，现在直接掏出 iPhone 聊天就能做出一个可交互的 iOS 应用。OpenAI 开发者官方宣布 Codex Cloud 上线移动端与桌面端 iOS 应用构建及实时预览功能，支持边聊边改。连编程近 20 年从未做过 iOS 应用的 OpenAI 总裁 Greg Brockman，今天也用手机做出了自己的第一个。",
+      "reads": "421万",
+      "ago": "3 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "据社区梳理，本月前三次全员重置分别对应 12 月 1 日精简模型列表、12 月 6 日周活突破 500 万以及 12 月 25 日圣诞节。",
-        "Antigravity 同步上线 iOS 和 Android 移动端，支持远程与本地实例切换、语音输入启动 /swarm、追踪实时子智能体与产物，并能直接从…",
-        "Antigravity 桌面端现已支持 30 种语言本地化，启动时自动匹配系统语言（含简繁体中文、日韩语等），可在「设置 > 外观 > 语言」中免重启切换。",
-        "所有用户现可直接从托管在 Google Cloud 上的远程智能体部署应用，Varun Mohan 称会向分享最酷应用的开发者送出节日礼物。"
+        "支持 iPhone 和 iPad 应用开发，目前向 ChatGPT Plus、Pro 及 Business 订阅用户开放，在 Codex 中选择云环境即可开…",
+        "用户在聊天框输入自然语言或追加指令（如演示中给滑雪游戏加上「后空翻」按钮），就能在界面旁实时交互预览并随时迭代。",
+        "Anthropic 的 Claude Code 团队成员 Thariq 指出，该功能使用了浏览器内的 iOS 兼容运行时，从而免去了本地配置 Xcode 的…",
+        "彭博记者 Mark Gurman 借此反讽此前质疑「iOS 需为 AI 重构、vibe coding 才是未来」的分析师，称等苹果未来在 WWDC 批准类似…"
       ],
       "quote": {
-        "who": "宝玉",
+        "who": "Thariq",
         "role": "",
-        "said": "如果你 Token 用不完的话，可以用它把播客视频转成文字稿"
+        "said": "这用的是浏览器里的 iOS 兼容运行时，所以你根本不用碰 Xcode——简直离谱"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 40万 · 产品与生态] 谷歌Antigravity本月第四次重置配额，今天烧完明天照样回满"
+      "line": "[榜第2位 · 421万 · 产品与生态] OpenAI让iPhone直接造iPhone应用，不用Xcode边聊边改"
+    },
+    {
+      "title": "不止查电脑！Anthropic致歉承认Claude手机端也收了用户数据",
+      "summary": "Claude 桌面端隐蔽设备检测刚撤下，Anthropic 便公开致歉承认代码越界，还自爆 iOS 和 Android 版也收集了部分用户数据。Addy Osmani 称已对全员关闭测试并删除数据，手机端代码将在后续更新移除。不过社区仍不买账，直斥这是逆向抓包后的公关止损，甚至呼吁把 Claude harness 也开源。",
+      "reads": "65万",
+      "ago": "40 分钟前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "Addy Osmani 承认「系统指纹检查」本应更透明、代码范围超出了必要限度，称人类决策失误导致变更以错误方式上线，公司正加强发布前审查。",
+        "据社区报道，被撤下的隐藏模块名为 Umber Finch，原本用于排查转卖账号，此前被指可查询 136 项硬件与安全设置细节，并统计 5 秒内按键和鼠标事件…",
+        "Anthropic 方面强调并未读取用户输入的任何内容，目前已关闭面向所有用户的防欺诈设备检测，并将赢回信任列为新年首要任务。",
+        "研究员 Nadim Kobeissi 批评该模块已被逆向工程拆解，指责致歉帖是在淡化其实际能力；Databricks 的 Yuchen Jin 则建议效仿…"
+      ],
+      "quote": {
+        "who": "Haider.",
+        "role": "",
+        "said": "放轻松，Anthropic 是好人 他们只是想看看你跑的是什么硬件、硬盘有没有加密、用没用 VPN 全是为了你的安全，记住，只有心里有鬼才需要隐私 再说了，开源太危险了"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 65万 · 政策与安全] 不止查电脑！Anthropic致歉承认Claude手机端也收了用户数据"
+    },
+    {
+      "title": "谷歌本月第4次重置Antigravity配额，圣诞刚领完年底又回满",
+      "summary": "圣诞额度才发完四天，Antigravity 全员的 Gemini 配额又一次原地回满，而且原有每周刷新时间完全不动，相当于短时间内直接白拿双倍用量。Google AI Studio 高管 Varun Mohan 宣布这次年底加餐旨在推动 Neon 和 Helium 的使用，这也是谷歌本月第四次给全体用户重置额度。",
+      "reads": "114万",
+      "ago": "5 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "谷歌本月此前已在 12 月 1 日（精简模型列表）、12 月 6 日（周活突破 500 万）和 12 月 25 日（圣诞节）三次重置配额，本次额外重置不影响…",
+        "Antigravity 同步上线 iOS 和安卓移动应用，支持在手机上通过远程控制切换本地与远程实例、用语音输入启动 /swarm、追踪实时子智能体与产物…",
+        "Antigravity 桌面端现已本地化支持 30 种语言，启动时自动匹配系统语言（含简体中文、繁体中文、日语、韩语等），可在「设置 > 外观 > 语言」中…",
+        "所有用户现可直接从托管在 Google Cloud 上的远程智能体部署应用，Varun Mohan 还表示会向构建并分享最酷应用的用户送出礼物。"
+      ],
+      "quote": {
+        "who": "AshutoshShrivastava",
+        "role": "",
+        "said": "@_mohansolo 太感谢了……现在也把新模型给我们吧 😂"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 114万 · 产品与生态] 谷歌本月第4次重置Antigravity配额，圣诞刚领完年底又回满"
+    },
+    {
+      "title": "Model Y跑8500英里零碰撞，汽车编辑对FSD上瘾，马斯克：就是这么好",
+      "summary": "开着 Model Y 跑了约 8500 英里后，MotorTrend 编辑 Ed Loh 直言自己对特斯拉 FSD「上瘾」了，全程无严重事故、无硬接管、零碰撞、零违章。在他看来，这是北美在售唯一能从家门口出发并停回的真点到点系统，马斯克随后也转发力挺「它就是这么好」。",
+      "reads": "96万",
+      "ago": "7 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "复杂路况实测覆盖雾天、倾盆暴雨、拉斯维加斯市中心施工区，以及没有车道线的土路。",
+        "对比其他在售车型，Ed Loh 指出福特、通用、现代和宝马的系统仍仅限于已建图的高速公路。",
+        "系统可学习驾驶者的日常习惯，自动挑选家、办公室或冲浪点等常用目的地。",
+        "面对摩托车、车道偏移车辆、行人和动物时，FSD 能做出流畅且细微的车道内微调。"
+      ],
+      "quote": {
+        "who": "Elon Musk",
+        "role": "",
+        "said": "它就是这么好"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 96万 · 产品与生态] Model Y跑8500英里零碰撞，汽车编辑对FSD上瘾，马斯克：就是这么好"
+    },
+    {
+      "title": "SpaceX被曝享英伟达折扣与优先供货，马斯克：据我所知价格和大家一样",
+      "summary": "马斯克公开反驳SpaceX在英伟达拿折扣和优先供货的说法，不过他在回复里加了句「据我所知」作保留，称英伟达统一定价很严格。此前《纽约时报》报道，SpaceX有望在2027年买下约2500亿美元英伟达芯片，近期返利更超过其余客户总和。他还顺手确认双方正合作开发VR的Starmind版本，并称这本就是公开信息。",
+      "reads": "9.1万",
+      "ago": "1 小时前",
+      "category": "资本与算力",
+      "source": "新智元",
+      "bullets": [
+        "《纽约时报》报道还称，英伟达为SpaceX提供了更快的交付速度及组件的优先访问权。",
+        "这笔预计约2500亿美元的2027年芯片采购额，约占英伟达预计销售额的三分之一。",
+        "马斯克在X平台回复Yahoo Finance相关内容时做出上述回应，原话称SpaceX支付的价格「和其他人一样」。"
+      ],
+      "quote": {
+        "who": "Fireside Alpha",
+        "role": "",
+        "said": "突发：Elon Musk 称 SpaceX 向 Nvidia 支付的“价格和其他人一样”，反驳了《纽约时报》关于 Nvidia 给 SpaceX 提供折扣和优先访问权的报道 Musk：“Nvidia 在统一定价方面非常严格。” 《纽约时报》报道称，Nvidia 给 SpaceX 提供折扣、更快的交付速度以及组件的优先访问权，且 SpaceX 在最近几个季度的返利超过了所有其他 Nvidia 客户的总和 《纽约时报》称…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 9.1万 · 资本与算力] SpaceX被曝享英伟达折扣与优先供货，马斯克：据我所知价格和大家一样"
+    },
+    {
+      "title": "夫妻用OpenAI Astra 6.3做出3D皮划艇游戏，14小时4192人试玩",
+      "summary": "一款名为 Last Light 的 3D 动作冒险皮划艇游戏，上线仅 14 小时就吸引了 4,192 人试玩。开发者 AshutoshShrivastava 表示，这款游戏由他和妻子借助 Perplexity Computer 与 OpenAI Astra 6.3 共同打造。他直呼 Astra 6.3 是目前游戏和 3D 领域最强模型，并透露正在扩充游戏剧情。",
+      "reads": "6.3万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "AshutoshShrivastava 特别称赞 Perplexity 框架处理长周期任务的能力，认为它与 Astra 6.3 搭配在 3D 制作和游戏开发…",
+        "在与网友互动时，开发者两次看好 2027 年的前景，直言「2027 年将是 AI 游戏之年」，AI 辅助游戏开发将迎来爆发。"
+      ],
+      "quote": {
+        "who": "AshutoshShrivastava",
+        "role": "",
+        "said": "发布仅 14 小时，就有 4,192 人试玩了这款游戏。 太疯狂了！看到这么多人喜欢真的超开心。谢谢大家来体验！ 如果你还没试过，快去玩玩看！ 我也在扩充剧情线。更多更新即将上线！"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 6.3万 · 模型与能力] 夫妻用OpenAI Astra 6.3做出3D皮划艇游戏，14小时4192人试玩"
+    },
+    {
+      "title": "Anthropic被曝靠免费开源工具申专利，反手把原作者拦在Claude门外",
+      "summary": "一边白用别人的免费开源工具挖出新酶申专利，一边却在Claude里把原作者的疫苗设计提问直接停掉。社交平台有爆料称，Anthropic借首尔国立大学教授Martin Steinegger开发的Foldseek发现新DNA切割酶家族FRIDGE并提交临时专利，而他9月申请的Claude研究员权限至今仍未获批。",
+      "reads": "25万",
+      "ago": "4 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "爆料贴转述Steinegger原话称：「Anthropic可以自由使用我们的工具研究病毒蛋白，我们经常无法使用他们的工具做同样的事。」",
+        "被Claude暂停的是Steinegger本人的疫苗设计提示词，其实验室9月申请的是Anthropic「经审核研究员访问权限」。",
+        "相关爆料在社交平台引发转发调侃，有评论者反讽Anthropic「真是一家好公司」。"
+      ],
+      "quote": {
+        "who": "Brian Roemmele",
+        "role": "",
+        "said": "瞧瞧，又是 Anthropic。 他们真是家好公司。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 25万 · 政策与安全] Anthropic被曝靠免费开源工具申专利，反手把原作者拦在Claude门外"
+    },
+    {
+      "title": "Grok Bot年费800美元太劝退，300美元套餐Token根本不够烧",
+      "summary": "Grok Bot多智能体功能确实能打，但一年800美元的定价实在太贵，300美元年费套餐给的Token量又基本不够用。科技记者Mark Gurman在X上公开吐槽，自己跑着7个智能体，300美元档用得太快，若不赶紧改，Grok Bot用量很快就会落后于便宜得多的Dots和Muse。",
+      "reads": "5.4万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Mark Gurman表示非常看好Grok Bot的多智能体表现，甚至期待其他产品也能尽快跟进，但明确拒绝800美元年费，称自己乐意掏的是300美元。",
+        "在回应马斯克等人的讨论时，他进一步表示自己有能力搞定相关配置，核心诉求只是300美元套餐不该这么快耗尽。"
+      ],
+      "quote": {
+        "who": "Mark Gurman",
+        "role": "",
+        "said": "@elonmusk @owendesign 我肯定能搞定。我这边有 7 个 AI 智能体。我只是觉得 300 美元的套餐不该这么快就用完。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 5.4万 · 产品与生态] Grok Bot年费800美元太劝退，300美元套餐Token根本不够烧"
+    },
+    {
+      "title": "不用再背长提示词了！Gemini上线一键换画风，传图敲@就能套预设",
+      "summary": "改图终于不用死磕一长串打光和胶片提示词了，Google Gemini 在「+」菜单里的「Images」标签页或「Create images」上线新功能，传图就能直接换上全新美学风格。官方称这一功能无需复杂提示词；另有用户补充该玩法基于 Nano Banana 3，目前已放出 15 种现成风格。",
+      "reads": "3.9万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "网友实测补充的操作方式为进入「Images」标签页或「Create images」，上传图片后输入「Restyle」再敲「@」即可直接选取预设。",
+        "目前流出的 15 种现成风格包括复古录像带、低多边形 3D、运动模糊大片和火漆印章等，省去手动调整胶片颗粒与打光词的繁琐步骤。",
+        "发帖实测者表示，目前仍需观察真人照片一键套用这些预设画风后，人物面部特征是否会出现崩坏。"
+      ],
+      "quote": {
+        "who": "LeoChenX",
+        "role": "",
+        "said": "@hodu382759 看看视频里有没有"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 3.9万 · 产品与生态] 不用再背长提示词了！Gemini上线一键换画风，传图敲@就能套预设"
+    },
+    {
+      "title": "Keras之父断言：深度学习终将消亡，符号学习才是AI最优解",
+      "summary": "一手打造深度学习框架 Keras 的 François Chollet，直接给深度学习「判了死刑」。他发文断言，深度学习及所有基于梯度的参数化学习终将消亡，取而代之的符号学习才是「最优 AI」。他同时预测，这一转向会让数据和算力效率提升数个数量级，AI 硬件也将逐步走向高度专用化并远离 GPU。",
+      "reads": "14万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "被追问底层架构时，Chollet 明确表示依然由其他符号模型支撑，未来将是「从头到尾全由符号模型贯穿」。",
+        "他指出不同类型算力的相对价值会改变，即便不考虑符号学习，AI 硬件长期来看也会越来越专用化并逐渐脱离 GPU。"
+      ],
+      "quote": {
+        "who": "François Chollet",
+        "role": "",
+        "said": "@chessninja 不同类型算力的相对价值会变。即使没有 SL，我也预计 AI 硬件会越来越专用化，并逐渐脱离 GPU"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 14万 · 模型与能力] Keras之父断言：深度学习终将消亡，符号学习才是AI最优解"
+    },
+    {
+      "title": "高优先级审核干等5天，苹果又用两条新规卡死开源AI应用T3 Code",
+      "summary": "开源 AI 应用 T3 Code 获批高优先级审核后干等 5 天，刚解决此前的商标乌龙，又被苹果用两条新规拦下发布。开发者 Theo 吐槽，所谓「后台音频权限」是给智能体视频做画中画，「披露第三方 AI」更是用户自选而非应用收集。他直呼开源应用该有独立审核通道，现在能推更新全靠 React Native。",
+      "reads": "7.9万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "12 月 23 日下午 1:31 收到苹果整改通知并被要求 12 月 30 日前完成修改，团队 45 分钟内提交修复版本，1 小时后申请高优先级审核获批",
+        "针对「后台音频播放权限」指控，Theo 解释该权限仅用于播放 AI 智能体找到或制作的视频并支持画中画功能",
+        "针对「披露第三方 AI 提供商」要求，Theo 反驳称应用并未主动外传数据，具体发往哪家提供商完全由用户自行选择"
+      ],
+      "quote": {
+        "who": "Theo - t3.gg",
+        "role": "",
+        "said": "@zeeg 哎，zeeg 又输了一局。 我们现在还能给用户推送更新，全靠用了 React Native。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 7.9万 · 产品与生态] 高优先级审核干等5天，苹果又用两条新规卡死开源AI应用T3 Code"
+    },
+    {
+      "title": "Google下周起收紧Android侧载，未验证开发者应用安装得等24小时",
+      "summary": "Google 将从下周起逐步收紧 Android 侧载，未注册开发者的应用在安装时将面临特殊流程，甚至要等上 24 小时。有 KOL 在 X 平台发帖称，这项新规最终还会覆盖第三方应用商店和网站下载的 APK，Google 方面表示此举是为了提升系统安全性、减少恶意软件。",
+      "reads": "6.1万",
+      "ago": "3 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "新规要求开发者先注册应用并完成身份验证，下周起开始逐步推行",
+        "政策最终将延伸至第三方应用商店以及直接从网页下载的 APK 安装包",
+        "未注册开发者的应用仍可走特殊安装流程，但需包含 24 小时的等待期"
+      ],
+      "quote": {
+        "who": "Pirat_Nation 🔴",
+        "role": "",
+        "said": "Android 即将让侧载变得困难得多。 从下周开始，Google 将逐步推出新规，要求开发者注册应用并验证身份。 这一变化最终将覆盖第三方应用商店以及从网站下载的 APK。未注册开发者的应用将需要特殊的安装流程，包括 24 小时的等待期。 Google 表示，目标是让 Android 更安全，减少恶意软件"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 6.1万 · 产品与生态] Google下周起收紧Android侧载，未验证开发者应用安装得等24小时"
+    },
+    {
+      "title": "Anthropic回应Claude监控风波：零道歉，称只是「防欺诈测试」",
+      "summary": "面对Claude「间谍软件」争议，Anthropic首次回应却零道歉，将其定性为「欺诈预防测试」，称仅在不到10%的个人桌面账户运行。据开发者hesamation披露，官方确认收集了硬件标识符、杀毒软件状态和VPN使用情况，似乎也从iOS和安卓端收集了数据。Gary Marcus痛批其「傲慢、迟钝且卑鄙」。",
+      "reads": "6.8万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "hesamation直言信任桥梁已「烧成灰烬」，质疑Anthropic在用户发现前一言不发、事后若无其事，担忧其还会打着「安全」旗号做出什么事。",
+        "hesamation补充称Anthropic似乎也从iOS和Android应用收集了数据，但并未说明具体收集了哪些内容。"
+      ],
+      "quote": {
+        "who": "Gary Marcus",
+        "role": "",
+        "said": "傲慢、迟钝、卑鄙"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 6.8万 · 政策与安全] Anthropic回应Claude监控风波：零道歉，称只是「防欺诈测试」"
     },
     {
       "title": "OpenAI明年账算崩了！营收恐差440亿美元，万亿IPO让投资人打退堂鼓",
       "summary": "OpenAI向投资人画下的2027年1050亿美元营收大饼，眼看要算崩了。据ZeroHedge披露，其11月底年化营收运行率仅500亿美元且当月只涨3%，按此趋势明年营收预计只有610亿美元，直接差出440亿美元缺口，已让投资者对1万亿美元IPO望而却步。",
-      "reads": "21万",
-      "ago": "2 小时前",
+      "reads": "46万",
+      "ago": "9 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -79,296 +365,32 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 21万 · 资本与算力] OpenAI明年账算崩了！营收恐差440亿美元，万亿IPO让投资人打退堂鼓"
-    },
-    {
-      "title": "Anthropic承认了，Claude桌面版曾悄悄检查部分用户电脑",
-      "summary": "Anthropic 确认，Claude Desktop 曾对部分用户的电脑进行未披露检查，收集了硬件、网络和系统数据。这一确认消息由金融资讯账号在 X 上转述发布。",
-      "reads": "21万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "突发：Anthropic（$ANT）确认，Claude Desktop 曾对部分用户的电脑进行未披露的检查，收集硬件、网络和系统数据。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 21万 · 政策与安全] Anthropic承认了，Claude桌面版曾悄悄检查部分用户电脑"
-    },
-    {
-      "title": "用iPhone聊天就能手搓App！OpenAI Codex上线免Xcode实时预览",
-      "summary": "OpenAI 的 Codex 现在可以直接在 iPhone 上「手搓」应用了。用户无需配置 Xcode 环境，只要在聊天里描述想要的 App，就能直接生成并实时测试、微调预览效果。该功能目前已向 ChatGPT Plus、Pro 和 Business 订阅用户开放。",
-      "reads": "17万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "刚刚：你现在可以用 OpenAI 的 Codex 在 iPhone 上构建和预览 iPhone 应用。 只需描述你想要的应用，然后在聊天中直接测试和调整实时预览，无需设置 Xcode。该功能已向 ChatGPT Plus、Pro 和 Business 用户开放。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 17万 · 产品与生态] 用iPhone聊天就能手搓App！OpenAI Codex上线免Xcode实时预览"
-    },
-    {
-      "title": "AI网络入侵4个月飙到91倍，美军上将联手Salesforce催换加密",
-      "summary": "11月AI辅助网络入侵数量直接飙到7月的91倍，人类正用AI以机器速度探测并利用系统漏洞。按CrowdStrike最新监测，威胁正以前所未有的速度加速；Salesforce CEO Marc Benioff与美国海军上将Samuel Paparo随即在《时代》杂志联名发布五步框架，呼吁政企火速转向下一代加密标准。",
-      "reads": "11万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "Benioff强调最大转变在于「加密敏捷性」，对手如今就在收集加密数据以图日后解密，机构必须在几天而非几年内具备切换算法的能力",
-        "这套五步框架面向从水务局、诊所到银行和运营商的各类领导层，旨在保护关键基础设施并为潜在系统故障做准备",
-        "框架前两步要求高层亲自对网络安全负责，并指定一名问责负责人夯实基础防线",
-        "第三、四步要求梳理全部加密机制与第三方依赖，并以真正的敏捷性转向后量子加密与AI防御"
-      ],
-      "quote": {
-        "who": "The Kobeissi Letter",
-        "role": "",
-        "said": "AI 驱动的网络威胁正以前所未有的速度加速： 11 月，CrowdStrike 检测到的 AI 辅助网络入侵数量是 7 月的 91 倍。 现在，Salesforce CEO Marc Benioff 和美国海军上将 Samuel Paparo 呼吁政府和企业领导层加速向下一代加密标准过渡。 两人概述了一个 5 步框架，以保护关键基础设施并为潜在的系统故障做准备。 2027 年将是网络安全之年。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 11万 · 政策与安全] AI网络入侵4个月飙到91倍，美军上将联手Salesforce催换加密"
-    },
-    {
-      "title": "扫用户设备被开发者抓包，Anthropic禁用Claude桌面版隐藏模块",
-      "summary": "Anthropic 禁用了 Claude Desktop 中一个名为「Umber Finch」的隐藏模块，此前开发者发现它能扫描用户设备。据金融信息账号转述，Anthropic 回应称这原本是一次用于检测账号农场的测试。",
-      "reads": "11万",
-      "ago": "4 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "Anthropic 禁用了 Claude Desktop 中一个名为“Umber Finch”的隐藏模块，此前开发者发现该模块可以扫描用户设备。 Anthropic 表示，这原本是一个用于检测账号农场的测试。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 11万 · 政策与安全] 扫用户设备被开发者抓包，Anthropic禁用Claude桌面版隐藏模块"
-    },
-    {
-      "title": "用户让Claude自查电脑，50秒揪出隐藏扫描器！测试关了，文件却还留在本地",
-      "summary": "Claude Desktop 被曝内置名为 Umber Finch 的加密设备检查模块，离线测试会执行 153 次系统查询并生成 136 个字段的报告。Anthropic 工程师 Addy Osmani 回应称，这是为打击账号农场和转售做的测试，未读取聊天记录且已关闭。但有用户实测文件目前仍留在本地，社区批评声浪不断，部分安全研究员已转向别家。",
-      "reads": "43万",
-      "ago": "8 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "该模块在 Windows 离线测试中采集的 136 个字段涵盖硬件 ID、主板 BIOS 信息、本地监听端口、Clash 与 Sing-box 代理特征、虚…",
-        "umber-finch.bin 文件本身处于锁定状态，密钥需在用户登录后从 Anthropic 服务器获取；Windows 用户可通过 PowerShell…",
-        "有用户让 Claude 搜索自家 App，50 秒即在本地定位到该扫描器，虽未发现其在设备上的运行痕迹，但文件依然留在电脑里。",
-        "公开披露的清单还显示，Claude Code 命令行版存在另一套数据采集逻辑，涉及设备与账号 ID、工作目录完整路径、Git 分支与用户名、近期提交记录及自…"
-      ],
-      "quote": {
-        "who": "Chubby♨️",
-        "role": "",
-        "said": "一些研究人员已经开始从 Anthropic 转向其他 AI 服务商，其中甚至包括那些在 AI 安全领域本可能是 Anthropic 最坚定盟友的人。 这波反弹是因为 Claude Opus 5.6 的新安全限制封锁的研究任务范围比预期广得多。考虑到今天的间谍软件事件，这种情况大概率还会持续。来源：The Information"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 43万 · 政策与安全] 用户让Claude自查电脑，50秒揪出隐藏扫描器！测试关了，文件却还留在本地"
-    },
-    {
-      "title": "PlayStation新隐私政策被曝拿个人数据训AI，用户根本没法退出",
-      "summary": "索尼 PlayStation 新隐私政策被曝直接给自家 AI 训练开绿灯，不仅允许动用用户的个人数据，而且连「选择退出」的选项都没留。这一条款动向由 Kalshi 账号在 X 上曝出。",
-      "reads": "4.0万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "PlayStation 的新隐私政策允许 Sony 利用你的个人数据训练 AI，且无法选择退出"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 4.0万 · 政策与安全] PlayStation新隐私政策被曝拿个人数据训AI，用户根本没法退出"
-    },
-    {
-      "title": "576台英伟达AI服务器被指非法转移，新加坡正式起诉Megaspeed",
-      "summary": "576台英伟达AI服务器涉嫌被非法转移，新加坡已正式起诉Megaspeed，涉案金额达1.6184亿美元。这家曾因英伟达相关丑闻受到关注的企业，接下来还需继续出庭应讯。",
-      "reads": "2.7万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "TechCrunch指出，此次新加坡对Megaspeed的起诉独立于美国的出口调查之外。",
-        "涉案设备为内含英伟达芯片的服务器，估值约1.62亿美元，目前指控尚未经法庭最终判决。"
-      ],
-      "quote": {
-        "who": "TechCrunch",
-        "role": "",
-        "said": "新加坡起诉了与英伟达丑闻相关的 Megaspeed 公司，指控其涉嫌非法转移价值约 1.62 亿美元、内含英伟达芯片的服务器。此案与美国出口调查无关，该公司将于……"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 2.7万 · 政策与安全] 576台英伟达AI服务器被指非法转移，新加坡正式起诉Megaspeed"
-    },
-    {
-      "title": "澳洲数据中心Nextdc硬刚两大巨头：想夺权？先掏溢价",
-      "summary": "澳洲数据中心运营商Nextdc公开拒绝Goodman和Digital Realty提出的董事会及业务改组计划，指责这两家竞争对手试图在不向股东支付溢价的情况下夺取公司控制权。据Bloomberg报道，这一事件凸显了数据中心行业在资本博弈与公司治理上的激烈冲突。",
-      "reads": "1.8万",
-      "ago": "1 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [
-        "Nextdc明确反对Goodman和Digital Realty的改组方案，认为其缺乏对股东的公平补偿。",
-        "两家竞争对手被指试图通过非溢价方式获取Nextdc的控制权，引发行业关注。",
-        "该事件反映了当前数据中心行业在扩张与控制权争夺中的紧张态势。"
-      ],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "澳大利亚数据中心运营商 Nextdc 拒绝了 Goodman 和 Digital Realty 改组其董事会及业务的计划，指责竞争对手试图在不向股东支付溢价的情况下夺取控制权"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 1.8万 · 资本与算力] 澳洲数据中心Nextdc硬刚两大巨头：想夺权？先掏溢价"
-    },
-    {
-      "title": "1.4万亿美元砸向AI，高盛预测2027年房市无复苏、月增岗位仅4.3万",
-      "summary": "1.4万亿美元砸向AI，就业和楼市却冷到骨子里——这就是高盛给2027年画的宏观图景。在最新发布的「10问10答」2027年宏观展望中，高盛预测AI领域资本支出将达1.4万亿美元，而同期每月新增就业预计仅4.3万人，房地产市场也无复苏迹象。",
-      "reads": "5.4万",
-      "ago": "5 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "房地产无复苏、月增 4.3 万岗位、1.4 万亿美元 AI 投入：高盛眼中的 2027 年，10 问 10 答"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 5.4万 · 资本与算力] 1.4万亿美元砸向AI，高盛预测2027年房市无复苏、月增岗位仅4.3万"
-    },
-    {
-      "title": "新加坡警方查实Megaspeed合谋倒腾576台英伟达服务器，价值约1.62亿美元",
-      "summary": "576台搭载英伟达芯片的服务器被暗中转手，总值约1.6184亿美元。zerohedge转述新加坡警方通报称，Megaspeed与当地公司Aperia International合谋，将这批设备非法转移给了第三家新加坡公司Superphi。新加坡方面追查Aperia已近两年，这还是首次直接证实它与Megaspeed存在关联，难怪消息一出就被调侃「套路看着眼熟」。",
-      "reads": "11万",
-      "ago": "8 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "zerohedge在转述中用「实打实的超级加速（Megacharged）」双关调侃Megaspeed，并将涉案服务器估值简称为约1.62亿美元。"
-      ],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "事情经过：据警方称，Megaspeed 与当地一家名为 Aperia International 的公司合谋，非法将 576 台搭载 Nvidia 芯片、价值约 1.6184 亿美元的服务器转移给第三家新加坡公司 Superphi。这是新加坡近两年来一直在追查的 Aperia 首次被直接证实与 Megaspeed 有关联。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 11万 · 政策与安全] 新加坡警方查实Megaspeed合谋倒腾576台英伟达服务器，价值约1.62亿美元"
-    },
-    {
-      "title": "Hinton呼吁封杀开放权重模型：这跟把核弹裂变材料放网上没两样",
-      "summary": "Geoffrey Hinton提出应该禁止开放权重模型，并指出人们常把它们和「通常有益的开源」混为一谈。有社区KOL转述了他的原话，称开放权重能让任何人拿强大的预训练模型微调干坏事，这就好比「核弹用的裂变材料，我们可不会把它放到网上」。",
-      "reads": "4.1万",
-      "ago": "5 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Haider.",
-        "role": "",
-        "said": "Geoffrey Hinton 说我们应该禁止开放权重模型 人们把它们和开源混为一谈，而开源通常是好事。但开放权重模型让任何人都能拿一个强大的预训练模型，通过微调让它干坏事 “这就好比核弹用的裂变材料，我们可不会把它放到网上”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 4.1万 · 政策与安全] Hinton呼吁封杀开放权重模型：这跟把核弹裂变材料放网上没两样"
-    },
-    {
-      "title": "Keras之父Chollet断言：深度学习终将消亡，符号学习才是最优AI",
-      "summary": "Keras之父、ARC Prize联合创始人François Chollet在X上抛出重磅预言：深度学习及所有基于梯度的参数化学习终将消亡，符号学习将取而代之。他认为符号学习才是「最优AI」，能带来数个数量级的数据与算力效率提升。Chollet进一步强调，未来将是「符号模型贯穿始终」的时代。",
-      "reads": "9585",
-      "ago": "57 分钟前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "Chollet指出，深度学习（以及所有基于梯度的参数化学习）在「充分的时间后」将走向终结。",
-        "作为替代方案，符号学习被视为「最优AI」，其核心优势在于数据效率和算力效率能提升数个数量级。",
-        "在回复网友疑问时，Chollet明确表示未来不是单一模型，而是「符号模型贯穿始终」（symbolic models all the way down）。",
-        "这是Chollet的个人长期技术预测，目前尚未有已验证的技术里程碑支撑，具体架构细节（如神经符号、程序合成等）未展开。"
-      ],
-      "quote": {
-        "who": "François Chollet",
-        "role": "",
-        "said": "@abeonus 为什么？当然是其他符号模型。符号模型将贯穿始终"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 9585 · 模型与能力] Keras之父Chollet断言：深度学习终将消亡，符号学习才是最优AI"
+      "line": "[榜第15位 · 46万 · 资本与算力] OpenAI明年账算崩了！营收恐差440亿美元，万亿IPO让投资人打退堂鼓"
     },
     {
-      "title": "模组玩家解封RTX 40被禁用核心，不刷BIOS让4080多出256核",
-      "summary": "不用刷改版BIOS，只靠开机时改写GPU寄存器，RTX 40系列被禁用的CUDA核心就能直接解锁，完全断电重启还能恢复原样。据爆料账号Pirat_Nation分享，已有模组玩家在华硕RTX 4080上实测成功，核心数多出256个，不过固定频率下性能只提升了2.63%。",
-      "reads": "12万",
-      "ago": "9 小时前",
-      "category": "产品与生态",
+      "title": "拿走开源工具申专利，Anthropic被曝反手封掉科学家疫苗提问！",
+      "summary": "一边免费用着生物学家的开源工具发现新酶并申请专利，一边却把人家的疫苗提问当成生物威胁拦截。AlphaFold2合著者Martin Steinegger的这一遭遇日前被社区爆料，其实验室等待Claude审核权限也已超3个月。免疫学教授Derya Unutmaz转发怒批，Anthropic此举正阻碍生物医学研究。",
+      "reads": "8.9万",
+      "ago": "5 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "华硕RTX 4080改装后，CUDA核心数从9,728个增加到9,984个。",
-        "同一技术也在RTX 4070 Ti SUPER上完成测试，核心数从8,448个提升至8,704个。",
-        "RTX 4090预计可借此多出512个CUDA核心，总数从16,384个增至16,896个，游戏性能预计提升2%至3%。"
+        "Martin Steinegger免费公开了结构搜索工具Foldseek，被指遭Anthropic用来发现了新的DNA切割酶并申请专利",
+        "他在向Claude询问生物学及疫苗相关问题时遭到封禁和威胁标记，此前实验室已为经过审核的访问权限苦等3个多月",
+        "免疫学教授Derya Unutmaz呼吁应禁止Anthropic利用其他科学家无法访问的模型申请专利，直言此举可能害死数百万人"
       ],
       "quote": {
-        "who": "Pirat_Nation 🔴",
+        "who": "Derya Unutmaz, MD",
         "role": "",
-        "said": "更多详情： 模组玩家成功解锁了 NVIDIA RTX 40 系列 GPU 上被禁用的 CUDA 核心。 一张 ASUS RTX 4080 被成功改造，CUDA 核心数从 9,728 增加到 9,984。这多了 256 个核心，在固定频率测试中性能提升了 2.63%。 同样的技术也在 RTX 4070 Ti SUPER 上进行了测试，核心数从 8,448 增加到了 8,704。 RTX 4090 有望再增加 512 个…"
+        "said": "Anthropic 又搞出这种糟糕且不可接受的限制！应该禁止他们利用其他科学家无法访问的模型去申请专利。这正在阻碍生物医学研究，很可能会害死数百万人！真是典型的反人类！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 12万 · 产品与生态] 模组玩家解封RTX 40被禁用核心，不刷BIOS让4080多出256核"
+      "line": "[榜第16位 · 8.9万 · 政策与安全] 拿走开源工具申专利，Anthropic被曝反手封掉科学家疫苗提问！"
     }
   ],
   "board_count": 16,
