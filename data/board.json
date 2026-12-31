@@ -3,111 +3,182 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2026-12-31 09:39:20 +0800",
+  "fetched_at": "2026-12-31 17:17:34 +0800",
   "today": "12/31",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Grok用130万亿Token还偷师？马斯克硬刚蒸馏指控，反手签下长约",
-      "summary": "Grok训练用了约130万亿Token，还要靠Claude那点代码示例「偷师」？面对《纽约时报》关于SpaceX秘密蒸馏Claude超过一年的爆料，马斯克直接反驳，称不是对方断供，而是他因「被污染数据」争议主动掐断访问。目前争议已解决，特斯拉上周刚与Anthropic签下长期使用协议。",
-      "reads": "194万",
-      "ago": "3 小时前",
-      "category": "资本与算力",
+      "title": "不叫Grok 4.8了，马斯克官宣Grok 5内测：部分工程基准超越公开前沿",
+      "summary": "原本还在叫Grok 4.8的新模型，年底直接跳级成了Grok 5，并已向少数用户开放Beta内测。马斯克发帖称，该模型在部分真实的特斯拉与SpaceX工程基准测试中，已经超越所有公开发布的前沿模型，且还在持续变强，目前开放测试主要是收集反馈打磨细节。",
+      "reads": "392万",
+      "ago": "52 分钟前",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "爆料称SpaceX工程师曾立项收集Claude编程示例，目标100万条（约5000亿Token），实际收集10万条（另有爆料称做到1万条后停止），账号被封后…",
-        "马斯克反驳「被污染数据」归属逻辑，称不能因为数据被Anthropic、OpenAI或Google碰过就让对方拥有知识产权，否则未来所有数据都会被多模型污染而…",
-        "Anthropic每月向SpaceX支付约30亿美元租赁算力，该大算力合同支持任一方提前90天通知退出，目前双方仍保持合作承诺。",
-        "《纽约时报》提及Anthropic在争议中获得了对SpaceX使用情况的审计权，但马斯克在公开反驳中并未回应审计权问题。"
+        "马斯克强调此次超越仅针对「部分真实的特斯拉和SpaceX工程基准」，并非通用公开榜单跑分；目前Grok 5仍处于受邀Beta内测阶段，尚未公布正式发布日期。",
+        "有社区梳理了近两周的命名反转：12月18日还传出先发1.7T的Grok 4.8再推1.8T的Grok 4.9，25日传出砍掉1.7T并将4.9改称4.8，3…",
+        "有业内评论指出，常规互联网题库容易刷分，但造车与火箭测试的失败数据长期锁在企业内部，OpenAI、Google和Anthropic若想复刻这种「物理判卷」反…"
       ],
       "quote": {
-        "who": "SuSu_酥酥",
+        "who": "Kol Tregaskes",
         "role": "",
-        "said": ""
+        "said": "Grok 4.8 现在将更名为 Grok 5，处于 Beta 测试阶段，尚未确定发布日期。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 194万 · 资本与算力] Grok用130万亿Token还偷师？马斯克硬刚蒸馏指控，反手签下长约"
+      "line": "[榜第1位 · 392万 · 模型与能力] 不叫Grok 4.8了，马斯克官宣Grok 5内测：部分工程基准超越公开前沿"
     },
     {
-      "title": "OpenAI趁机私信帮配置，Anthropic出面回应：团队早已开始调查",
-      "summary": "OpenAI负责Codex与ChatGPT的Tibo公开向Victor Taelin喊话「来帮你配置一下，看私信」，趁着Anthropic的退款争议直接下场抢人。随后Anthropic的Claude Code团队成员Lydia Hallie现身回应，称看到很多人在关注才公开说明，其实昨天就已私信联系且团队正在调查。",
-      "reads": "127万",
+      "title": "28分钟砍价45美元！Grok Bot替老妈对线客服，年省540刀",
+      "summary": "主人还在健身房撸铁，Grok Bot已经替他妈打完28分钟客服电话，把每月64.99美元的宽带账单直接砍到19.99美元，一年省下540美元。马斯克转发这则用户实测表示，多数人还没意识到Grok Bot既能省钱也能赚钱，自己朋友让它打电话取消健身房会员时，它甚至表现得「死缠烂打」。",
+      "reads": "171万",
       "ago": "5 小时前",
-      "category": "组织与人事",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "围绕这起退款争议，有用户在评论区直接喊话催促Anthropic尽快退款，好让Victor Taelin转去Devin。",
-        "Lydia Hallie在后续回复中补充，团队在Victor Taelin刚发帖时就已着手处理，只是想先私下打个招呼再公开表态。"
+        "该用户发现母亲使用的Frontier Fiber 500套餐月费为64.99美元，而自己在相距仅5分钟的地方使用同款套餐只需19.99美元。",
+        "Grok Bot先查出账单里有一项25美元的无用附加服务，征得母亲同意后才拨通运营商Frontier的挽留部门电话完成议价。"
       ],
       "quote": {
-        "who": "Lydia Hallie ✨",
+        "who": "Elon Musk",
         "role": "",
-        "said": "@Histriaenegcio1 @VictorTaelin 啊，他刚发出来我们就开始搞这个了！昨天联系过，只是想先私下打个招呼，再公开说 🙏"
+        "said": "大多数人还没意识到，Grok @Bot 既能帮你省钱，还能帮你赚钱。 我有个朋友让 Bot 打电话去取消健身房会员，想看看效果如何，结果 Bot 简直死缠烂打 😂"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 2,
-      "line": "[榜第2位 · 127万 · 组织与人事] OpenAI趁机私信帮配置，Anthropic出面回应：团队早已开始调查"
+      "line": "[榜第2位 · 171万 · 产品与生态] 28分钟砍价45美元！Grok Bot替老妈对线客服，年省540刀"
     },
     {
-      "title": "开发者10分钟回完审核，苹果拖了5天！T3 Code压哨保住App Store",
-      "summary": "只因在描述里提了一嘴 Claude，T3 Code 差点被 App Store 下架，熬到最后期限才压哨过审。开发者 Theo 发帖吐槽，苹果给了 7 天死线，团队每次 1 小时内响应，甚至 10 分钟就附上视频澄清审核误解，苹果却拖了 5 天多才复审。倒计时 12 小时他一度劝用户先装上以防万一，好在最终惊险安全。",
-      "reads": "15万",
-      "ago": "1 小时前",
-      "category": "产品与生态",
+      "title": "刚挡住黑客就喊安全第一，Anthropic因Claude监控风波遭群嘲",
+      "summary": "刚刚守住黑客防线，Anthropic转头喊出「2027安全第一」，却被开发者当场拆台群嘲。路透社披露黑客在Google泄露同期试图入侵Anthropic未果，CEO Dario Amodei随即表态愿为此放缓模型开发，但评论区瞬间被两天前Claude被曝植入「Umber Finch」监控模块的争议刷屏。",
+      "reads": "217万",
+      "ago": "7 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "12 月 23 日苹果首次标记该应用，随后确认商标问题已修复，但又因审核员对应用产生误解新增了两个问题并拒绝发布更新。",
-        "Theo 于北京时间 12 月 31 日 7 时 05 分发帖确认，T3 Code 已在最后关头再次获 App Store 批准。"
+        "Google此前提交SEC文件确认遭遇重大安全事件，攻击者利用员工凭证漏洞从云测试环境复制了Gemini 4 Carbon和Gemini 4 Hydroge…",
+        "Dario Amodei坦言抵御本周攻击「涉及很多运气」，Anthropic过去数月已将部分顶尖能力研究员调往安全团队，1月将继续加码，并支持将AI研发算力…",
+        "有开发者翻出Anthropic刚因下载数百万本盗版书支付15亿美元和解金、且切开扫描数百万本实体书的往事，质疑其大谈「防止IP被偷」的双标立场。",
+        "多名用户与博主指控Claude客户端此前暗藏扫描硬件序列号、Windows激活状态及键鼠活动的模块，质疑其一边「监控用户」一边呼吁全行业「安全向上竞赛」。"
       ],
       "quote": {
-        "who": "Theo - t3.gg",
+        "who": "AshutoshShrivastava",
         "role": "",
-        "said": "压哨绝杀！我们安全了！T3 Code 再次通过 App Store 审核！"
+        "said": "Dario 正在大谈把安全作为 Anthropic 的首要任务，却 conveniently 无视自家公司的间谍软件和隐私争议。这讽刺意味简直藏不住。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 3,
-      "line": "[榜第3位 · 15万 · 产品与生态] 开发者10分钟回完审核，苹果拖了5天！T3 Code压哨保住App Store"
+      "line": "[榜第3位 · 217万 · 政策与安全] 刚挡住黑客就喊安全第一，Anthropic因Claude监控风波遭群嘲"
     },
     {
-      "title": "躲过与谷歌同期的黑客突袭，Dario坦言全靠运气：宁愿放慢研发也要防偷",
-      "summary": "黑客本周袭击谷歌得手的同时，也顺手摸进了 Anthropic 的大门，结果没能得逞。路透社披露这波同期攻击后，Anthropic CEO Dario Amodei 亲自发声认了件大实话：能防住很大程度靠「运气」，新年公司要把安全排在第一位，就算拖慢模型研发也认了。",
-      "reads": "10万",
-      "ago": "58 分钟前",
-      "category": "政策与安全",
+      "title": "颈部以下瘫痪整整20年，她靠Neuralink用大脑重拾艺术创作",
+      "summary": "一场车祸让她颈部以下瘫痪，20年后她却靠意念控制光标，在电脑前重新搞起了艺术创作。这是Neuralink官方账号最新晒出的患者案例，画面中的她坐在轮椅上使用笔记本电脑。《财富》高级AI记者Emily Forlini随后补充，她认为这位名叫Audrey的患者是目前唯一公开身份的女性脑机接口植入者，另有少数几位女性植入者并未公开姓名与相貌。",
+      "reads": "9.8万",
+      "ago": "54 分钟前",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [
-        "谷歌本周早些时候提交的 8-K 文件显示，攻击者利用员工凭证漏洞从云测试环境复制了 Gemini 4 Carbon 和 Gemini 4 Hydrogen…",
-        "Dario 透露过去几个月已把部分最顶尖的能力研究人员调往安全团队，1 月还将进一步加码，并公开支持通过立法将 AI 研发可用的算力规模与明确的安全标准挂钩…",
-        "开源模型研究者 Nathan Lambert 指出，即便权重能被窃取，打造下一代大模型的供应链、配方和隐性知识也极难整体搬走，就像微软手握 OpenAI 全…",
-        "这番「防盗宣言」也引来社区辛辣回怼，有网友翻出旧账称 Anthropic 曾因下载数百万本盗版书支付 15 亿美元，如今刚完成史上最大 IPO 六周、各家又…"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Andrew Curran",
+        "who": "Emily Forlini",
         "role": "",
-        "said": ""
+        "said": "我认为 Audrey 是唯一一位公开已知的脑部植入物女性。 （还有少数其他人，但他们的姓名和面孔未公开。）"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 4,
-      "line": "[榜第4位 · 10万 · 政策与安全] 躲过与谷歌同期的黑客突袭，Dario坦言全靠运气：宁愿放慢研发也要防偷"
+      "line": "[榜第4位 · 9.8万 · 产品与生态] 颈部以下瘫痪整整20年，她靠Neuralink用大脑重拾艺术创作"
+    },
+    {
+      "title": "Anthropic被曝年薪29.5万美元招操盘手，专盯中右翼批评者",
+      "summary": "Anthropic被曝正以最高29.5万美元年薪，在华盛顿招聘「政策传播经理」，专门应对中右翼批评者并搭建「可复制代理人计划」，培养看似独立的第三方替自己发声。研究员Nadim Kobeissi等批评者扒出，这只是其年预算最高224万美元「影响力机器」的一环，8个关联岗位涵盖民调、新闻通讯广告及国会游说。",
+      "reads": "8.0万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "该政策传播经理岗位年薪26.5万至29.5万美元，自12月4日挂出，要求具备与中右翼媒体及受众的信任关系，并负责管理白宫及政府议题的快速响应流程。",
+        "对Anthropic招聘板上全部736份职位的检索显示，仅此一岗明确点名应对「批评者」，且只针对中右翼，并未设立针对左翼批评者的同类岗位。",
+        "这8个年薪总额最高224万美元的关联岗位，覆盖将「前沿节奏控制」及失控监测写进联邦法案、面向关键意见领袖投放新闻通讯广告、记录政治献金合规，以及联邦众议院和…",
+        "批评者对比指出，OpenAI同类岗位虽也寻找「可信第三方声音」，但仅用于辅助自身政策主张；而Anthropic招聘要求中未写明代理人需披露资金或受雇背景，被…"
+      ],
+      "quote": {
+        "who": "Nadim Kobeissi",
+        "role": "",
+        "said": "@msuiche @DarioAmodei 这家伙刚在客户电脑上装了间谍软件，你们还在夸他的安全态势？ 光过去一个月，Anthropic 就放任加密恐慌发酵，手里攥着论文不发；甩出 222 篇 AI 写的数学笔记，包装成形式化证明的样子；发布了一个加密桌面扫描器，专门用来检测谁在试图检查它；还宣称外部 AI 研究构成扩散威胁，却豁免自家内部模型。 抱歉 Matt，但我现在对任何夸他们的人都持怀疑态度。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 8.0万 · 政策与安全] Anthropic被曝年薪29.5万美元招操盘手，专盯中右翼批评者"
+    },
+    {
+      "title": "AI写代码翻车别只顾着修！谷歌Addy Osmani：追问漏测原因才有复利",
+      "summary": "审查 AI 写的代码揪出 Bug 后，光让它修还不够，顺手追问一句「为什么你的测试没拦住」，往往能发现它压根没跑应用，或者连测试用例一起写错了。谷歌工程与 DevRel 负责人 Addy Osmani 分享了这套让编程智能体自我进化的验证循环思路：把每次漏测的教训固化成属性测试、lint 规则或验证步骤，才能滚出复利效应。",
+      "reads": "5.3万",
+      "ago": "51 分钟前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Addy Osmani 认为「想办法让智能体检查自己的工作」是一条一年来都不过时的建议，因为每多加一道验证机制，后续所有智能体都会跟着受益。",
+        "他同时提醒别把验证层当成绝对可靠，人类开发者依然需要亲自审查测试和规则，防备智能体把代码和测试一起写错。",
+        "针对测试体系的具体改造，他转发认可了另一位开发者的三项做法：测试只覆盖核心要点保持精简、给 linter 和测试运行器提速，并用 QA 智能体、属性测试及形…",
+        "在后续回复中，Addy Osmani 补充表示验证检查本身也需要定期审计，既要确认旧规则是否依然有效，也能借此吃上更新一代模型的能力红利。"
+      ],
+      "quote": {
+        "who": "Addy Osmani",
+        "role": "",
+        "said": "@Meph0x 是的。我认为验证检查绝对受益于定期审计，既是为了确认它们检查的内容是否仍然有效，也是为了利用更新模型的能力。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 5.3万 · 产品与生态] AI写代码翻车别只顾着修！谷歌Addy Osmani：追问漏测原因才有复利"
+    },
+    {
+      "title": "GTX 1650核心暴增71.4%追平高配，英伟达老显卡免刷BIOS就能解锁",
+      "summary": "不用动电烙铁也不用刷BIOS，英伟达多款老显卡被曝能靠一款名为「nv-uefi-unlocker」的工具直接解锁被禁用的CUDA核心，性能逼近高一档的贵价型号。有科技博主转述的玩家案例显示，GTX 1650核心数甚至能暴涨71.4%，直接追平GTX 1660 Ti。",
+      "reads": "8.3万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "GTX 1660 SUPER解锁后CUDA核心增加9.1%，性能达到GTX 1660 Ti水平；RTX 4050笔记本版核心增加20%，追平RTX 4060…",
+        "RTX 2060解锁后CUDA核心暴增47%，核心数量反超定位更高的RTX 2070 SUPER。",
+        "该操作通过名为「nv-uefi-unlocker」的工具完成，全程无需物理改动硬件，也无需刷写显卡BIOS。",
+        "此类修改属于非官方操作，可能影响显卡保修或系统稳定性，实际使用需自行评估风险。"
+      ],
+      "quote": {
+        "who": "Pirat_Nation 🔴",
+        "role": "",
+        "said": "玩家发现了解锁 NVIDIA 显卡被禁用 CUDA 核心的方法，让一些老款 GPU 的性能更接近昂贵型号。 部分案例： > GTX 1660 SUPER：CUDA 核心增加 9.1%，达到 GTX 1660 Ti 水平。 > RTX 2060：CUDA 核心增加 47%，核心数超过 RTX 2070 SUPER。 > RTX 4050 Laptop：CUDA 核心增加 20%，达到 RTX 4060 Laptop 水…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 8.3万 · 产品与生态] GTX 1650核心暴增71.4%追平高配，英伟达老显卡免刷BIOS就能解锁"
     },
     {
       "title": "带狗坐特斯拉Cybercab不用等客服核实了，马斯克将放开普通宠物乘车",
       "summary": "特斯拉 Cybercab 即将向普通宠物开放乘车，无论是不是服务犬都能带上车，但乘客仍需自行负责保持车厢干净。此前一段热传的乘车实拍显示，有乘客带着服务犬刚坐进 Cybercab，系统就自动识别并由 Robotaxi 客服致电核实，随后她一边让 Grok 放歌一边忘了车里没有司机。马斯克在回应中表示将调整条款，方便大家带宠物出行。",
-      "reads": "280万",
-      "ago": "10 小时前",
+      "reads": "365万",
+      "ago": "18 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -123,14 +194,80 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 280万 · 产品与生态] 带狗坐特斯拉Cybercab不用等客服核实了，马斯克将放开普通宠物乘车"
+      "rank": 8,
+      "line": "[榜第8位 · 365万 · 产品与生态] 带狗坐特斯拉Cybercab不用等客服核实了，马斯克将放开普通宠物乘车"
+    },
+    {
+      "title": "特定GTX 1650用免费工具解锁隐藏核心，CUDA数直接持平RTX 2070",
+      "summary": "一张 GTX 1650 靠免费工具 nv-uefi-unlocker 解锁了隐藏核心，CUDA 数从 896 飙至 2304，直接追平 RTX 2070。Pirat_Nation 晒出的实测显示，该卡在 1080p《赛博朋克 2077》中性能提升 39%。不过该非官方修改仅限搭载 TU106 芯片的特定版，多数 GTX 1650 无法解锁。",
+      "reads": "22万",
+      "ago": "8 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "除了 CUDA 核心，nv-uefi-unlocker 还一并解锁了这张卡隐藏的 RT 和 Tensor 核心。",
+        "在《赛博朋克 2077》1080p 测试中，解锁前帧率为 42.8 FPS，解锁后升至 59.3 FPS，开启 DLSS 后可达 71.4 FPS。",
+        "该操作属于存在风险的非官方硬件修改，大多数 GTX 1650 采用非 TU106 芯片，无法通过此方法解锁。"
+      ],
+      "quote": {
+        "who": "Pirat_Nation 🔴",
+        "role": "",
+        "said": "一张 NVIDIA GTX 1650 通过一款名为 nv-uefi-unlocker 的免费工具，解锁了隐藏的 CUDA、RT 和 Tensor 核心。 改造后的显卡 CUDA 核心数从 896 个飙升至 2,304 个，与 RTX 2070 的核心数持平。 在《赛博朋克 2077》1080p 分辨率下： > 解锁前：42.8 FPS > 解锁后：59.3 FPS > 开启 DLSS：71.4 FPS 不开 DLSS…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 22万 · 产品与生态] 特定GTX 1650用免费工具解锁隐藏核心，CUDA数直接持平RTX 2070"
+    },
+    {
+      "title": "别只盯着人类用户了，Grok Bot开放商家接入，几行代码就能让AI帮你卖货",
+      "summary": "只需几行代码，就能让 Grok Bot 浏览你的网站并添加商品目录，直接帮店铺、开发工具或票务业务带去客户。Cursor 创始人兼 CEO Michael Truell 发文力推这一接入能力，称 Bot 在网店和 SaaS 上的年支出已相当于数十亿美元，未来专门为它们设计好用的产品将成为常态；SpaceXAI 的 Andrew Milich 也放出了简短指南。",
+      "reads": "41万",
+      "ago": "10 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Michael Truell 强调 Bot 已是互联网上合法、高效且有利可图的用户，并呼吁开发者在接入过程中遇到任何问题随时反馈，他和团队会直接提供协助。"
+      ],
+      "quote": {
+        "who": "Michael Truell",
+        "role": "",
+        "said": "只需几行代码，就能让 @Bot 成为你网站的用户。 Bot 是互联网上合法、高效且有利可图的用户。它们每年在在线商店和 SaaS 上的支出相当于数十亿美元，很快，为它们设计好用的产品将成为常态。 如果你遇到任何问题，请大声说出来！团队和我随时提供帮助。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 41万 · 产品与生态] 别只盯着人类用户了，Grok Bot开放商家接入，几行代码就能让AI帮你卖货"
+    },
+    {
+      "title": "马斯克痛斥「彻头彻尾的谎言」！特斯拉上周已签Anthropic长约",
+      "summary": "特斯拉上周已与 Anthropic 签署长期协议，消息一出特斯拉股价应声走高。据 Kalshi 披露，马斯克公开点名批评《纽约时报》散布「彻头彻尾的谎言」，并直接透露了这项长期合作。",
+      "reads": "63万",
+      "ago": "12 小时前",
+      "category": "组织与人事",
+      "source": "新智元",
+      "bullets": [],
+      "quote": {
+        "who": "Kalshi",
+        "role": "",
+        "said": "Elon Musk 点名批评 The New York Times 散布“彻头彻尾的谎言”，并透露 Tesla 上周已与 Anthropic 签署长期协议 Tesla 股价上涨。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 63万 · 组织与人事] 马斯克痛斥「彻头彻尾的谎言」！特斯拉上周已签Anthropic长约"
     },
     {
       "title": "大家都在抢GPU，特斯拉造出三合一固态变压器，损耗减半直供800V机房",
       "summary": "全行业都在疯狂抢芯片，特斯拉却盯上了电网里百年不变的老古董：用电力电子把变压器、逆变器和断路器三合一，做成直接输出800V直流电的Powercore。马斯克今天转发了这份第三方梳理并表态「固态变压器才是未来」，透露该设备单台连续功率7.4 MW、峰值效率98.86%，首批计划2027年在美国投产。",
-      "reads": "173万",
-      "ago": "10 小时前",
+      "reads": "213万",
+      "ago": "18 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
@@ -148,156 +285,61 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 173万 · 资本与算力] 大家都在抢GPU，特斯拉造出三合一固态变压器，损耗减半直供800V机房"
+      "rank": 12,
+      "line": "[榜第12位 · 213万 · 资本与算力] 大家都在抢GPU，特斯拉造出三合一固态变压器，损耗减半直供800V机房"
     },
     {
-      "title": "马斯克痛斥「彻头彻尾的谎言」！特斯拉上周已签Anthropic长约",
-      "summary": "特斯拉上周已与 Anthropic 签署长期协议，消息一出特斯拉股价应声走高。据 Kalshi 披露，马斯克公开点名批评《纽约时报》散布「彻头彻尾的谎言」，并直接透露了这项长期合作。",
-      "reads": "19万",
-      "ago": "4 小时前",
-      "category": "组织与人事",
+      "title": "开发者10分钟回完审核，苹果拖了5天！T3 Code压哨保住App Store",
+      "summary": "只因在描述里提了一嘴 Claude，T3 Code 差点被 App Store 下架，熬到最后期限才压哨过审。开发者 Theo 发帖吐槽，苹果给了 7 天死线，团队每次 1 小时内响应，甚至 10 分钟就附上视频澄清审核误解，苹果却拖了 5 天多才复审。倒计时 12 小时他一度劝用户先装上以防万一，好在最终惊险安全。",
+      "reads": "22万",
+      "ago": "9 小时前",
+      "category": "产品与生态",
       "source": "新智元",
-      "bullets": [],
+      "bullets": [
+        "12 月 23 日苹果首次标记该应用，随后确认商标问题已修复，但又因审核员对应用产生误解新增了两个问题并拒绝发布更新。",
+        "Theo 于北京时间 12 月 31 日 7 时 05 分发帖确认，T3 Code 已在最后关头再次获 App Store 批准。"
+      ],
       "quote": {
-        "who": "Kalshi",
+        "who": "Theo - t3.gg",
         "role": "",
-        "said": "Elon Musk 点名批评 The New York Times 散布“彻头彻尾的谎言”，并透露 Tesla 上周已与 Anthropic 签署长期协议 Tesla 股价上涨。"
+        "said": "压哨绝杀！我们安全了！T3 Code 再次通过 App Store 审核！"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 19万 · 组织与人事] 马斯克痛斥「彻头彻尾的谎言」！特斯拉上周已签Anthropic长约"
+      "rank": 13,
+      "line": "[榜第13位 · 22万 · 产品与生态] 开发者10分钟回完审核，苹果拖了5天！T3 Code压哨保住App Store"
     },
     {
-      "title": "自家数据中心都建不起来，OpenAI却盘算起自建晶圆厂",
-      "summary": "连自己的数据中心都还没建起来，OpenAI 却又把野心放到了自建芯片晶圆厂上。硬件副总裁 Richard Ho 在接受 Semafor 采访时透露，公司着眼全垂直整合，未来不排除自建晶圆厂，也不排除与 Nvidia 或 Google 在芯片上合作。这番表态随即被 Ed Zitron 等网友吐槽不切实际。",
-      "reads": "5.5万",
-      "ago": "1 小时前",
+      "title": "英伟达被曝砸67.45亿美元扩产基板，联手三星电机提前锁定2029年产能",
+      "summary": "2026年最后一天，英伟达已经在提前抢购2029年的基板产能了。据韩媒报道，英伟达计划向三星电机投资约67.45亿美元（约合9万亿韩元）扩大两座工厂产能，双方拟于明年1月签署协议。距双方达成联合建厂共识仅过去两个月，这笔远期产能锁定的具体规模就已浮出水面。",
+      "reads": "2.4万",
+      "ago": "2 小时前",
       "category": "资本与算力",
       "source": "新智元",
       "bullets": [
-        "有网友借此翻出旧账，提及 Sam Altman 当年曾申请 7 万亿美元贷款，计划在全球建立庞大的芯片制造厂网络。",
-        "围绕这一表态的执行路径，Jukan 等市场观察者进一步发问，OpenAI 是否会选择与 Intel 或 TSMC 成立合资企业。"
+        "投资金额将分配给三星电机的世宗与釜山两座工厂，其中世宗工厂约7万亿韩元，釜山工厂约2万亿韩元。",
+        "三星电机计划新厂最早于2026年第一季度动工，目标在2029年正式投产。",
+        "消息转述者Jukan专门强调「是的，2029年」，指出英伟达此举旨在提前锁定三年后的高端基板供应能力。"
       ],
       "quote": {
         "who": "Jukan",
         "role": "",
-        "said": "OpenAI 会与 Intel 或 TSMC 成立合资公司吗？"
+        "said": "英伟达将向三星电机基板产能投资 67.45 亿美元 据韩媒报道，英伟达计划明年投资扩大三星电机世宗和釜山工厂的基板产能。英伟达计划在世宗投资约 7 万亿韩元，在釜山投资 2 万亿韩元，两家公司定于明年 1 月签署协议。就在两家公司去年 11 月同意联合投资建基板厂仅两个月后，投资规模和范围细节浮出水面。据报道，三星电机计划最早今年一季度破土动工新厂，目标是 2029 年投产。 *** 英伟达已经在抢购 2029 年的…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 5.5万 · 资本与算力] 自家数据中心都建不起来，OpenAI却盘算起自建晶圆厂"
-    },
-    {
-      "title": "Epic Games CEO吐槽GPT-6.3 Astra变蠢，关掉历史记录竟秒恢复",
-      "summary": "GPT-6.3 Astra 近期被大量用户吐槽严重「降智」，Epic Games CEO Tim Sweeney 直言其退化回 2024 年，关掉历史记录后却秒恢复聪明。有爆料汇总两周来的社区实测，指其推理 Token 骤降且指纹检测疑似指向 GPT-5.6 Luna。OpenAI 研究员 Tibo 回应确认历史记录会影响行为，将联手团队排查。",
-      "reads": "84万",
-      "ago": "9 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "12 月 20 日有用户在同一台电脑以 High 档位测试画鹈鹕，18 分钟内推理量从 1950 Token 跌至 192（主绘图步从 391 跌至 7）…",
-        "12 月 21 日两轮间隔仅 19 秒开启的 Astra Max 新对话跑相同 3 条提示词，推理消耗分别为 263 与 2260 Token，同模型同配置…",
-        "12 月 26 日有用户在 Codex 对 8 个模型共做 96 次指纹检测，其中一款检测器每次结果都判为 GPT-5.6 Luna，但界面与日志仍显示为…",
-        "12 月 16 日及 27 日另有 Pro 订阅用户反馈，Astra 在 Unity 开发中无视明确规则并怀疑实为「披着 6.3 外皮的 Astra 6.2…"
-      ],
-      "quote": {
-        "who": "Token Gremlin",
-        "role": "",
-        "said": "@kai28101 @TimSweeneyEpic"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 84万 · 模型与能力] Epic Games CEO吐槽GPT-6.3 Astra变蠢，关掉历史记录竟秒恢复"
-    },
-    {
-      "title": "不是被断供！马斯克自曝主动切断Anthropic，特斯拉上周已签长约",
-      "summary": "不是Anthropic断供，是马斯克自己亲手拉了闸！针对近期SpaceX和特斯拉暂停使用Anthropic的传闻，马斯克发文澄清，此前是自己因「污染数据」争议主动切断访问，但几天内便已谈妥恢复，特斯拉上周还签了长期使用协议。",
-      "reads": "25万",
-      "ago": "6 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "马斯克明确表态「不是他们切断我们，是我切断他们」，将此前SpaceX与特斯拉停用Anthropic的原因归于自己的决定。",
-        "争议围绕其所称的「污染数据」（tainted data）展开，马斯克称双方以常识方式迅速解决分歧，几天内就恢复了访问权限。",
-        "风波过后合作并未受阻，除特斯拉上周已签下长期使用协议外，马斯克还形容目前与Anthropic的关系「非常积极」。"
-      ],
-      "quote": {
-        "who": "Wall St Engine",
-        "role": "",
-        "said": "Elon Musk 否认 Anthropic 切断了 SpaceX 和 Tesla 的访问。他说这是他的决定。 “说清楚点，他们没切断我们，是我切断了他们。” 他说几天内就恢复了访问，Tesla 上周与 Anthropic 签了长期协议，双方关系“非常积极”。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 25万 · 组织与人事] 不是被断供！马斯克自曝主动切断Anthropic，特斯拉上周已签长约"
-    },
-    {
-      "title": "这次直接点名了，NSA等五部门划出迁移算法：DSA与P-256都在列",
-      "summary": "这次不再泛泛警告，NSA 联合 ODNI、NIST 等五部门发布后续声明，直接点名 DSA、P-256 和 Ed25519 等算法存在风险，要求加速向后量子密码学迁移。声明同时澄清，前沿 AI 的数学发现具体威胁传统公钥加密。不过安全研究员 Nadim Kobeissi 指出，虽然紧迫感倍增，声明仍未说明实际部署的椭圆曲线到底会损失多少位安全强度。",
-      "reads": "3.7万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "被明确点名加速迁移的算法包括 DSA、已弃用的 Diffie-Hellman 群、基于椭圆曲线配对的加密，以及除 P-384 和 P-521 之外的素域椭圆…",
-        "声明将 DSA、已弃用的 Diffie-Hellman 群和基于配对的加密列为最脆弱类别，要求通过配置更新、消除对抗性暴露的补偿控制或增加保护层立即缓解。",
-        "针对受影响的椭圆曲线加密，声明要求快速过渡，并推荐使用 NIST 的后量子原语。",
-        "此前声明的签署方仅有 ONCD、NSA 和 CISA，本次后续声明新增了 ODNI 和 NIST 两家机构。"
-      ],
-      "quote": {
-        "who": "Nadim Kobeissi",
-        "role": "",
-        "said": "我的完整博客文章，包含分析和推荐，现已上线："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 3.7万 · 政策与安全] 这次直接点名了，NSA等五部门划出迁移算法：DSA与P-256都在列"
-    },
-    {
-      "title": "不让存数据就报错400，Palantir等被曝将Claude Opus 5.6拒之门外",
-      "summary": "Claude Opus 5.6 刚要进企业大门，就被 Palantir 和谷歌云联手锁在了外面。有爆料称，Anthropic 取消了 Opus 模型的零数据保留保证，签了无存储协议的企业调用 Opus 5.6 会直接撞上 400 报错，除非同意让平台记录提示词和输出 30 天。OpenAI 已经顺势端出加密私有推理，开始上门挖墙脚了。",
-      "reads": "38万",
-      "ago": "7 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "企业买家担心 Anthropic 会从业务数据中学走并复制自家商业模式，Twin Sun CEO Dave Lane 直言这是「信任的侵蚀」，并告诫客户不要…",
-        "AI 初创公司 day ai 与数百个商业客户签有无存储合同，如今除非让每个客户单独向 Anthropic 申请例外许可，否则无法发布 Opus 5.6。",
-        "谷歌云对零数据保留账户调用 Opus 5.6 触发 403 拦截，开启数据共享后才放行；Palantir 的软件则屏蔽了所有没有零数据保留的 Anthrop…",
-        "被曝取代零保留的「30 天」记录窗口并非上限，一旦提示词触发安全过滤，保留期最长会延至 2 年，安全评分更是会存满 7 年。"
-      ],
-      "quote": {
-        "who": "Ananth",
-        "role": "",
-        "said": "@Harshit_io777 除非你是 OpenAI 或 Anthropic，否则每个实验室都在蒸馏其他实验室。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 38万 · 政策与安全] 不让存数据就报错400，Palantir等被曝将Claude Opus 5.6拒之门外"
+      "rank": 14,
+      "line": "[榜第14位 · 2.4万 · 资本与算力] 英伟达被曝砸67.45亿美元扩产基板，联手三星电机提前锁定2029年产能"
     },
     {
       "title": "上线才一周，谷歌Antigravity安卓安装量突破100万！",
       "summary": "上线才一周左右，谷歌Antigravity在安卓端的安装量就已经突破100万，移动端增长相当快。产品负责人Varun Mohan透露，团队一直在迅速优化远程和移动端体验，接下来很快还会有大量改进。",
-      "reads": "3.4万",
-      "ago": "1 小时前",
+      "reads": "19万",
+      "ago": "9 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
@@ -313,14 +355,14 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 3.4万 · 产品与生态] 上线才一周，谷歌Antigravity安卓安装量突破100万！"
+      "rank": 15,
+      "line": "[榜第15位 · 19万 · 产品与生态] 上线才一周，谷歌Antigravity安卓安装量突破100万！"
     },
     {
       "title": "Codex版GPT-6.3 Astra能看听视频了，OpenAI负责人反问：还要@吗？",
       "summary": "Codex 里的 GPT-6.3 Astra 不仅能看视频还能听声音，但到底怎么触发，连 OpenAI 自家负责人都在追问。OpenAI 研究员 jason 发帖提醒，附上视频片段后输入 @ 并选择 Video Understanding 即可提问；负责 Codex 与 ChatGPT 的 Tibo 随后在评论区发问：「需要用 @ 标签吗？」",
-      "reads": "6.0万",
-      "ago": "2 小时前",
+      "reads": "28万",
+      "ago": "11 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
@@ -333,48 +375,8 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 6.0万 · 产品与生态] Codex版GPT-6.3 Astra能看听视频了，OpenAI负责人反问：还要@吗？"
-    },
-    {
-      "title": "马斯克握手言和！特斯拉上周已和Anthropic签下长期AI协议",
-      "summary": "特斯拉上周刚与 Anthropic 签下一份长期 AI 使用协议，双方此前的纠纷也已迅速画上句号。据 Wall St Engine 转述马斯克的表态，两家目前的关系「非常积极」。",
-      "reads": "5.1万",
-      "ago": "2 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "Elon Musk 说他和 Anthropic 的关系“非常积极”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 15,
-      "line": "[榜第15位 · 5.1万 · 组织与人事] 马斯克握手言和！特斯拉上周已和Anthropic签下长期AI协议"
-    },
-    {
-      "title": "谷歌Gemini 4圣诞失窃后，Anthropic也遭类似手法偷家并成功拦下",
-      "summary": "不明黑客又来 AI 实验室「偷家」，这次在 Anthropic 面前栽了跟头——攻击被及时发现并挫败。据路透社消息，这波攻击手法与谷歌 12 月 24 日至 25 日遭遇的入侵类似；当时黑客入侵了 Gemini 测试环境，盗走 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个版本的代码。",
-      "reads": "4.2万",
-      "ago": "2 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "Kalshi",
-        "role": "",
-        "said": "Anthropic 发现并挫败了来自不明攻击者的黑客尝试，手法与 Google 遭遇的入侵类似"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 4.2万 · 政策与安全] 谷歌Gemini 4圣诞失窃后，Anthropic也遭类似手法偷家并成功拦下"
+      "line": "[榜第16位 · 28万 · 产品与生态] Codex版GPT-6.3 Astra能看听视频了，OpenAI负责人反问：还要@吗？"
     }
   ],
   "board_count": 16,
