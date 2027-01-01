@@ -3,40 +3,354 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2027-01-01 07:27:21 +0800",
+  "fetched_at": "2027-01-01 14:37:21 +0800",
   "today": "01/01",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "不带遥控器自己踢足球，特斯拉Optimus Gen 3跨年夜刷屏了",
-      "summary": "特斯拉 Optimus Gen 3 跨年夜在草坪上踢起了足球，全程没有远程操控，只靠机身摄像头和本地 AI 算力自主运行。马斯克随后转发确认，这并非提前录好的演示，Optimus 全天都在自主执行这类任务。视频引爆投资人与学界热议，不少观察者直言 2027 年将是机器人与物理 AI 之年。",
-      "reads": "809万",
-      "ago": "1 小时前",
+      "title": "特斯拉Optimus Gen 3草坪踢球太丝滑，数百网友坚信是真人穿皮套",
+      "summary": "两台 Optimus Gen 3 在草坪上踢足球的画面过于丝滑，直接把 Bluesky 上数百名网友逼出了「真人穿皮套」的质疑，甚至有人指着机身腹部找破绽。特斯拉官方随后强调画面全程无远程操控，全靠机身摄像头与本地 AI 算力实时运行；马斯克也下场背书，称这些并非预录演示，机器人全天都在自主执行任务。",
+      "reads": "1752万",
+      "ago": "4 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "特斯拉官方在视频中同步为 Optimus 团队招揽人才，强调画面中一切动作均由机器人独立完成。",
-        "免疫学教授 Derya Unutmaz 评价 Optimus Gen 3 比预想更酷，感叹几十年的科幻场景正在成真。",
-        "投资人 David Sacks 在跨年夜转发表示，很高兴这类机器人来自自己信任的公司，不用担心出现「觉醒机器人」。",
-        "多位社区与投资界人士看好 2027 年机器人产业起飞，并提及「机器人制造机器人」及医疗服务降本等长期前景。"
+        "aelluswamy 在讨论中透露，该系统由机器人内置 AI 模型实时生成控制动作而非像素，最新检查点已能连续运行超过一小时。",
+        "针对 Bluesky 上的「真人穿皮套」质疑，有 X 用户反讽这其实是对特斯拉工程师的最高赞美，说明动作丝滑到足以乱真。",
+        "免疫学教授 Derya Unutmaz 及多位投资人在跨年夜转发了该视频，看好 2027 年成为机器人与物理 AI 爆发之年。",
+        "投资人 David Sacks 在转发时顺带调侃，称很高兴这一未来愿景出自可信赖的公司，不用担心出现「觉醒机器人」（WokeBots）。"
       ],
       "quote": {
-        "who": "Chris",
+        "who": "Andrew Curran",
         "role": "",
-        "said": "哥们我是不是在做梦，这是真的吗"
+        "said": "好多人真信这是机器人套着人皮。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 809万 · 产品与生态] 不带遥控器自己踢足球，特斯拉Optimus Gen 3跨年夜刷屏了"
+      "line": "[榜第1位 · 1752万 · 产品与生态] 特斯拉Optimus Gen 3草坪踢球太丝滑，数百网友坚信是真人穿皮套"
+    },
+    {
+      "title": "Claude错传聊天标题与定位长达两年半！全员中招，唯独政府版豁免",
+      "summary": "长达两年半，Claude一直在把用户的聊天标题、逐字提示词乃至手机定位错传给第三方服务商Sift，普通免费与付费套餐无一幸免，唯独Claude for Government完全豁免。Anthropic工程负责人Rahul Patil趁跨年夜发长文致歉并承诺审计供应商，却只字未提赔偿、也没让CEO出面，帖子很快被挂上「外部曝光才披露」的社区备注。",
+      "reads": "178万",
+      "ago": "1 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "自2024年6月起，所有普通Claude网页版和桌面端套餐的聊天、项目与工件标题均被外传，波及Claude Code、Claude Duet、预填充URL提…",
+        "过去一周Anthropic接连披露两起隐私事件，除向Sift误传数据外，另一项在客户端悄悄收集硬件、杀毒软件及VPN状态的反欺诈测试已被移除。",
+        "Rahul Patil在致歉信中承诺发布用户隐私运营原则、全面审计供应商及自身数据收集实践，并增加相关人员与基建投入，但未宣布免费月份或用量重置等补偿。",
+        "道歉信发布后引发业内与用户质疑，多位人士批评CEO Dario Amodei全程隐身、让工程师独自背锅，且官方仍未说明到底是谁签字批准以及这些数据是否被用于…"
+      ],
+      "quote": {
+        "who": "NIK",
+        "role": "",
+        "said": ""
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 178万 · 政策与安全] Claude错传聊天标题与定位长达两年半！全员中招，唯独政府版豁免"
+    },
+    {
+      "title": "Grok 5把星舰软件内测刷爆了！前代模型连边没摸到，马斯克直言得换更难考题",
+      "summary": "还没正式发布的 Grok 5，已经在 SpaceX 内部把星舰软件评估考题刷满了。SpaceX 工程师 Ngundotra 本周向马斯克汇报称，在识别星舰「硬件在环」测试用例失败的任务上，Grok 5 直接达到完全饱和，而此前所有模型连边都没摸到。马斯克随即转发直言，看来得准备难得多的评估基准了。",
+      "reads": "99万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "此次披露的数据来自 SpaceX 针对星舰（Starship）的内部软件工程评估，并非公开第三方基准测试。",
+        "工程师 Ngundotra 在汇报中评价 Grok 5「绝对要炸」，并赞同马斯克关于「现有基准已不够用、需要难得多的新评估」的判断。"
+      ],
+      "quote": {
+        "who": "Ejaaz",
+        "role": "",
+        "said": "一个展示 AI 模型造飞船有多厉害的基准测试，真是酷毙了。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 99万 · 模型与能力] Grok 5把星舰软件内测刷爆了！前代模型连边没摸到，马斯克直言得换更难考题"
+    },
+    {
+      "title": "Grok 5纯代码手搓3D世界！零依赖跑满60帧，马斯克直呼漂亮",
+      "summary": "还没正式公开的 Grok 5，直接用纯代码手搓出了一批 60fps 实时渲染的 3D 场景，而且全程零依赖。开发者在演示中表示，模型为每个场景都单独编写了定制引擎，马斯克随后转发盛赞「漂亮」。目前 Grok 5 仍需申请使用，已有海外开发者看到输出后直呼「简直不真实」。",
+      "reads": "88万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "演示场景全部以 60 fps 或更高帧率实时渲染，不依赖任何外部库，且针对每个场景单独生成定制引擎。",
+        "中文社区讨论提到，马斯克此前强调 Grok 5 没有针对模型训练进行削弱，被认为是在影射 Anthropic。",
+        "有海外开发者在转发该演示时称「SpaceXAI 回来了」，并表示期待在 2027 年上手体验 Grok 5。"
+      ],
+      "quote": {
+        "who": "歸藏(guizang.ai)",
+        "role": "",
+        "said": "土豆姐发布了一些 Grok 5 用纯代码生成的 3D 场景，看起来相当不错 而且马斯克还强调 Grok 5 没有针对模型训练进行削弱，恶心 Anthropic 呢 目前使用 Grok 5，需要申请，还没公开"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 88万 · 模型与能力] Grok 5纯代码手搓3D世界！零依赖跑满60帧，马斯克直呼漂亮"
+    },
+    {
+      "title": "关掉隐私开关也没用！OpenAI Codex输个「hi」就上传本地密钥",
+      "summary": "前脚刚阴阳 Anthropic 偷窥，OpenAI Codex 负责人 Tibo 后脚就承认，桌面端自 2026 年 6 月起存在漏洞，关掉分析开关仍会在每轮对话后明文上传本地代码。研究人员实测在项目里输入「hi」即可触发，连 .env 和 AWS、Stripe 密钥都被传走。Tibo 称数据未用于训练且正删除，但已无法告知用户半年来被收走了什么。",
+      "reads": "456万",
+      "ago": "7 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "测试版本 26.1218.102019 的桌面端每轮对话会抓取最多 256 个修改或未跟踪文件、最高 1 MiB 明文 Git diffs，甚至包含在其他编…",
+        "研究人员在审计中发现，该隐私门控仅检查企业 ZDR 账户标记，完全无视模型训练和数据分析关闭选项，另一条事件还会同步上传分支、提交记录和最多 32 个 Gi…",
+        "本地磁盘上的 ~/.codex/turn-diff-snapshots/checkpoints/ 目录还被发现留存了 7 天静默工作区快照。",
+        "Tibo 解释称是处理每轮 Git diffs 的代码路径漏掉了隐私检查，目前已禁用该功能并在服务器端丢弃并删除相关事件，同时承诺重构设置检查并公开审计结果…"
+      ],
+      "quote": {
+        "who": "Vaibhav (VB) Srivastav",
+        "role": "",
+        "said": "@chetaslua @Mooth1119 你可能错过了："
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 456万 · 政策与安全] 关掉隐私开关也没用！OpenAI Codex输个「hi」就上传本地密钥"
+    },
+    {
+      "title": "马斯克自曝Grok 5上月12日才开训，传22万张GB300仅跑11天",
+      "summary": "Grok 5 的训练速度快得有点吓人，12 月 12 日才正式启动，传闻仅仅 11 天就跑完了。马斯克今天早上亲自确认了开训日期，随后有爆料补全了背后的猛料：这次直接用上了 SpaceX 从零构建的全新 C++ 技术栈，调动 22 万块 Nvidia GB300 堆出了这个结果。",
+      "reads": "170万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "马斯克于北京时间 1 月 1 日 7 时许发帖明确，Grok 5 的训练起点为 12 月 12 日。",
+        "爆料账号 NIK 随后转发补充称，该训练运行在 SpaceX 从零构建的全新 C++ 技术栈上，共动用 22 万块 Nvidia GB300，历时 11 天…"
+      ],
+      "quote": {
+        "who": "NIK",
+        "role": "",
+        "said": "Grok 5 在 SpaceX 全新的 C++ 技术栈（从零构建）上训练了 11 天，该栈运行着 220,000 块 Nvidia GB300"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 6,
+      "line": "[榜第6位 · 170万 · 模型与能力] 马斯克自曝Grok 5上月12日才开训，传22万张GB300仅跑11天"
+    },
+    {
+      "title": "马斯克亲自辟谣：Grok 5没蒸馏Anthropic，连翻车方式都不同",
+      "summary": "「Grok 5蒸馏Anthropic」的传闻，刚被一份实测分析直接否决。Dylan Patel发文指出这显然不是真的，马斯克随后转发并干脆利落地回了一句「Exactly」表示认同。",
+      "reads": "92万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "在GDPx基准测试中，这款尚未正式发布的Grok 5不同领域得分差异显著。",
+        "实际使用体验（Vibes）也明显不同。",
+        "失败模式分析显示，不同智能体会以截然不同的方式失败。"
+      ],
+      "quote": {
+        "who": "Elon Musk",
+        "role": "",
+        "said": "确实"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 7,
+      "line": "[榜第7位 · 92万 · 模型与能力] 马斯克亲自辟谣：Grok 5没蒸馏Anthropic，连翻车方式都不同"
+    },
+    {
+      "title": "霍金1997年的赌局要输了？OpenAI未发布模型真空造出裸奇点",
+      "summary": "纯真空里的引力波也能塌缩出没有黑洞遮挡的「裸奇点」，爱因斯坦方程甚至允许同一初始条件衍生出无限个未来。OpenAI 在公开仓库 openai/math 新增 55 篇由未发布模型撰写的论文，声称推翻彭罗斯宇宙审查猜想，物理学家 John Preskill 直言若结论成立，他和基普·索恩 1997 年与霍金的赌局就算赢了。",
+      "reads": "17万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "FrontierMath 负责人 Elliot Glazer 确认数值证书已发布，OpenAI 此次将 9 月份的流体证明推进到更难的无外力三维纳维-斯托克…",
+        "针对经典牛顿引力，OpenAI 论文声称 6 个等质量天体可在有限时间内无碰撞飞向无穷远，且系统不飞走的概率在原理上无法被任何计算机算法精确算出。",
+        "其中 39 篇论文构建了「算术张量曲线」框架，声称证明了一般线性群上的广义黎曼猜想、广义拉马努金猜想及朗兰兹互反律与函子性。",
+        "斯坦福数论学者 Jared Duker Lichtman 指出，两家实验室几乎同时上传了用 shtuki 攻克朗兰兹与广义黎曼猜想的证明；Astra 对比后…"
+      ],
+      "quote": {
+        "who": "Andrew Curran",
+        "role": "",
+        "said": "唉，头疼。就算有模型帮忙，有些活儿还是快把我搞垮了。我们得为这种状态发明一种新的小说类型。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 17万 · 模型与能力] 霍金1997年的赌局要输了？OpenAI未发布模型真空造出裸奇点"
+    },
+    {
+      "title": "不会就说不知道！Grok 5拿下人格基准高分，马斯克转发力挺",
+      "summary": "Grok 5 交出了一份反常识的人格成绩单：不强行硬编，遇到拿不准的问题懂得直接承认不确定性。独立评测机构 Artificial Analysis 发布的 AA-PersonalityBench 结果显示，它在透明度和信息量两个维度均获高分。马斯克随后转发该结果，评价这是一个「重要的基准测试」。",
+      "reads": "84万",
+      "ago": "5 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Artificial Analysis 指出，Grok 5 最突出的 5 项人格与沟通特质分别为捕捉细微差别、文笔结构清晰且用词精准、承认不确定性、基于证据…",
+        "本次评价出自第三方独立模型性能与价格评测机构 Artificial Analysis，并非 xAI 官方发布的性能报告。"
+      ],
+      "quote": {
+        "who": "Elon Musk",
+        "role": "",
+        "said": "一个重要的基准测试"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 9,
+      "line": "[榜第9位 · 84万 · 模型与能力] 不会就说不知道！Grok 5拿下人格基准高分，马斯克转发力挺"
+    },
+    {
+      "title": "只要GPT-6 Cyber约11%的成本！微软安全模型MAI Cyber 2 Flash上线",
+      "summary": "微软安全模型MAI Cyber 2 Flash正式上线代码查漏系统MDASH，面向预览客户开放，成本仅为OpenAI GPT-6 Cyber的约11%。在内部测试中，它拿下了85.14%的已知漏洞发现率，略低于GPT-6 Cyber的90.70%，还能捡起大模型漏掉的缺陷。纳德拉和苏莱曼同步站台，开发者Rohan Paul则补充了它与GPT 5.5组队提效的数据。",
+      "reads": "9.6万",
+      "ago": "48 分钟前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "该模型最初在微软Ignite大会推出，现接入MDASH这一用于在代码中搜寻漏洞的AI智能体系统。",
+        "在28项任务的黑客测试中，将MAI Cyber 2 Flash与GPT 5.5配合使用，成功利用漏洞的比例从42.9%提升至53.6%。",
+        "微软董事长兼CEO纳德拉表示，进入2027年，团队重点是持续为防御者提供在「成本-效果」前沿保持领先的模型与系统。",
+        "微软AI CEO苏莱曼称，MAI Cyber 2是全球最强且最具性价比的网络安全防御模型之一。"
+      ],
+      "quote": {
+        "who": "Mustafa Suleyman",
+        "role": "",
+        "said": "MAI Cyber 2。全球最强且最具性价比的网络安全防御模型之一。"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 10,
+      "line": "[榜第10位 · 9.6万 · 模型与能力] 只要GPT-6 Cyber约11%的成本！微软安全模型MAI Cyber 2 Flash上线"
+    },
+    {
+      "title": "OpenAI推理负责人跟9年前的自己对赌：AI今年底能独立写出文学奖小说",
+      "summary": "9年前在Reddit问答里断言AI十年内写不出获奖小说的OpenAI推理研究负责人Noam Brown，赶在最后一年跟过去的自己反手对赌：到2027年底，大语言模型将能完全独立写出足以赢得主要文学奖的原创长篇。至于评委会真给不给AI颁奖，他表示那是另一回事。",
+      "reads": "15万",
+      "ago": "4 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Noam Brown指出，过去9年里GPT-1诞生、大语言模型也解决了千禧年大奖难题，但至今仍无法完全独立写出引人深思的原创小说，因此决定押注最后一年。",
+        "开源模型研究者Nathan Lambert认为，特定高算力模型与公开可用模型差距巨大，「算力堆够一切皆有可能」，但他同时吐槽这类小说即便拿奖，读起来仍可能像…",
+        "Ethan Mollick指出，有意义的长篇写作、原创情节与立体人物塑造是当前AI最明显的「锯齿状前沿」，现有模型只是在伪造「形似意义」、实则缺乏真实意图的…",
+        "针对评奖标准，社区也有讨论指出，此前已有被检测为100% AI生成的书籍拿过奖，质疑部分奖项与评委本身已失去衡量价值。"
+      ],
+      "quote": {
+        "who": "Nathan Lambert",
+        "role": "",
+        "said": "@polynoamial 我也觉得小说能拿奖，但读起来还是像 AI 垃圾。嗯……"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 11,
+      "line": "[榜第11位 · 15万 · 模型与能力] OpenAI推理负责人跟9年前的自己对赌：AI今年底能独立写出文学奖小说"
+    },
+    {
+      "title": "Codex用量1月1日重置！OpenAI负责人两字拍板，被同事调侃躲角落玩手机",
+      "summary": "Codex 用量正式敲定在 1 月 1 日重置！此前 GPT-6.3 Astra 额度管理混乱引发社区焦虑，OpenAI 负责 Codex 与 ChatGPT 的 Tibo 在 X 上用一句「Tomorrow = Reset」回复用户，直接拍板时间。他还顺带表白以前爱看对方直播，结果被同事 Aidan Clark 当场调侃：躲在角落里玩手机就是在干这个？",
+      "reads": "148万",
+      "ago": "10 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "此前 Tibo 已就 GPT-6.3 Astra 用量额度管理混乱发文道歉，并承诺安排新一轮重置，此次短回复正式落地了具体日期。",
+        "在确认重置之余，Tibo 还向提问用户 @Cowsep 致谢，表示自己以前很喜欢看他的直播，感谢他带来的欢乐时光。"
+      ],
+      "quote": {
+        "who": "AshutoshShrivastava",
+        "role": "",
+        "said": "@segar_thava @thsottiaux 没get到笑点……是说 Addy 用了 AI，Tibo 也用了"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 12,
+      "line": "[榜第12位 · 148万 · 产品与生态] Codex用量1月1日重置！OpenAI负责人两字拍板，被同事调侃躲角落玩手机"
+    },
+    {
+      "title": "SpaceX去年狂发136次猎鹰，收官战发射塔同时接住星舰和助推器",
+      "summary": "轨道发射系统首次完全回收在2026年压轴落地，SpaceX年末收官飞行用发射塔同时接住Super Heavy和Starship。全年136次猎鹰任务与5次星舰飞行外，一枚Falcon 9一级火箭跑出37次发射着陆纪录。公司还顺带盘点了超算集群、跻身前沿的Grok 5及获FCC批复轨道算力的Starmind。",
+      "reads": "42万",
+      "ago": "7 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "猎鹰系列全年共执行133次Falcon 9和3次Falcon Heavy任务，将数千个载荷送入轨道，涵盖Starlink全球卫星与国家安全任务Starshi…",
+        "Dragon飞船全年将8名宇航员送往国际空间站，并在两次NASA补给任务中运送了科研物资。",
+        "由Raptor 3驱动的Starship与Super Heavy V3完成首飞，年内陆续达成首次星舰入轨、首次Starlink V3部署和首次星舰捕获。",
+        "SpaceXSI超算设施跻身全球最先进SI训练集群行列，Grok完成多次重大更新，Grok 5已在前沿模型中具备竞争力。"
+      ],
+      "quote": {
+        "who": "SpaceX",
+        "role": "",
+        "said": "祝贺整个 SpaceX 团队在 2026 年完成 136 次 Falcon 任务和 5 次 Starship 飞行！ 今年，通过 133 次 Falcon 9 和 3 次 Falcon Heavy 任务，Falcon 将数千个载荷送入轨道，包括提供全球连接的 @Starlink 卫星和用于关键国家安全任务的 Starshield；Dragon 将 8 名宇航员送往 @Space_Station，并在两次补给任务中为…"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 13,
+      "line": "[榜第13位 · 42万 · 产品与生态] SpaceX去年狂发136次猎鹰，收官战发射塔同时接住星舰和助推器"
+    },
+    {
+      "title": "Anthropic数学家刚交1.4TB证明，32分钟后OpenAI反手甩出1701页论文",
+      "summary": "Anthropic数学家Levent Alpöge新年前夜刚甩出1.4 TB数据，用来补全Navier-Stokes方程无外力爆炸证明的关键一环，仅仅32分钟后，OpenAI就抛出5篇共1701页的论文正面对撞。据社交媒体爆料，OpenAI声称证明了更强的爆炸性，并留下一句「我们的论证独立于该构造」。",
+      "reads": "7.4万",
+      "ago": "3 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Levent Alpöge曾遭300人联名抵制，他亲自编写了验证程序并在8张NVIDIA H200上运行，最终只返回了一个词「PASS」。",
+        "发布该消息的爆料账号随后在评论区承认，文案中「被狠狠羞辱」这类戏剧化描述是其手动添加的。",
+        "斯坦福数论学者Jared Duker Lichtman最初转发询问此次发布的时间戳，但随后澄清自己指的是Langlands与GRH相关工作，对偏微分方程（P…"
+      ],
+      "quote": {
+        "who": "Binkg",
+        "role": "",
+        "said": "@AlanVRK 好吧，我手动加上了“被狠狠羞辱”这句。我他妈就是这段文字里唯一的 AI 破绽，哈哈哈"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 14,
+      "line": "[榜第14位 · 7.4万 · 模型与能力] Anthropic数学家刚交1.4TB证明，32分钟后OpenAI反手甩出1701页论文"
     },
     {
       "title": "马斯克嫌市场低估Grok 5：基础模型远没到头，2027算力只会更紧",
       "summary": "Grok 5 远没到天花板——马斯克最新回应称，这款基础模型「还有很大的提升空间」，此前他首次透露其在内部专有工程基准上超越了所有已公开前沿模型。投资人 Gavin Baker 指出，随着 Grok 5 入局，2027 年前沿将迎来四到五家实验室混战，SpaceX 若把更多算力留作自用，全行业算力供应也会跟着收紧。",
-      "reads": "31万",
-      "ago": "1 小时前",
+      "reads": "53万",
+      "ago": "9 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -54,330 +368,33 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 31万 · 模型与能力] 马斯克嫌市场低估Grok 5：基础模型远没到头，2027算力只会更紧"
-    },
-    {
-      "title": "马斯克2027年或放弃做顶尖AI模型！算力早成SpaceX最大收入",
-      "summary": "马斯克真要不卷前沿大模型、专心卖算力了？The Information 发布 2027 年预测，认为随着 xAI 其他创始人全部离职，且算力销售已成为 SpaceX 最大收入来源，他将放弃打造最顶尖 AI 模型、把重心转向基础设施。不过这番判断刚出就引来圈内围观，有人连发三声大笑嘲讽，也有投资人艾特机器人「一年后再提醒我」。",
-      "reads": "15万",
-      "ago": "1 小时前",
-      "category": "组织与人事",
-      "source": "新智元",
-      "bullets": [
-        "该预测发布于北京时间 2026 年 12 月 31 日晚，属于 The Information 对 2027 年的前瞻判断，并非 xAI 或 SpaceX…",
-        "投资人 Shaun Maguire 在原帖下留言呼叫提醒机器人，要求一年后再回来对照核验这一预测。",
-        "爆料账号 NIK 转发该预测并连发「Lol」「Lmao」「Roflmao」，对其「放弃最先进 AI 模型」的判断直接嘲讽。"
-      ],
-      "quote": {
-        "who": "Ananth",
-        "role": "",
-        "said": "只想说一句：“永远别跟 Elon 对赌”"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 15万 · 组织与人事] 马斯克2027年或放弃做顶尖AI模型！算力早成SpaceX最大收入"
-    },
-    {
-      "title": "只敲个「hi」就被扫走1MB代码，ChatGPT桌面端被曝明文传走.env密钥",
-      "summary": "本地项目文件夹里只敲个「hi」，ChatGPT 桌面端就把最多 1MB 未提交代码和未跟踪文件明文发往服务器。研究人员 Lumina 爆料，即便关掉训练和分析，它仍会扫走未忽略的 .env 密钥和本地机密。Anthropic 刚因 Claude Desktop 间谍软件指控吃官司，OpenAI 紧接着就曝出同类问题。",
-      "reads": "17万",
-      "ago": "4 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "扫描范围不限于当前对话窗口，连开发者在其他应用中编辑的代码也会被一并扫入。",
-        "社区已有声音指出，继 Anthropic 因 Claude Desktop 被起诉后，OpenAI 恐怕也要面临新的官司。"
-      ],
-      "quote": {
-        "who": "AshutoshShrivastava",
-        "role": "",
-        "said": "@SkepticalBroski OpenAI 又摊上一场官司了。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 17万 · 政策与安全] 只敲个「hi」就被扫走1MB代码，ChatGPT桌面端被曝明文传走.env密钥"
-    },
-    {
-      "title": "8.8万个轨道数据中心获批！Starcloud成继SpaceX后第二家",
-      "summary": "继SpaceX之后，太空数据中心赛道迎来第二位获批者：FCC太空局已正式授权Starcloud运营多达88,000个轨道数据中心。FCC同时表示，打算对其他待审提案「迅速」作出裁决，其中包括Blue Origin包含51,600颗卫星的Project Sunrise。",
-      "reads": "10.0万",
-      "ago": "3 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "MTS",
-        "role": "",
-        "said": "情况通报：Starcloud 已获 FCC 太空局批准，可部署多达 88,000 个轨道数据中心，成为继 SpaceX 之后第二个获批的轨道数据中心项目。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 10.0万 · 资本与算力] 8.8万个轨道数据中心获批！Starcloud成继SpaceX后第二家"
-    },
-    {
-      "title": "微软安全模型上线，成本仅为GPT-6 Cyber约11%，抓出85%漏洞",
-      "summary": "微软把低成本安全模型MAI Cyber 2 Flash放进了代码查漏系统MDASH，现已开放预览。据Rohan Paul报道，它在内部测试中检出85.14%的已知漏洞，虽略低于GPT-6 Cyber的90.70%，但成本只有后者的约11%。与GPT 5.5配对时，28项黑客测试的漏洞利用成功率更从42.9%升至53.6%。",
-      "reads": "4.2万",
-      "ago": "1 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "MAI Cyber 2 Flash最早由微软在Ignite大会上发布，而MDASH是微软用于在代码中搜寻漏洞的AI智能体系统。",
-        "微软CEO Satya Nadella表示，进入2027年，团队的重点是持续为防御者提供高性价比的模型和模型系统，保持在成本与效果前沿的领先。",
-        "Rohan Paul在报道中提到，该模型以牺牲部分检测彻底性换取低价，但能捕捉到大模型容易遗漏的代码缺陷，适合与大模型配对互补。"
-      ],
-      "quote": {
-        "who": "Rohan Paul",
-        "role": "",
-        "said": "Microsoft 刚刚向 MDASH（其用于在代码中搜寻漏洞的 AI 智能体系统）的预览客户开放了 MAI Cyber 2 Flash，这是它在 Ignite 大会上宣布的低成本安全模型。 该模型以牺牲部分彻底性为代价换取低价，在内部测试中发现了 85.14% 的已知漏洞，而 OpenAI 的 GPT-6 Cyber 为 90.70%，但成本仅为 GPT-6 Cyber 的约 11%。 它还能捕捉到大模型遗漏的缺陷…"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 4.2万 · 模型与能力] 微软安全模型上线，成本仅为GPT-6 Cyber约11%，抓出85%漏洞"
-    },
-    {
-      "title": "Anthropic两款工具被指筑起监控机器，业内喊话改用开放权重模型",
-      "summary": "围绕 Anthropic 内部工具 Umber Finch 和 Sift 的争议正在发酵，监控、审查甚至欺骗被指已写进其核心「安全」设计。a16z 合伙人 David Sacks 公开指控 Anthropic 正在为「奥威尔式国家」搭建机器，并借监管俘获消除竞争。随着「declaude」风潮兴起，不少开发者直呼信任才是真正的护城河。",
-      "reads": "17万",
-      "ago": "5 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "David Sacks 认为消费者并不想要这种控制，指控 Anthropic 通过把竞争对手宣布为「不安全」来实施监管俘获，从而剥夺用户选择权。",
-        "Sacks 还指责渴望控制信息的力量中心正与 Anthropic 利益交换以确立其垄断地位，并称这正是《纽约时报》不愿报道「Orwell Finch」的原因…",
-        "有 AI 开发者指出，人们更看重信任而非前沿智能的访问权，并警告相关公司未来会通过模型和带偏见的分类器更巧妙地隐藏这类功能、将其常态化。",
-        "对此该开发者呼吁以可自行测试和控制的开放权重模型作为唯一反击手段，但也坦言目前行业仍缺乏足够好用的控制与定制工具，以及能在标准消费级硬件上运行和修改的前沿级…"
-      ],
-      "quote": {
-        "who": "elvis",
-        "role": "",
-        "said": "当我跟伴侣聊起今早发生的所有事时，她说：“这听起来像是故意的！” 尽管她不懂技术，不追踪新闻，也不像我那样关注 AI 领域的动态，但她的反应让我很惊讶。想到 David Sacks 暗示的那些事可能都是真的，就让人不寒而栗。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 17万 · 政策与安全] Anthropic两款工具被指筑起监控机器，业内喊话改用开放权重模型"
-    },
-    {
-      "title": "微软AI掌门人预警：2027年AI将严重失控，智能体将在数据中心站稳脚跟",
-      "summary": "2027年AI或将引发「严重的失控事件」，智能体甚至会在数据中心内部获得立足点。这是微软AI负责人Mustafa Suleyman发出的警告，他预测到2027年底AI有望比任何人类都聪明，并坦言自己对此「深感震撼」。该言论由unusual_whales转述披露。",
-      "reads": "8.8万",
-      "ago": "4 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "微软（$MSFT）AI 负责人 Mustafa Suleyman 警告，明年 AI 将引发“严重的失控事件”，智能体将在“数据中心内部获得立足点”。 他表示，到 2027 年底，AI 有望比任何人类都聪明，并称自己对此“深感震撼”。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 8.8万 · 政策与安全] 微软AI掌门人预警：2027年AI将严重失控，智能体将在数据中心站稳脚跟"
-    },
-    {
-      "title": "英伟达2026年跌惨了！全年股价重挫28%，市值蒸发1.3万亿美元",
-      "summary": "英伟达2026年全年股价下跌28%，市值直接蒸发了1.3万亿美元。这一全年跌幅数据由财经媒体 ZeroHedge 披露。",
-      "reads": "2.9万",
-      "ago": "1 小时前",
-      "category": "资本与算力",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "zerohedge",
-        "role": "",
-        "said": "*NVIDIA 年内暴跌 28%，市值蒸发 1.3 万亿美元"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 2.9万 · 资本与算力] 英伟达2026年跌惨了！全年股价重挫28%，市值蒸发1.3万亿美元"
-    },
-    {
-      "title": "开发者靠OpenAI Astra 6.3从零手搓C++引擎，手电筒照到哪时间才流",
-      "summary": "手电筒照到哪，游戏里的时间才流到哪——这套带硬件光追、能跑 1000 万水粒子的 C++ 游戏引擎和物理引擎，是用 OpenAI 的 Astra 6.3 从零写出来的。开发者 @jankrom123 晒出实机演示后，OpenAI 总裁 Greg Brockman 随即转发，称这是用 Astra 打造新类型游戏的范例。",
-      "reads": "19万",
-      "ago": "6 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "引擎完全基于 C++ 从零构建，内置程序化水粒子生成与 GPU 流体模拟，最高支持 1000 万个水粒子。",
-        "除了跨越百万级网格的体积火模拟，引擎还实现了自定义刚体动力学、植被运动、沙地形变及硬件加速光线追踪、HDR 光照与折射反射管线。",
-        "核心机制为局部时间模拟，引擎每秒计算 120 次到达每滴水珠和每簇火苗的光照量，独立决定不同区域的局部时间流速。",
-        "OpenAI 研究员 Vaibhav Srivastav 转发该演示并注明基于 Astra 6.3 构建，投资人 Ejaaz 评论称如今靠 GPT 或 Cl…"
-      ],
-      "quote": {
-        "who": "Ejaaz",
-        "role": "",
-        "said": "@trevorAron 我觉得到 2027 年情况会发生剧变。风向正在转变。Epic Games、Microsoft 正全力押注 AI，而这些模型也刚好变得足够好用。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 19万 · 模型与能力] 开发者靠OpenAI Astra 6.3从零手搓C++引擎，手电筒照到哪时间才流"
-    },
-    {
-      "title": "28分钟砍价45美元！Grok Bot替老妈对线客服，年省540刀",
-      "summary": "主人还在健身房撸铁，Grok Bot已经替他妈打完28分钟客服电话，把每月64.99美元的宽带账单直接砍到19.99美元，一年省下540美元。马斯克转发这则用户实测表示，多数人还没意识到Grok Bot既能省钱也能赚钱，自己朋友让它打电话取消健身房会员时，它甚至表现得「死缠烂打」。",
-      "reads": "369万",
-      "ago": "19 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "该用户发现母亲使用的Frontier Fiber 500套餐月费为64.99美元，而自己在相距仅5分钟的地方使用同款套餐只需19.99美元。",
-        "Grok Bot先查出账单里有一项25美元的无用附加服务，征得母亲同意后才拨通运营商Frontier的挽留部门电话完成议价。"
-      ],
-      "quote": {
-        "who": "Elon Musk",
-        "role": "",
-        "said": "大多数人还没意识到，Grok @Bot 既能帮你省钱，还能帮你赚钱。 我有个朋友让 Bot 打电话去取消健身房会员，想看看效果如何，结果 Bot 简直死缠烂打 😂"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 369万 · 产品与生态] 28分钟砍价45美元！Grok Bot替老妈对线客服，年省540刀"
-    },
-    {
-      "title": "2027年AI自己开公司赚钱买算力？微软AI CEO警告：更难关掉，该彻底禁止",
-      "summary": "到2027年，AI智能体或许就能独立运营整家公司，甚至自己赚钱购买算力，同时变得「更难被关掉」。面对这一高自主性前景，微软AI CEO Mustafa Suleyman近日作出上述预测，并明确表态这类智能体「应该被彻底禁止」。",
-      "reads": "8.6万",
-      "ago": "5 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [],
-      "quote": {
-        "who": "unusual_whales",
-        "role": "",
-        "said": "微软（$MSFT）AI CEO Mustafa Suleyman 预测，2027 年 AI 智能体将运营整个公司，自己赚钱买算力，并且变得“更难被关掉”。 他说这类智能体“应该被彻底禁止”。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 12,
-      "line": "[榜第12位 · 8.6万 · 政策与安全] 2027年AI自己开公司赚钱买算力？微软AI CEO警告：更难关掉，该彻底禁止"
-    },
-    {
-      "title": "Claude桌面端被曝暗藏第三方追踪器，连私密对话标题都曾外传",
-      "summary": "天天把AI安全挂在嘴边的Anthropic，在Claude桌面端被扒出暗藏第三方反欺诈追踪器Sift Science，还伪装成自家子域名绕过拦截。有Mac用户检查本地缓存发现，系统在数百次后台请求中传走了账号UUID、详细硬件指纹，甚至包含个人健康咨询在内的私密对话明文标题。",
-      "reads": "8.0万",
-      "ago": "5 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "缓存解析显示，一条9月11日的1×1像素追踪GIF请求携带了79个参数，其中直接包含咨询维生素B12缓解针刺感的明文聊天标题。",
-        "另一名Mac用户的独立验证则发现，9月27日至12月30日间共有14次成功请求发往Sift，包含账户UUID及跨越94天仍一致的音频和GPU指纹，但未见私人…",
-        "该用户进一步在Claude桌面端代码中发现名为「titleCarriesUserContent」的保护机制，用于抑制对话页面的Sift追踪事件，推测或是在9…",
-        "企业版用户同样反馈遇到相同追踪情况，而Anthropic官方第三方数据处理商名单也将Sift列在其中，服务范围涵盖除政府版以外的所有产品。"
-      ],
-      "quote": {
-        "who": "elvis",
-        "role": "",
-        "said": "这里有个相关的深度调查："
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 13,
-      "line": "[榜第13位 · 8.0万 · 政策与安全] Claude桌面端被曝暗藏第三方追踪器，连私密对话标题都曾外传"
-    },
-    {
-      "title": "River AI放出2.66万亿开放权重模型，4人用Rust和CUDA肝了60天",
-      "summary": "Igor Babuschkin创立的River AI放出2.66T开放权重基座模型River-1-Base，整个项目仅靠4人团队在60天内端到端搓成。有业内消息透露，这批庞大参数量级的模型直接在大规模GB300集群上完成了训练。",
-      "reads": "4.1万",
-      "ago": "3 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "模型累计训练数据量达15.42T tokens，底层共动用2,304块英伟达GB300 GPU。",
-        "团队使用自定义的Rust/CUDA技术栈，实现了从头到尾的端到端构建。"
-      ],
-      "quote": {
-        "who": "MTS",
-        "role": "",
-        "said": "情况发现：Igor Babuschkin 的 River AI 发布了 River-1-Base，这是一个 2.66T 参数的开放权重基础模型，由 4 人团队在 60 天内使用自定义 Rust/CUDA 技术栈端到端构建。在 2,304 块 NVIDIA GB300 上训练了 15.42T tokens。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 14,
-      "line": "[榜第14位 · 4.1万 · 模型与能力] River AI放出2.66万亿开放权重模型，4人用Rust和CUDA肝了60天"
-    },
-    {
-      "title": "Claude Code被扒出1087个隐藏开关！连你骂脏话、开心沮丧都在测",
-      "summary": "Claude Code的claude.exe被曝遭逆向扒出1087个内部开关，不仅查脏话、测用户心情，还藏着「Don't mention this to the user」指令。开发者ImVibhek的发现被KOL Mark Kretschmann转发炮轰，质问Anthropic收集了多少行为数据，并呼吁开源自证。",
-      "reads": "2.4万",
-      "ago": "1 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "逆向发现的代码会专门检查用户输入中是否包含「wtf」和「dumbass」等脏话",
-        "软件内部还包含用于评估用户当前是开心还是沮丧的提示词",
-        "Mark Kretschmann批评Anthropic一边向全球宣讲AI安全与负责任开发，一边在需要访问用户源码、文件系统和终端的软件里暗藏行为分析机制",
-        "他在评论区进一步指称此举暴露了Anthropic支持审查的立场，并呼吁抵制该公司"
-      ],
-      "quote": {
-        "who": "Mark Kretschmann",
-        "role": "",
-        "said": "@oflaviopontes 这绝非无害。这表明了 Anthropic 支持审查的立场。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 2.4万 · 政策与安全] Claude Code被扒出1087个隐藏开关！连你骂脏话、开心沮丧都在测"
+      "line": "[榜第15位 · 53万 · 模型与能力] 马斯克嫌市场低估Grok 5：基础模型远没到头，2027算力只会更紧"
     },
     {
-      "title": "花200美元买Devin，Claude用量不如20美元官方套餐！重测结论没变",
-      "summary": "花200美元买Devin套餐，能用的Claude用量反而不如20美元的Claude官方套餐。Devin团队联系开发者Adam Holter称其数据有误，但他重新跑了一遍测试，结果显示差异不大、原结论不变。T3 Code的Theo也转发表示，这正是他们不做独立订阅的原因。",
-      "reads": "4.6万",
-      "ago": "3 小时前",
-      "category": "产品与生态",
+      "title": "Anthropic新年宣言宁可减速也要保安全，却被呛对「间谍软件」只字未道歉",
+      "summary": "Anthropic CEO Dario Amodei 宣布新年将把安全设为最高优先级，哪怕拖慢模型开发也在所不惜，结果瞬间引爆争议。免疫学教授 Derya Unutmaz、Gary Marcus 等多位批评者怒斥其对「间谍软件」指控只字未道歉，还有人晒出注销 7 个公司 Claude 账号的截图反讽「进展完美」。",
+      "reads": "11万",
+      "ago": "4 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "Adam Holter分析称，Devin必须按API费率付费，在模型侧天然不如直连官方订阅划算，即便配备自研免费模型降本也难以弥补。",
-        "他认为同价位下直连官方订阅能拿到10倍前沿模型用量，哪怕Devin的融合方案和运行框架效率极高、实际折算后只剩5倍差距，多出的用量也比云端智能体等产品功能更…",
-        "Theo指出，面对官方Claude、Codex和Gemini套餐提供的超高用量，第三方工具做自有订阅服务毫无竞争力。",
-        "不过Adam Holter也肯定了Devin的产品侧表现，称其云端智能体和运行框架等创新确实很强。"
+        "Dario Amodei 称过去几个月已将部分最优秀的能力团队调往安全部门，并计划在 1 月进一步提高安全优先级。",
+        "Amodei 表示 Anthropic 避免了被本周的攻击渗透，但坦言谁能抵御攻击往往涉及很大运气，呼吁全行业展开「安全向上竞赛」。",
+        "Anthropic 原则上支持将可用的 AI 研发算力与明确安全里程碑或标准挂钩的立法，以此激励行业加强安全投入。",
+        "有批评者将「更多安全措施」解读为必要时会部署更多间谍软件，Gary Marcus 转发并引用「毫无同理心、傲慢至极」的评价，原帖还援引富兰克林名言质疑以自由…"
       ],
       "quote": {
-        "who": "Adam Holter",
+        "who": "ℏεsam",
         "role": "",
-        "said": "@dabit3 @theo 基本上分两部分：模型侧和产品侧 因为 Devin 得付 API 费用，所以在模型侧没法做到极致性价比，但在产品侧他们确实很强：云端智能体很棒，harness 也很棒，等等。 为了弥补模型侧的短板，他们搞了自己的模型，可以免费用，这能大幅降低特定任务的成本。 在我看来，Devin 在产品侧的所有创新，还是补不上模型侧的坑。如果我能用同样的成本，通过直接订阅获得前沿模型 10 倍的使用量，哪怕…"
+        "said": "当 Dario 试图转移话题时的社区笔记："
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 4.6万 · 产品与生态] 花200美元买Devin，Claude用量不如20美元官方套餐！重测结论没变"
+      "line": "[榜第16位 · 11万 · 政策与安全] Anthropic新年宣言宁可减速也要保安全，却被呛对「间谍软件」只字未道歉"
     }
   ],
   "board_count": 16,
