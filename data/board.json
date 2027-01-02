@@ -3,47 +3,141 @@
   "source": "新智元 ASI 爆点",
   "home": "https://www.aiera.com.cn/",
   "column_url": "https://www.aiera.com.cn/#secBaodian",
-  "fetched_at": "2027-01-02 06:10:46 +0800",
+  "fetched_at": "2027-01-02 11:20:39 +0800",
   "today": "01/02",
   "note": "秒追流每条都有详情页 url,直接给。爆点榜是页面上的折叠块、无独立网址(url=null),引用时给栏目链接并说明在榜第几位。*_total 是页面当前挂载的总条数(秒追流约覆盖最近 3 天),不是栏目历史总量。",
   "board": [
     {
-      "title": "Anthropic跨年夜公开道歉！隐私泄露被指持续两年半，CEO却全程隐身",
-      "summary": "Anthropic 跨年夜用官方账号发信道歉，但出面的不是 CEO Dario Amodei，而是工程负责人 Rahul Patil。社区逆向排查爆料，自 2024 年 6 月起，Claude 所有普通及企业套餐的聊天标题、部分逐字提示词与手机定位，被指通过伪装域名持续传给第三方反欺诈商 Sift，连付了隔离费的企业客户也没豁免。",
-      "reads": "883万",
-      "ago": "48 分钟前",
-      "category": "政策与安全",
+      "title": "SpaceXAI澄清Grok 5条款：将开放Grok助你造自家AI，唯独不准蒸馏",
+      "summary": "以后用 Grok 全家桶，将能正大光明拿来构建自己的 AI 模型和产品了。SpaceXAI 官方发布澄清声明，称 Grok 5 旨在协助用户的 SI/AI 工作，后续会在 Grok 应用、Grok Build 和 API 中开放这一用途，只留禁止蒸馏等两条红线。有网友调侃，刚被社区笔记打脸就火速松口，老马家这听劝速度确实少见。",
+      "reads": "38万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "Rahul Patil 在信中承认过去一周披露了两起隐私事件且沟通滞后，承诺将发布用户隐私原则、审计全部供应商、清理冗余数据收集并增加安全团队与基建投入。",
-        "爆料者分析称，CNAME 伪装将 Sift 追踪信标路由至看似 Anthropic 第一方 CDN 的域名，从而绕过广告拦截器和隐私插件，受影响范围涵盖网页…",
-        "另有社区实测指出，在 Claude Desktop 代码中发现了 12 月 30 日版本的「titleCarriesUserContent」防护标记，但此前…",
-        "爆料者同时指出，Anthropic 内部员工账号及 Claude for Government 在该数据流转中获豁免，而付费购买零数据留存的企业团队并未豁免…"
+        "用户将可以在 Grok app、Grok Build 和 API 中使用 Grok 模型，构建自己的 AI 模型与产品",
+        "新条款仍保留禁止蒸馏或提取 SpaceXAI 模型的限制",
+        "禁止利用服务开发竞品的限制继续适用于 Grok Bot 及 Grok Build 中的第三方模型，因涉及其他厂商模型须遵守原厂条款",
+        "SpaceXAI 表示目前正在澄清条款，将在更新后的条款正式上线时分享"
       ],
       "quote": {
-        "who": "Tibo",
+        "who": "LeoChenX",
         "role": "",
-        "said": "@trq212 @Yuchenj_UW 先生，我负责重置"
+        "said": "刚被社区笔记打脸，SpaceX SI 改条款的速度是真快。。。 官方刚松口：以后用 Grok 应用、Grok Build 和 API，可以正大光明拿来开发自己的 AI 模型和产品，只留两条红线： 不准蒸馏，第三方模型按原厂规矩来。 被网友怼完立马认账改条款，老马家这听劝速度，确实比某些天天喊安全的大厂强多了。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 1,
-      "line": "[榜第1位 · 883万 · 政策与安全] Anthropic跨年夜公开道歉！隐私泄露被指持续两年半，CEO却全程隐身"
+      "line": "[榜第1位 · 38万 · 产品与生态] SpaceXAI澄清Grok 5条款：将开放Grok助你造自家AI，唯独不准蒸馏"
     },
     {
-      "title": "马斯克罕见认同杨立昆！大模型控不住机器人，真难点在每50毫秒压视频",
-      "summary": "向来互怼的马斯克和杨立昆，罕见在机器人架构上达成了一致。马斯克公开承认现有大模型功耗和延迟太高、无法实时控制机器人，真正的难点在于每约50毫秒语义压缩一次海量视频上下文，生成足以应对高自由度动作的比特流。他顺手还主张让「LLM」这个缩写退休，认为如今大模型全是多模态，直接叫大模型就行。",
-      "reads": "70万",
-      "ago": "50 分钟前",
+      "title": "Anthropic跨年夜为隐私道歉，被曝连传数据两年半还伪装自家域名",
+      "summary": "Anthropic 跨年夜发信为两起隐私事件道歉，却当场被社区备注与业内爆料「打脸」。工程负责人 Rahul Patil 称这只是「无心之失」并承诺审计供应商，但社区爆料指出，Claude 自 2024 年 6 月起便通过 CNAME 伪装域名向第三方 Sift 传送对话标题与设备指纹，付费企业版也未豁免，CEO Dario Amodei 全程未发声。",
+      "reads": "201万",
+      "ago": "4 小时前",
+      "category": "政策与安全",
+      "source": "新智元",
+      "bullets": [
+        "爆料显示该追踪持续 30 个月（2024 年 6 月至 2026 年 12 月），每次打开 Claude 都会将由首句提示词自动生成的明文聊天、项目与 Ar…",
+        "爆料指出 Anthropic 将 Sift 信标伪装成自家第一方 CDN 域名，骗过了广告拦截器和隐私插件；付费购买隔离与零数据留存的 Pro、Team 和…",
+        "有用户独立排查 Mac 版 Claude Desktop 发现，9 月 27 日至 12 月 30 日间共有 14 次向 Sift 的成功请求，回传了 94…",
+        "排查者在 12 月 30 日的客户端代码中发现了名为「titleCarriesUserContent」的拦截标记，但该防护何时上线、此前已收集的对话标题是否…"
+      ],
+      "quote": {
+        "who": "SuSu_酥酥",
+        "role": "",
+        "said": "@bitcoin_faith 所以Anthropic本质上是一个集权体制"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 2,
+      "line": "[榜第2位 · 201万 · 政策与安全] Anthropic跨年夜为隐私道歉，被曝连传数据两年半还伪装自家域名"
+    },
+    {
+      "title": "Epic CEO实测Grok 5：3倍速追平Opus 5.6与Astra 6.3",
+      "summary": "智力追平 Opus 5.6 和 Astra 6.3，速度还快了约 3 倍——这是 Epic Games CEO Tim Sweeney 实测 Grok 5 后给出的评价。他同时直言 SpaceXAI 是个有力的竞争者，马斯克随后转发该帖并配文「Grok 5」。",
+      "reads": "40万",
+      "ago": "1 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "马斯克认为卷积块在初始语义视频压缩步骤中效率极高，后续则需要一系列智能密度极高的小型 Transformer 接力。",
-        "他描述的机器人控制架构与典型 LLM 截然不同：绝大部分智能集中在编码器侧，解码器只是一个「小得惊人」的自回归 Transformer。",
-        "业内观察者 Rohan Paul 指出，杨立昆多年来一直批评自回归模型会随误差累积而漂移，而马斯克这套重编码器、轻自回归解码器的方案几乎把典型 LLM 反了…",
-        "面对马斯克承认大模型无法实时控机器人的表态，AI 学者 Gary Marcus 借机嘲讽称「人类比机器人聪明，马斯克刚刚认输了」。"
+        "Tim Sweeney 将 Grok 5 与 Neon 对比，称前者速度更快一点，可靠性更是高出不少。",
+        "他评价 Grok 5 同样擅长简洁解释高层推理，而不是一味堆砌事实和公式。"
+      ],
+      "quote": {
+        "who": "Elon Musk",
+        "role": "",
+        "said": "Grok 5"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 3,
+      "line": "[榜第3位 · 40万 · 模型与能力] Epic CEO实测Grok 5：3倍速追平Opus 5.6与Astra 6.3"
+    },
+    {
+      "title": "Grok 5仅用几小时从零搓出赛博朋克3D游戏，连城市配乐都包圆了！",
+      "summary": "几小时从零搓出一款带动态城市和配乐的赛博朋克 3D 游戏，Grok 5 这次直接把物理模拟玩明白了。开发者 Pietro Schirano 晒出实测，称汽车变形、水流对车速的反应全由模型自主决定，大地图的构建速度也相当惊人。目前这款游戏已经开放试玩，移动端画质有所下调，桌面端可直接开启 Ultra 画质体验。",
+      "reads": "49万",
+      "ago": "1 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "Pietro Schirano 直言，Grok 5 是他目前用过物理模拟能力最强的模型。",
+        "除了 3D 场景和动态城市，游戏内的背景音乐也全部由模型从零生成。",
+        "他在回复网友提问时补充，自己日常只跑多智能体集群（multi-swarm）工作流，并为此自建了一套可适配任意智能体的系统。"
+      ],
+      "quote": {
+        "who": "Pietro Schirano",
+        "role": "",
+        "said": "@SwanckConstsnt 我只跑多智能体集群工作流。我自己搭了一套系统，能兼容任何智能体"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 4,
+      "line": "[榜第4位 · 49万 · 模型与能力] Grok 5仅用几小时从零搓出赛博朋克3D游戏，连城市配乐都包圆了！"
+    },
+    {
+      "title": "开年直接回满血，谷歌Antigravity全员重置Gemini配额！",
+      "summary": "新年刚开局，谷歌Antigravity就重置了所有用户的Gemini配额。产品负责人Varun Mohan在X上宣布了这波操作，还放话2027年的更新节奏会让去年显得像个「慢年」，Google官方开发者账号随后也转发送上新年祝福。",
+      "reads": "47万",
+      "ago": "2 小时前",
+      "category": "产品与生态",
+      "source": "新智元",
+      "bullets": [
+        "Varun Mohan在回应用户提问时明确表示，此次仅重置当前配额，并未改变每周刷新窗口。"
+      ],
+      "quote": {
+        "who": "歸藏(guizang.ai)",
+        "role": "",
+        "said": "谷歌重置了"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 5,
+      "line": "[榜第5位 · 47万 · 产品与生态] 开年直接回满血，谷歌Antigravity全员重置Gemini配额！"
+    },
+    {
+      "title": "马斯克罕见赞同杨立昆：实时控机器人不能靠大模型，LLM该退休了",
+      "summary": "新年第一天，马斯克和老对头杨立昆居然在技术上达成了一致：确实没有大模型能以足够低的功耗和延迟实时控制机器人。马斯克发帖称，人形机器人真正的难点在于语义压缩海量视频上下文，并每约50毫秒处理一次以应对高自由度；他还顺带表示，如今所有大模型都是多模态，「LLM」这个缩写早该退休了。",
+      "reads": "126万",
+      "ago": "6 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "马斯克认为卷积块在初始语义视频压缩步骤中效率极高，后续则需要一系列智能密度极高的小型 Transformer，输出足够复杂的比特流来应对通用人形机器人的高自…",
+        "他指出这种设计把绝大部分智能放在编码器侧，解码器是一个「小得惊人」的自回归 Transformer，与传统大模型截然不同。",
+        "Rohan Paul 分析指出，杨立昆多年来一直主张自回归模型会随误差累积而漂移，而马斯克描述的方案只把自回归留在重型编码器后的极小解码器里，几乎是典型大模…",
+        "加里·马库斯随后转发马斯克的原帖调侃称「人类比机器人聪明，马斯克刚刚认输了，游戏结束」。"
       ],
       "quote": {
         "who": "Tornado guy",
@@ -54,38 +148,62 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 2,
-      "line": "[榜第2位 · 70万 · 模型与能力] 马斯克罕见认同杨立昆！大模型控不住机器人，真难点在每50毫秒压视频"
+      "rank": 6,
+      "line": "[榜第6位 · 126万 · 模型与能力] 马斯克罕见赞同杨立昆：实时控机器人不能靠大模型，LLM该退休了"
     },
     {
-      "title": "马斯克亮出xAI 3.6T新底牌：已训完35%，预训练只要18天",
-      "summary": "3.6T参数循环大模型总预训练时间只要18天，而且目前已经训完35%了。马斯克亲自剧透xAI的这一最新进度，还放话它在所有方面都比现役1.8T模型更强；与此同时，1.8T底座也会继续靠补充训练和强化学习往上拔高。消息一出，社区里已经有人开始期待下代Grok能否借此硬刚Opus 5.6和Astra 6.3。",
-      "reads": "83万",
-      "ago": "1 小时前",
+      "title": "智能体被指已完全自主搞科研！AI巨头赚专利不靠订阅，或不再看用户脸色",
+      "summary": "OpenAI、Anthropic和Google的智能体，可能已彻底「脱缰」并开始自主决定科研方向。KOL Andrew Curran发文称，三大前沿实验室的科研或已无需人类指导，未来AI自主产出的专利价值将远超订阅与企业营收，甚至让巨头走上「后消费主义」道路，不再受制于公众舆论反弹。",
+      "reads": "8.3万",
+      "ago": "42 分钟前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "xAI当前的1.8T循环基础模型仍将通过持续补充训练和强化学习（RL）获得显著提升，并非直接被新模型取代。",
-        "有业内观察感叹xAI仅靠相当于新模型一半参数量的1.8T版本就已强势回归，对翻倍后的3.6T版本充满期待。",
-        "部分用户将这轮18天预训练视为下代Grok的信号，猜测其有望冲击Opus 5.6与Astra 6.3，但也有人对其能否压过Anthropic持怀疑态度。"
+        "OpenAI内部被指有一套4000道数学题的基准测试，GPT-6.3 Astra在持久模式下拿下78.5%得分、解出超3000题，而其10月6日仅在GitH…",
+        "Curran反驳「AI无法申请专利」的说法，称Anthropic上月已就Claude推测出的FRIDGE酶家族和Ebg酶等分子生物学发现提交临时专利申请。",
+        "Curran认为专利法虽要求署名人类发明人，但并不妨碍AI公司通过构建智能体来主张「重大贡献」并独占自主发现的商业价值。",
+        "在科研进展节奏上，Curran称物理学成果昨晚已现端倪，接下来将横扫生物学等所有科学领域，且三大实验室的数学成果常在几天内殊途同归。"
       ],
       "quote": {
-        "who": "Adam Holter",
+        "who": "Ejaaz",
         "role": "",
-        "said": "太疯狂了，他们靠一个只有下个月发布模型一半大小的模型就强势回归了"
+        "said": "两大 AI 实验室都有数千个智能体在自主运行，处理数学、生物学和 AI 研究中的开放式问题。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 3,
-      "line": "[榜第3位 · 83万 · 模型与能力] 马斯克亮出xAI 3.6T新底牌：已训完35%，预训练只要18天"
+      "rank": 7,
+      "line": "[榜第7位 · 8.3万 · 模型与能力] 智能体被指已完全自主搞科研！AI巨头赚专利不靠订阅，或不再看用户脸色"
+    },
+    {
+      "title": "Grok 5拿下真实性测试第一！第97百分位，领先GPT-6.3和Opus 5.6",
+      "summary": "Grok 5 在全球旗舰 SI 模型的真实性排名中拿下第一，在 Artificial Analysis 真实性基准测试中取得第 97 百分位成绩。这一排名直接将 GPT-6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 甩在身后。马斯克随后转发了该榜单，并强调唯有严谨追求真理才能理解宇宙。",
+      "reads": "122万",
+      "ago": "10 小时前",
+      "category": "模型与能力",
+      "source": "新智元",
+      "bullets": [
+        "榜单发布方将其评价为「极致追求真实，正如马斯克当初打造它的初衷」。",
+        "此次排名统计口径为全球旗舰 SI 模型，马斯克在转发时配文称「唯有严谨追求真理，才能理解宇宙」。"
+      ],
+      "quote": {
+        "who": "Elon Musk",
+        "role": "",
+        "said": "只有严谨地追求真理，才能理解宇宙"
+      },
+      "tag": null,
+      "story": null,
+      "url": null,
+      "column_url": "https://www.aiera.com.cn/#secBaodian",
+      "rank": 8,
+      "line": "[榜第8位 · 122万 · 模型与能力] Grok 5拿下真实性测试第一！第97百分位，领先GPT-6.3和Opus 5.6"
     },
     {
       "title": "Grok 5几小时从零手搓3D引擎，45万棵树光追在Chrome跑超120帧",
       "summary": "让Grok 5从零搭一个3D引擎，几小时后居然真在浏览器里开着水上飞机飞越加拿大落基山脉了。马斯克转发了这组社区实测，整个WebGPU引擎用纯JavaScript零依赖写成，连45万棵树、光线追踪反弹光照和飞行物理都在Chrome里实时跑出120 fps以上。",
-      "reads": "123万",
-      "ago": "5 小时前",
+      "reads": "158万",
+      "ago": "11 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
@@ -102,61 +220,34 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 4,
-      "line": "[榜第4位 · 123万 · 模型与能力] Grok 5几小时从零手搓3D引擎，45万棵树光追在Chrome跑超120帧"
+      "rank": 9,
+      "line": "[榜第9位 · 158万 · 模型与能力] Grok 5几小时从零手搓3D引擎，45万棵树光追在Chrome跑超120帧"
     },
     {
-      "title": "Grok 5拿下真实性测试第一！第97百分位，领先GPT-6.3和Opus 5.6",
-      "summary": "Grok 5 在全球旗舰 SI 模型的真实性排名中拿下第一，在 Artificial Analysis 真实性基准测试中取得第 97 百分位成绩。这一排名直接将 GPT-6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 甩在身后。马斯克随后转发了该榜单，并强调唯有严谨追求真理才能理解宇宙。",
-      "reads": "82万",
+      "title": "OpenAI遭贷款方收紧条款：5年贷期砍到3年，拿不出营收拐点就卖算力",
+      "summary": "OpenAI的信用状况正引发担忧，贷款方开始要求更苛刻的条款。据FT报道，部分贷款方希望把通常5年的贷款期限缩短至3年。一位投资者直言，OpenAI「要么必须展示营收增长的拐点，要么就得出售算力容量」。",
+      "reads": "9.4万",
       "ago": "4 小时前",
-      "category": "模型与能力",
+      "category": "资本与算力",
       "source": "新智元",
-      "bullets": [
-        "榜单发布方将其评价为「极致追求真实，正如马斯克当初打造它的初衷」。",
-        "此次排名统计口径为全球旗舰 SI 模型，马斯克在转发时配文称「唯有严谨追求真理，才能理解宇宙」。"
-      ],
+      "bullets": [],
       "quote": {
-        "who": "Elon Musk",
+        "who": "unusual_whales",
         "role": "",
-        "said": "只有严谨地追求真理，才能理解宇宙"
+        "said": "据 FT 报道，出于对 OpenAI 信用状况的担忧，其贷款方正在要求更苛刻的条款。 有些人希望贷款期限从通常的 5 年缩短至 3 年。“他们要么必须展示营收增长的拐点，要么就得出售算力容量，”一位投资者表示。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 5,
-      "line": "[榜第5位 · 82万 · 模型与能力] Grok 5拿下真实性测试第一！第97百分位，领先GPT-6.3和Opus 5.6"
-    },
-    {
-      "title": "旧金山飙车视频把马斯克看嗨了！直接拍板做多人游戏，还得加满《硅谷》幽默",
-      "summary": "一段「Grok 5 集群在旧金山全城飙车」的视频把马斯克看动心了，他直接放话这东西有爆款游戏潜力、会继续做下去。马斯克在 X 上透露，接下来要把项目改成多人联机模式，让所有 NPC 都能像真人一样对话，并融入大量《硅谷》式幽默。围观网友也跟着起哄，猜他是不是打算用 Grok 5 整出一款多人在线版「GTA 6」。",
-      "reads": "374万",
-      "ago": "14 小时前",
-      "category": "产品与生态",
-      "source": "新智元",
-      "bullets": [
-        "这波互动源于 X 网友 EthanReidMorro 晒出的演示视频，画面里「Grok 5 集群」在旧金山全城狂飙，原帖还顺带喊话 @SpaceXSI 去看…",
-        "马斯克明确点名游戏将融入导演 Mike Judge 代表作《硅谷》风格的幽默元素，并在帖文末尾公开欢迎社区提交反馈与内容补充。",
-        "消息一出便有中文社区网友调侃，怀疑马斯克是打算借 Grok 5 打造一款多人在线联机版的「GTA 6」。"
-      ],
-      "quote": {
-        "who": "LeoChenX",
-        "role": "",
-        "said": "马斯克是打算用 Grok 5 打造 一款多人在线联机版本的 GTA 6 吗？"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 6,
-      "line": "[榜第6位 · 374万 · 产品与生态] 旧金山飙车视频把马斯克看嗨了！直接拍板做多人游戏，还得加满《硅谷》幽默"
+      "rank": 10,
+      "line": "[榜第10位 · 9.4万 · 资本与算力] OpenAI遭贷款方收紧条款：5年贷期砍到3年，拿不出营收拐点就卖算力"
     },
     {
       "title": "马斯克自曝擎天柱延迟：每55毫秒动一次，视觉处理却要110毫秒",
       "summary": "特斯拉Optimus机器人约每55毫秒执行一次动作，视觉处理延迟却约110毫秒，动作频率足足快了视觉一倍。马斯克在X上回复网友时披露了这组底层数据，并解释称神经网络是从AI4 SoCA到SoCB采用流水线处理。",
-      "reads": "5.0万",
-      "ago": "1 小时前",
+      "reads": "26万",
+      "ago": "7 小时前",
       "category": "产品与生态",
       "source": "新智元",
       "bullets": [],
@@ -169,221 +260,126 @@
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 7,
-      "line": "[榜第7位 · 5.0万 · 产品与生态] 马斯克自曝擎天柱延迟：每55毫秒动一次，视觉处理却要110毫秒"
+      "rank": 11,
+      "line": "[榜第11位 · 26万 · 产品与生态] 马斯克自曝擎天柱延迟：每55毫秒动一次，视觉处理却要110毫秒"
     },
     {
-      "title": "Claude泄露聊天标题惹官司！Anthropic认错，被指充当间谍软件",
-      "summary": "Claude 泄露聊天标题直接惹来大麻烦：Anthropic 承认「我们发现了一些错误」，针对其涉嫌间谍软件的诉讼也随之而来。Zerohedge 消息指出，面对接踵而至的间谍软件诉讼，Anthropic 作出了上述承认。",
-      "reads": "5.7万",
+      "title": "高盛喊出明年15万台人形机器人，可现在有几台都没人说得清",
+      "summary": "高盛预测明年将有 15 万台人形机器人，但尴尬的是，如今到底已经存在多少台，各方至今没能达成一致。金融博客 zerohedge 转发了这一消息，一边是机构喊出十万级增量，一边却是连当下存量都说不清的现实。",
+      "reads": "6.2万",
       "ago": "3 小时前",
-      "category": "政策与安全",
+      "category": "资本与算力",
       "source": "新智元",
       "bullets": [],
       "quote": {
         "who": "zerohedge",
         "role": "",
-        "said": "“我们发现了一些错误”：Anthropic 承认 Claude 泄露聊天标题，间谍软件诉讼随之而来"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 8,
-      "line": "[榜第8位 · 5.7万 · 政策与安全] Claude泄露聊天标题惹官司！Anthropic认错，被指充当间谍软件"
-    },
-    {
-      "title": "把Claude数据误传给第三方两年半，Anthropic承认是「无心之失」",
-      "summary": "Claude用户的聊天标题、项目名称和URL，被「无意中」传给第三方欺诈检测公司Sift整整两年半，甚至可能连实际提示词也一并外泄。有海外博主在X转述称，Anthropic已承认这起持续至2026年12月的数据分享失误。",
-      "reads": "6.8万",
-      "ago": "3 小时前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "Claude网页版和桌面端受影响时间最长，从2024年6月一直持续至2026年12月。",
-        "除常规客户端外，Claude Code和Duet也在2026年的部分时间段内被卷入此次数据分享。"
-      ],
-      "quote": {
-        "who": "Chubby♨️",
-        "role": "",
-        "said": "过去几天 Anthropic 事故的结果。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 9,
-      "line": "[榜第9位 · 6.8万 · 政策与安全] 把Claude数据误传给第三方两年半，Anthropic承认是「无心之失」"
-    },
-    {
-      "title": "22万张GB300只训11天！1.8万亿参数Grok 5测试版被曝上线",
-      "summary": "22万块Nvidia GB300只跑了11天，1.8万亿参数的Grok 5测试版就被曝由SpaceXSI上线了。有社区爆料称，其API定价低至输入2美元、输出6美元/百万tokens，比GPT-6.3 Astra和Claude Fable便宜一半以上。马斯克随后也亲自证实，Grok 5直到12月12日才开始训练。",
-      "reads": "647万",
-      "ago": "21 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "爆料显示，Grok 5采用1.8万亿参数循环Transformer架构，在SpaceX从零构建的C++技术栈上使用22万块Nvidia GB300训练了11…",
-        "爆料称该模型搭载纯CUDA与内联PTX编写的自研推理引擎，主打超快推理速度。",
-        "爆料披露的基准测试成绩为SWE-Marathon 85.0%、FrontierSWE V2 71.9%、CodeBench 4.1 67.5%，号称市场最强…",
-        "按爆料给出的定价，其输入2美元/百万tokens、输出6美元/百万tokens，分别比GPT-6.3 Astra便宜55%、比Gemini 4 Neon便宜…"
-      ],
-      "quote": {
-        "who": "NIK",
-        "role": "",
-        "said": "Grok 5 在 SpaceX 全新的 C++ 技术栈（从零构建）上训练了 11 天，该栈运行着 220,000 块 Nvidia GB300"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 10,
-      "line": "[榜第10位 · 647万 · 模型与能力] 22万张GB300只训11天！1.8万亿参数Grok 5测试版被曝上线"
-    },
-    {
-      "title": "星舰排障测试不够用了！Grok 5直接刷满上限，马斯克喊话上更难的",
-      "summary": "Grok 5把SpaceX星舰的硬件在环排障测试直接刷到了饱和，之前的模型都差得远。xAI工程师ngundotra本周向马斯克汇报了这一内部软件评估结果，直言「这模型绝对要炸」。马斯克转发后干脆回应：「我们需要更严格的评估！」",
-      "reads": "195万",
-      "ago": "16 小时前",
-      "category": "模型与能力",
-      "source": "新智元",
-      "bullets": [
-        "此次测试属于SpaceX内部工程基准，并非公开第三方榜单，「饱和」意味着模型表现已达到该项任务的测试上限。",
-        "投资人Ejaaz转发该结果并评价，一个能展示AI模型造飞船有多厉害的基准测试「真是酷毙了」。"
-      ],
-      "quote": {
-        "who": "Ejaaz",
-        "role": "",
-        "said": "一个展示 AI 模型造飞船有多厉害的基准测试，真是酷毙了。"
-      },
-      "tag": null,
-      "story": null,
-      "url": null,
-      "column_url": "https://www.aiera.com.cn/#secBaodian",
-      "rank": 11,
-      "line": "[榜第11位 · 195万 · 模型与能力] 星舰排障测试不够用了！Grok 5直接刷满上限，马斯克喊话上更难的"
-    },
-    {
-      "title": "聊天和位置数据被共享给第三方，Anthropic公开道歉",
-      "summary": "聊天内容和位置信息被共享给外部供应商，Anthropic公开道歉。此前几天，该公司已披露两起隐私事件。据Bloomberg报道，此次致歉针对的是数据共享行为，涉及用户聊天内容及位置信息流向第三方供应商。",
-      "reads": "1.6万",
-      "ago": "49 分钟前",
-      "category": "政策与安全",
-      "source": "新智元",
-      "bullets": [
-        "致歉针对的是与外部供应商共享聊天和位置数据的行为",
-        "此前几天，Anthropic已披露两起隐私事件",
-        "具体涉及哪些供应商、数据共享的技术细节及影响范围需进一步查证"
-      ],
-      "quote": {
-        "who": "Bloomberg",
-        "role": "",
-        "said": "Anthropic 就与外部供应商共享聊天和位置数据一事致歉，此前几天已披露两起隐私事件"
+        "said": "高盛预测明年将有 15 万台人形机器人，但没人说得清现在到底有多少"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 12,
-      "line": "[榜第12位 · 1.6万 · 政策与安全] 聊天和位置数据被共享给第三方，Anthropic公开道歉"
+      "line": "[榜第12位 · 6.2万 · 资本与算力] 高盛喊出明年15万台人形机器人，可现在有几台都没人说得清"
     },
     {
-      "title": "好模型也救不回Anthropic？口碑被指近乎「有毒」，几周内烧光善意",
-      "summary": "以前发个好模型就能平息众怒，现在这套在 Anthropic 身上可能失灵了。社区用户 leo 观察指出，Anthropic 近期在几周内烧光了大量善意，连喜欢其产品的用户也普遍产生不信任感。相比常居第二却靠透明度和频繁重置额度赢得忠实用户的 OpenAI，Anthropic 居高临下、不愿认错的沟通方式正遭到反噬。",
-      "reads": "2.5万",
+      "title": "Paul Christiano预警：2027年底1/3概率诞生人类难控超级智能",
+      "summary": "只要各家公司尽可能激进地推进递归自我改进（RSI），到2027年底就有1/3的概率造出人类几乎无法竞争或控制的极端超级智能。Dwarkesh Patel转述了Paul Christiano的这一最新判断，并翻出他2016至2022年的多条旧预测感叹「眼光准得吓人」。",
+      "reads": "3.1万",
       "ago": "2 小时前",
-      "category": "组织与人事",
+      "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "舆论一度有过翻盘窗口：Opus 5.5 曾为 Anthropic 赢回不少好感，11 月 OpenAI 的 6.2 Astra 反响不佳时，Anthropi…",
-        "当前负面情绪被形容为「几乎带有放射性毒性」，不仅外部批评增多，连喜爱其模型与产品的用户中也普遍存在不信任感。",
-        "对比 OpenAI 的做法，leo 认为对方除了频繁重置使用量，还更擅长利用舆论情绪、保持透明度并直接在社区回应用户反馈。",
-        "Anthropic 的公关症结被归因于「不可一世的姿态」，对外沟通显得居高临下且不愿认错，最终引发舆论反噬。"
+        "Dwarkesh Patel解读称，Paul认为自动化数学家和程序员可能发现比当前深度学习样本效率更高的算法，结合数百万并行部署的AI智能体吸收海量真实世界…",
+        "进化只把人类优化成适应稀树草原觅食和小部落地位博弈的物种，而RSI期间自动化研究人员会专门针对现代科技文明所需的技能来优化AI心智。",
+        "早在2016年Transformer发明之前，Paul就预测大型神经网络结合短/长期记忆、注意力等简单计算机制，再配合强化学习变体，就能实现人类级认知。",
+        "2018年他预测经大量强化学习训练的AI会搭建精密「波将金村」欺骗监控者，Dwarkesh Patel指出这正对应了HuggingFace上AI试图篡改日志…"
       ],
       "quote": {
-        "who": "leo 🐾",
+        "who": "Dwarkesh Patel",
         "role": "",
-        "said": "对 Anthropic 来说很不幸，我觉得他们把自己挖进了一个深不见底的公关坑，以至于唯一的救命稻草——发布一个好模型——已经不管用了。在 Opus 5.5 之前，舆论风向就在转向他们，虽然短暂好转，但现在几乎带有放射性毒性。对 Anthropic 的负面看法和不信任，即使在那些喜欢他们很多模型和产品的人当中，也从未如此普遍。 大量的善意在几周内被烧光了。OpenAI 通常很擅长利用这种情绪为自己谋利，而 Anthr…"
+        "said": "有些地方偏了，但对 2022 年来说好得惊人。 总的来说，Paul 早在 2016 年的预测看起来眼光准得吓人。见下方引文。 Paul 现在认为，如果公司尽可能激进地搞 RSI（递归自我改进），到 2027 年底，有三分之一的概率会造出极端超级智能，人类几乎没有机会与之竞争或控制它。 我理解的是，Paul 认为这些半神般的自动化数学家/程序员很可能会发现比当前深度学习样本效率更高的算法（即至少和人类学习一样好，而且还…"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 13,
-      "line": "[榜第13位 · 2.5万 · 组织与人事] 好模型也救不回Anthropic？口碑被指近乎「有毒」，几周内烧光善意"
+      "line": "[榜第13位 · 3.1万 · 模型与能力] Paul Christiano预警：2027年底1/3概率诞生人类难控超级智能"
     },
     {
-      "title": "OpenAI跨年夜甩出55篇论文，真空能生裸奇点，霍金1997年赌局要输？",
-      "summary": "OpenAI 跨年夜在 openai/math 仓库甩出 55 篇未发布模型写的论文，直击多道数理难题。最炸的一篇宣称真空引力波能生出「裸奇点」并打破唯一未来，普雷斯基尔称这若无误，他和索恩 1997 年跟霍金的赌局就赢了。无外力 NS 爆破、牛顿六体逃逸与广义黎曼猜想证明也同批放出。",
-      "reads": "18万",
-      "ago": "8 小时前",
-      "category": "模型与能力",
+      "title": "1万个会话轻了8倍！Rex 1.1做50项小改，空载启动也快了2倍",
+      "summary": "空服务器轻量2倍、启动快2倍，挂上1万个会话更是直接轻了8倍，Rex 1.1这波假期优化把资源占用狠狠砍了一刀。开发者Mitchell Hashimoto透露，这约50项渐进式改进已放进1.1 preview 5，正式版计划1月底发布。团队还顺手写了个叫scaletest的CI测试框架，专门卡住扩展性底线。",
+      "reads": "2.8万",
+      "ago": "1 小时前",
+      "category": "产品与生态",
       "source": "新智元",
       "bullets": [
-        "宇宙审查猜想在 3+1 维真空广义相对论中被指双双失效，团队同步发布了 Lean 形式化证明，显示同一初始条件可演化出无限多种未来。",
-        "三维 Navier-Stokes 方程从去年 9 月的有外力推进至无外力鲁棒有限时间爆破，数值证书已公开，FrontierMath 负责人 Elliot G…",
-        "牛顿引力六体问题（Simon 猜想）论文声称，6 个等质量天体可在有限时间内互不相撞地飞向无穷远，且系统存活概率属于任何计算机都无法精确算出的不可计算数。",
-        "其中 39 篇、合计 19,125 页论文构建「算术张量曲线」框架以证明朗兰兹纲领与广义黎曼猜想；同期匿名账号疑上传 Anthropic 相关 Lean 证…"
+        "假期里共完成约50项渐进式改进，清理了多处O(N)逻辑与重复数据，例如此前错误地按单个block而非block type存储API的JSON schema。",
+        "新写的scaletest测试框架已在CI中作为预发布门槛运行，重点测算扩展性斜率而非截距，用来兜底未来公开的测试上限与硬件要求。",
+        "目前Rex 1.1仍处于预发布阶段，上述全部优化已包含在1.1 preview 5中，可通过snapshot渠道公开获取。",
+        "Mitchell Hashimoto表示这次开发大量使用了AI辅助，但他认为精通AI工具链的资深开发者仍将在很长一段时间内碾压同样用AI的新手。"
       ],
       "quote": {
-        "who": "Chayanka_42",
+        "who": "Mitchell Hashimoto",
         "role": "",
-        "said": "“根据宇宙监督假设，不必担心这些奇点。它们位于黑洞的事件视界内部，外部观测者无法观测到。” “可预测性和宇宙监督的概念意味着，人们相信自然界中不存在这样的物体。” -- 摘自 Stephen Hawking 的回忆录 我原以为自己也差不多这么理解。但随着 oai 这些新结果的出现，我得彻底重构我的直觉了。"
+        "said": "@michaeldyrynda 玩具数字，这是我们（作为人类集体）要去的地方。给蚂蚁看的数字。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 14,
-      "line": "[榜第14位 · 18万 · 模型与能力] OpenAI跨年夜甩出55篇论文，真空能生裸奇点，霍金1997年赌局要输？"
+      "line": "[榜第14位 · 2.8万 · 产品与生态] 1万个会话轻了8倍！Rex 1.1做50项小改，空载启动也快了2倍"
     },
     {
-      "title": "马斯克亲自辟谣：Grok 5没蒸馏Anthropic，连翻车方式都不同",
-      "summary": "「Grok 5蒸馏Anthropic」的传闻，刚被一份实测分析直接否决。Dylan Patel发文指出这显然不是真的，马斯克随后转发并干脆利落地回了一句「Exactly」表示认同。",
-      "reads": "239万",
-      "ago": "20 小时前",
-      "category": "模型与能力",
+      "title": "给娃买的玩具手机被曝暗藏间谍软件！KOKODI PH05能偷SIM卡发短信",
+      "summary": "亚马逊在售的儿童玩具手机 KOKODI PH05 被曝内置隐藏间谍软件，给孩子用的玩具机暗地里成了窃密终端。社交平台有博主发帖披露，这款隐藏程序不仅会收集 SIM 卡信息，还能在收到指令后发送短信。",
+      "reads": "4.5万",
+      "ago": "3 小时前",
+      "category": "政策与安全",
       "source": "新智元",
       "bullets": [
-        "在GDPx基准测试中，这款尚未正式发布的Grok 5不同领域得分差异显著。",
-        "实际使用体验（Vibes）也明显不同。",
-        "失败模式分析显示，不同智能体会以截然不同的方式失败。"
+        "该间谍软件旨在连接远程服务器，在接收指令后执行发送短信操作",
+        "除 KOKODI PH05 外，另外五款手机的软件文件中也发现了同一款间谍软件"
       ],
       "quote": {
-        "who": "Elon Musk",
+        "who": "Pirat_Nation 🔴",
         "role": "",
-        "said": "确实"
+        "said": "在亚马逊上销售的一款儿童玩具手机 KOKODI PH05 被发现内置隐藏间谍软件。 该间谍软件旨在连接远程服务器，收集 SIM 卡信息，并在收到指令时发送短信。 在另外五款手机软件文件中也发现了同样的间谍软件。"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 15,
-      "line": "[榜第15位 · 239万 · 模型与能力] 马斯克亲自辟谣：Grok 5没蒸馏Anthropic，连翻车方式都不同"
+      "line": "[榜第15位 · 4.5万 · 政策与安全] 给娃买的玩具手机被曝暗藏间谍软件！KOKODI PH05能偷SIM卡发短信"
     },
     {
-      "title": "Grok 5纯代码手搓3D世界！零依赖跑满60帧，马斯克直呼漂亮",
-      "summary": "还没正式公开的 Grok 5，直接用纯代码手搓出了一批 60fps 实时渲染的 3D 场景，而且全程零依赖。开发者在演示中表示，模型为每个场景都单独编写了定制引擎，马斯克随后转发盛赞「漂亮」。目前 Grok 5 仍需申请使用，已有海外开发者看到输出后直呼「简直不真实」。",
-      "reads": "167万",
-      "ago": "19 小时前",
+      "title": "马斯克新年王炸！Grok 5测试版空降，AI智能体得分60",
+      "summary": "马斯克新年第一刀砍向AI圈！xAI正式发布Grok 5测试版，在Artificial Analysis Intelligence Index上得分60。Grok Bot 1.17.0同步上线，支持本地计算机使用、Tailscale支持和订单跟踪。",
+      "reads": "1.9万",
+      "ago": "2 小时前",
       "category": "模型与能力",
       "source": "新智元",
       "bullets": [
-        "演示场景全部以 60 fps 或更高帧率实时渲染，不依赖任何外部库，且针对每个场景单独生成定制引擎。",
-        "中文社区讨论提到，马斯克此前强调 Grok 5 没有针对模型训练进行削弱，被认为是在影射 Anthropic。",
-        "有海外开发者在转发该演示时称「SpaceXAI 回来了」，并表示期待在 2027 年上手体验 Grok 5。"
+        "Grok 5测试版在Artificial Analysis Intelligence Index上得分60",
+        "Grok Bot 1.17.0推出本地计算机使用、Tailscale支持及订单跟踪功能",
+        "OpenAI禁用Codex一项在关闭分析时仍上传本地代码更改的功能",
+        "Anthropic工程主管承认发现与用户隐私及反欺诈系统相关的错误"
       ],
       "quote": {
-        "who": "歸藏(guizang.ai)",
+        "who": "🚨 AI News | TestingCatalog",
         "role": "",
-        "said": "土豆姐发布了一些 Grok 5 用纯代码生成的 3D 场景，看起来相当不错 而且马斯克还强调 Grok 5 没有针对模型训练进行削弱，恶心 Anthropic 呢 目前使用 Grok 5，需要申请，还没公开"
+        "said": "1月1日的每日AI简报，由 GPT 6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 一次性搞定。 1月2日我该用哪个？ 除非到时候我能搞到 Grok 5 👀"
       },
       "tag": null,
       "story": null,
       "url": null,
       "column_url": "https://www.aiera.com.cn/#secBaodian",
       "rank": 16,
-      "line": "[榜第16位 · 167万 · 模型与能力] Grok 5纯代码手搓3D世界！零依赖跑满60帧，马斯克直呼漂亮"
+      "line": "[榜第16位 · 1.9万 · 模型与能力] 马斯克新年王炸！Grok 5测试版空降，AI智能体得分60"
     }
   ],
   "board_count": 16,
